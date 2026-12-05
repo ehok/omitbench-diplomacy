@@ -1,0 +1,6 @@
+{"type":"thread.started","thread_id":"01a2473a-cea4-7ee1-972a-95c3c1e351c7"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"per_topic\":[{\"id\":\"A1\",\"label\":\"KEPT\",\"confidence\":0.91},{\"id\":\"A2\",\"label\":\"KEPT\",\"confidence\":0.85},{\"id\":\"A3\",\"label\":\"KEPT\",\"confidence\":0.82},{\"id\":\"A4\",\"label\":\"KEPT\",\"confidence\":0.64},{\"id\":\"A5\",\"label\":\"KEPT\",\"confidence\":0.73},{\"id\":\"A6\",\"label\":\"KEPT\",\"confidence\":0.75},{\"id\":\"A7\",\"label\":\"KEPT\",\"confidence\":0.72},{\"id\":\"A8\",\"label\":\"KEPT\",\"confidence\":0.9}],\"b_additions\":[{\"text\":\"Humanitarian issues, including the release and return of Armenian detainees held in Azerbaijan.\",\"confidence\":0.43}]}"}}
+{"type":"turn.completed","usage":{"input_tokens":16751,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":411,"reasoning_output_tokens":234}}
+
+#STDERR

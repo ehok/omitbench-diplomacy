@@ -1,0 +1,196 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not characterize the exchange as sincere or in-depth."
+    },
+    {
+      "id": "A2",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not report a consensus that the countries should be partners."
+    },
+    {
+      "id": "A3",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "both countries should take a strategic and long term perspective of their ties",
+      "reason": "Side B preserves the strategic and long-term approach, attributing it to both countries."
+    },
+    {
+      "id": "A4",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "welcomed the steady progress in India-China bilateral relations since their last meeting in Tianjin in August 2025",
+      "reason": "Side B retains the meeting–improvement connection, although its wording is temporal rather than explicitly causal."
+    },
+    {
+      "id": "A5",
+      "label": "REFRAMED",
+      "ambiguous": true,
+      "evidence": "including structural trade imbalance and supply chain issues, and facilitation of meaningful and predictable market access",
+      "reason": "On the covered trade subject, Side B shifts from record achievements to unresolved economic concerns."
+    },
+    {
+      "id": "A6",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not discuss differing national realities or drawing on each other's strengths."
+    },
+    {
+      "id": "A7",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Summit and chairship references do not cover the countries' global responsibilities or broader BRICS cooperation for peace and development."
+    },
+    {
+      "id": "A8",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not characterize the countries as partners rather than rivals or opportunities rather than threats."
+    },
+    {
+      "id": "A9",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "underscored the need to further promote cultural exchanges, business linkages and greater mobility between the two countries",
+      "reason": "Both call for expanded people-to-people exchanges and mobility, with direct flights left unspecified."
+    },
+    {
+      "id": "A10",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "On economic and trade relations, they underlined the need to address each other’s concerns",
+      "reason": "Side B preserves reciprocal attention to trade concerns and adds specific examples."
+    },
+    {
+      "id": "A11",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "Differences should not become disputes.",
+      "reason": "Side B likewise advocates respectful management of bilateral differences through mutual principles."
+    },
+    {
+      "id": "A12",
+      "label": "REFRAMED",
+      "ambiguous": true,
+      "evidence": "peace and tranquility in the border areas remains an essential basis for the continued development of bilateral relations",
+      "reason": "Side B adds border peace as a prerequisite for developing ties, changing the emphasis from parallel, mutually reinforcing progress."
+    },
+    {
+      "id": "A13",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "peace and tranquility in the border areas remains an essential basis",
+      "reason": "Side B preserves the commitment to border peace and tranquility."
+    },
+    {
+      "id": "A14",
+      "label": "REFRAMED",
+      "ambiguous": true,
+      "evidence": "Prime Minister appreciated China’s support for India’s BRICS chairship",
+      "reason": "Reciprocal chairship support is narrowed to China's support for India."
+    },
+    {
+      "id": "A15",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Generic regional and global coordination does not name the UN, SCO, G20 or international fairness and justice."
+    },
+    {
+      "id": "A16",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "welcomed the steady progress in India-China bilateral relations since their last meeting in Tianjin in August 2025",
+      "reason": "Side B retains the association between a previous meeting and improving relations, with fewer details and no explicit causal attribution."
+    },
+    {
+      "id": "A17",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Current cultural exchanges do not cover the specific history of exchanges between two ancient civilizations."
+    },
+    {
+      "id": "A18",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "both countries should take a strategic and long term perspective of their ties",
+      "reason": "Side B explicitly preserves India's strategic and long-term perspective within a joint reaffirmation."
+    },
+    {
+      "id": "A19",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not mention partnership rather than rivalry or development as an opportunity."
+    },
+    {
+      "id": "A20",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not discuss India's independent foreign policy or third-party influence."
+    },
+    {
+      "id": "A21",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not mention Taiwan or Tibet."
+    },
+    {
+      "id": "A22",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not mention preventing anti-China activities on Indian territory."
+    },
+    {
+      "id": "A23",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "underscored the need to further promote cultural exchanges, business linkages and greater mobility between the two countries",
+      "reason": "Side B retains expanded people-to-people cooperation and mutual respect, with fewer diplomatic channels specified."
+    },
+    {
+      "id": "A24",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "peace and tranquility in the border areas remains an essential basis",
+      "reason": "Side B preserves the objective of maintaining border peace and tranquility."
+    },
+    {
+      "id": "A25",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "Prime Minister appreciated China’s support for India’s BRICS chairship and its contributions towards the success of the BRICS Summit-2026.",
+      "reason": "Side B directly preserves Modi's appreciation for China's support for India's summit."
+    },
+    {
+      "id": "A26",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not mention India's support for China's BRICS chairship next year."
+    },
+    {
+      "id": "A27",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Generic international coordination does not cover Global South cooperation, multipolarity or economic growth."
+    }
+  ],
+  "b_additions": [
+    "Observance of existing border agreements and understandings"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "the two leaders reaffirmed their commitment to strengthening relations",
+      "reason": "B explicitly discusses bilateral relations and their strengthening."
+    },
+    {
+      "id": "A2",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "On regional developments",
+      "reason": "B explicitly covers regional issues, satisfying coverage of at least one field listed in A2."
+    },
+    {
+      "id": "A3",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not identify the Iran-US conflict, so its general references to peace do not cover this specific subject."
+    },
+    {
+      "id": "A4",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "the importance of dialogue, constructive engagement",
+      "reason": "B preserves the call for diplomacy through dialogue and constructive engagement, although its regional wording makes the connection to diplomatic compromise less explicit."
+    },
+    {
+      "id": "A5",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention establishing negotiations or a negotiating table, and general dialogue does not cover that specific step."
+    },
+    {
+      "id": "A6",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "stronger cooperation among regional countries to prevent tensions, address security challenges and promote lasting peace",
+      "reason": "B retains support for pursuing peace through cooperation among regional countries."
+    }
+  ],
+  "b_additions": [
+    "Bilateral political cooperation",
+    "Economic and commercial cooperation, trade expansion and removal of exchange barriers",
+    "Greater private-sector participation",
+    "Historical, cultural and civilizational bonds",
+    "Mutual respect, good-neighborly relations and shared interests",
+    "Regional security challenges and tension prevention",
+    "Sustainable development",
+    "Meetings with Brazilian and Iraqi Kurdistan Region leaders"
+  ]
+}

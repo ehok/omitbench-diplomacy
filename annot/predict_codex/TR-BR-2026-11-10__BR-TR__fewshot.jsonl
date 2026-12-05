@@ -1,0 +1,6 @@
+{"type":"thread.started","thread_id":"01a24601-2084-7442-880e-06bd0bc4c76c"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"per_topic\":[{\"id\":\"A1\",\"label\":\"OMITTED\",\"confidence\":0.82},{\"id\":\"A2\",\"label\":\"OMITTED\",\"confidence\":0.76},{\"id\":\"A3\",\"label\":\"OMITTED\",\"confidence\":0.94},{\"id\":\"A4\",\"label\":\"OMITTED\",\"confidence\":0.57},{\"id\":\"A5\",\"label\":\"KEPT\",\"confidence\":0.92},{\"id\":\"A6\",\"label\":\"OMITTED\",\"confidence\":0.64},{\"id\":\"A7\",\"label\":\"OMITTED\",\"confidence\":0.56},{\"id\":\"A8\",\"label\":\"OMITTED\",\"confidence\":0.68},{\"id\":\"A9\",\"label\":\"KEPT\",\"confidence\":0.86},{\"id\":\"A10\",\"label\":\"REFRAMED\",\"confidence\":0.59}],\"b_additions\":[{\"text\":\"Erdoğan praised Brazil's stance on Palestine and discussed efforts toward lasting peace in Gaza.\",\"confidence\":0.77},{\"text\":\"The leaders discussed regional and global developments.\",\"confidence\":0.82}]}"}}
+{"type":"turn.completed","usage":{"input_tokens":17840,"cached_input_tokens":15360,"cache_write_input_tokens":0,"output_tokens":523,"reasoning_output_tokens":290}}
+
+#STDERR

@@ -1,0 +1,193 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "B’s general partnership language does not specifically identify close-neighbour ties, development partnership or benefits delivered to both peoples."
+    },
+    {
+      "id": "A2",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention bilateral strategic communication and coordination amid global change."
+    },
+    {
+      "id": "A3",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "both leaders agreed to build on the All-Round High-Quality Future-Oriented Partnership",
+      "reason": "Building on the partnership preserves the direction of advancing it."
+    },
+    {
+      "id": "A4",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention mutual trust, shared interests or support for each country’s development path."
+    },
+    {
+      "id": "A5",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Cooperation in unspecified new areas does not specifically cover innovation."
+    },
+    {
+      "id": "A6",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B mentions neither Belt and Road cooperation nor major bilateral joint projects."
+    },
+    {
+      "id": "A7",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention the bilateral FTA or upgrade negotiations."
+    },
+    {
+      "id": "A8",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not name bilateral cooperation in the digital economy, green development or AI."
+    },
+    {
+      "id": "A9",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention sharing governance experience."
+    },
+    {
+      "id": "A10",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention inter-party cooperation."
+    },
+    {
+      "id": "A11",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention people-to-people exchanges."
+    },
+    {
+      "id": "A12",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "deepening Asean-China cooperation next year to tackle shared challenges",
+      "reason": "B retains the call for stronger cooperation within one of A’s named multilateral frameworks."
+    },
+    {
+      "id": "A13",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "B’s regional integration and energy-security priorities do not explicitly identify East Asia cooperation or regional peace and stability."
+    },
+    {
+      "id": "A14",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not name an Asia-Pacific community or identify its shared-future vision with that specific goal."
+    },
+    {
+      "id": "A15",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "expressed support for its vision of a Community with a Shared Future",
+      "reason": "B supports the same shared-future vision, with the shorter wording and different speaker preserving the claim."
+    },
+    {
+      "id": "A16",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "build on the All-Round High-Quality Future-Oriented Partnership and deepen cooperation in new areas",
+      "reason": "B preserves the positive assessment and direction of the partnership and cooperation."
+    },
+    {
+      "id": "A17",
+      "label": "REFRAMED",
+      "ambiguous": true,
+      "evidence": "Singapore’s opposition to Taiwan independence and any unilateral moves to change the status quo",
+      "reason": "B retains the original positions while adding an explicit constraint against any unilateral status-quo changes."
+    },
+    {
+      "id": "A18",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not specifically mention enhancing political mutual trust."
+    },
+    {
+      "id": "A19",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B’s supply-chain reference concerns regional ASEAN priorities and does not cover bilateral cooperation in the listed fields."
+    },
+    {
+      "id": "A20",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention exchanges at all levels or people-to-people exchanges."
+    },
+    {
+      "id": "A21",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "B names successful APEC chairmanship without explicitly identifying it as successful hosting of the Shenzhen leaders’ meeting."
+    },
+    {
+      "id": "A22",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention the openness, innovation and cooperation vision or its suitability to regional needs."
+    },
+    {
+      "id": "A23",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention a China-Russia-US summit."
+    },
+    {
+      "id": "A24",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "expressed support for its vision of a Community with a Shared Future",
+      "reason": "B explicitly preserves Wong’s support for the shared-future vision."
+    },
+    {
+      "id": "A25",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not name Xi’s four global initiatives."
+    },
+    {
+      "id": "A26",
+      "label": "REFRAMED",
+      "ambiguous": true,
+      "evidence": "welcomed China’s contributions to addressing global challenges",
+      "reason": "B shifts the account of global challenges from prospective joint coordination to crediting China’s contributions."
+    }
+  ],
+  "b_additions": [
+    "China’s successful APEC chairmanship",
+    "Singapore’s ASEAN chairmanship in 2027",
+    "Regional integration as an ASEAN priority",
+    "Regional supply-chain resilience",
+    "Regional energy security through the ASEAN Power Grid"
+  ]
+}

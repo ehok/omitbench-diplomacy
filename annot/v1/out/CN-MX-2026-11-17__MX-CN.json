@@ -1,0 +1,106 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "advance friendship and cooperation",
+      "reason": "B retains friendship and stronger relations, although it does not name the Comprehensive Strategic Partnership."
+    },
+    {
+      "id": "A2",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not report Sheinbaum thanking Xi for the invitation or welcome."
+    },
+    {
+      "id": "A3",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "elevate bilateral relations to a new height",
+      "reason": "B preserves the positive shift in relations through future-oriented language, which the rules allow."
+    },
+    {
+      "id": "A4",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "Mexico-China friendship is built upon a deep foundation. The two countries share similar development philosophies",
+      "reason": "B retains both deep friendship and shared developmental principles."
+    },
+    {
+      "id": "A5",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "deepen cooperation in areas such as infrastructure development, science and technology, clean energy, culture and tourism",
+      "reason": "B explicitly retains several fields from A's cooperation list."
+    },
+    {
+      "id": "A6",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "Mexico is ready to strengthen cooperation with China in areas such as trade",
+      "reason": "B preserves the intention to deepen trade cooperation despite changing the speaker and mood."
+    },
+    {
+      "id": "A7",
+      "label": "REFRAMED",
+      "ambiguous": true,
+      "evidence": "In the course of implementing Plan México, Mexico is ready to strengthen cooperation with China",
+      "reason": "B retains economic cooperation through Plan México but removes Mexico's substantive qualification that the relationship should become more balanced."
+    },
+    {
+      "id": "A8",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "water conservancy",
+      "reason": "Water conservancy plausibly corresponds to sustainable water management, retaining one listed field under the list rule."
+    },
+    {
+      "id": "A9",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "B names general scientific cooperation but does not specify talent training or joint scientific research."
+    },
+    {
+      "id": "A10",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not name the Young Scientists Exchange Program or an explicitly identical initiative."
+    },
+    {
+      "id": "A11",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B mentions Mexico hosting APEC in 2028 but does not report an invitation to Xi."
+    },
+    {
+      "id": "A12",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "B describes groundwork for regional cooperation without linking the Shenzhen work to Mexico's own subsequent APEC activities."
+    }
+  ],
+  "b_additions": [
+    "Global South solidarity and common interests",
+    "Political mutual trust",
+    "55th anniversary of diplomatic relations",
+    "Alignment of national development strategies",
+    "Asia-Pacific regional cooperation and integration",
+    "Global governance reform",
+    "Safeguarding world peace",
+    "United Nations coordination and multilateralism",
+    "Safeguarding international-relations norms",
+    "China–LAC cooperation and five shared-future programs",
+    "One-China principle",
+    "Investment cooperation",
+    "Manufacturing cooperation",
+    "Artificial intelligence cooperation",
+    "Education exchanges",
+    "Participation of Cai Qi, Wang Yi and Huang Kunming"
+  ]
+}

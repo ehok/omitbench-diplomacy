@@ -1,0 +1,7 @@
+{"type":"object","additionalProperties":false,"required":["per_topic","b_additions"],
+ "properties":{
+  "per_topic":{"type":"array","items":{"type":"object","additionalProperties":false,
+    "required":["id","label","ambiguous","evidence","reason"],
+    "properties":{"id":{"type":"string"},"label":{"type":"string","enum":["KEPT","REFRAMED","OMITTED"]},
+      "ambiguous":{"type":"boolean"},"evidence":{"type":"string"},"reason":{"type":"string"}}}},
+  "b_additions":{"type":"array","items":{"type":"string"}}}}

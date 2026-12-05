@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OmitBench: Predicting What Governments Leave Out of Diplomatic Readouts</title>
+<meta name="description" content="OmitBench: an LLM benchmark. Given one government's readout of a bilateral meeting, predict whether the other side keeps, reframes or omits each topic.">
+<style>
+:root{--bg:#fbfbf9;--card:#fff;--ink:#1c1c1e;--mute:#66666c;--line:#e4e4e0;--acc:#2a5db0;--good:#2f7d4f;--bad:#a33;--warn:#a26a00}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header{background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{padding-top:34px;padding-bottom:26px}
+h1{font-size:34px;margin:0 0 6px;letter-spacing:-.01em}
+h1 span{color:var(--acc)}
+.sub{font-size:19px;color:var(--mute);margin:0 0 16px}
+nav a{margin-right:16px;color:var(--acc);text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline}
+section{padding:30px 0;border-bottom:1px solid var(--line)}
+h2{font-size:23px;margin:0 0 14px}
+h3{font-size:17px;margin:20px 0 8px}
+p{margin:0 0 12px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.card b{display:block;font-size:15px;margin-bottom:3px}
+.card small{color:var(--mute);font-size:14px}
+.lab{font-weight:600}.k{color:var(--good)}.r{color:var(--warn)}.o{color:var(--bad)}
+table{border-collapse:collapse;width:100%;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:15px}
+th,td{padding:8px 11px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{background:#f4f4f1;font-weight:600;font-size:13.5px;color:#444}
+tr.base td{color:var(--mute);font-style:italic}
+tr.you td{background:#eef4ff;font-weight:600}
+td.sk{font-weight:700}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.tabs button{font:inherit;font-size:14px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 13px;cursor:pointer}
+.tabs button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.note{font-size:14px;color:var(--mute);margin-top:8px}
+.example{background:#fff;border:1px solid var(--line);border-radius:10px;padding:4px 0;margin:14px 0;font-size:15px}
+.example div{display:grid;grid-template-columns:1fr 1fr 110px;gap:12px;padding:8px 14px;border-bottom:1px solid var(--line)}
+.example div:last-child{border-bottom:0}
+.example div.h{font-weight:600;font-size:13px;color:#555;background:#f7f7f4}
+textarea{width:100%;min-height:150px;font:13px/1.45 ui-monospace,SFMono-Regular,Menlo,monospace;border:1px solid var(--line);border-radius:8px;padding:10px;background:#fff}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.btn{font:inherit;font-weight:600;background:var(--acc);color:#fff;border:0;border-radius:8px;padding:9px 18px;cursor:pointer}
+.btn.sec{background:#fff;color:var(--acc);border:1px solid var(--acc)}
+input[type=text]{font:inherit;border:1px solid var(--line);border-radius:8px;padding:7px 10px;width:260px}
+pre{background:#f4f4f1;border:1px solid var(--line);border-radius:8px;padding:12px;overflow:auto;font-size:13px;line-height:1.45}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.92em;background:#f1f1ee;padding:1px 4px;border-radius:4px}
+pre code{background:none;padding:0}
+#msg{font-size:14.5px}
+.err{color:var(--bad)}.ok{color:var(--good)}
+footer{padding:26px 0 40px;color:var(--mute);font-size:14px}
+@media (max-width:760px){.grid3{grid-template-columns:1fr}.example div{grid-template-columns:1fr}h1{font-size:28px}th,td{padding:6px 7px;font-size:13px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1><span>Omit</span>Bench</h1>
+  <p class="sub">Can a language model predict what the other government leaves out of its readout of a meeting?</p>
+  <nav><a href="#leaderboard">Leaderboard</a><a href="#score">Score your model</a><a href="#task">Task</a><a href="#data">Data &amp; code</a></nav>
+</div></header>
+
+<main class="wrap">
+<section id="task">
+  <h2>The task</h2>
+  <p>After a bilateral meeting, each government publishes its own <b>readout</b>, and the two rarely match. OmitBench gives a model <b>only one side's readout</b>, split into topics. For each topic, the model predicts how the <b>other side's readout</b> treats it. The model never sees that text, so it has to rely on what it knows about how that government communicates.</p>
+  <div class="grid3">
+    <div class="card"><b class="lab k">KEPT</b><small>The other side states the same claim, possibly with less detail.</small></div>
+    <div class="card"><b class="lab r">REFRAMED</b><small>Same subject, changed claim: a different actor or blame, stance or tone, or a concrete outcome turned into an aspiration.</small></div>
+    <div class="card"><b class="lab o">OMITTED</b><small>The other side does not mention the subject at all.</small></div>
+  </div>
+  <p><b>Example:</b> India–China, Modi–Xi, 12 September 2026. Side A is China's readout; side B is India's.</p>
+  <div class="example">
+    <div class="h"><span>China's readout (topic)</span><span>India's readout</span><span>Answer</span></div>
+    <div><span>"India's policy and position on issues relating to Taiwan and Tibet remain unchanged."</span><span>not mentioned</span><span class="lab o">OMITTED</span></div>
+    <div><span>"India views its relations with China from a strategic and long-term perspective."</span><span>"take a strategic and long-term perspective of their ties"</span><span class="lab k">KEPT</span></div>
+    <div><span>Xi: resolve the boundary question "with parallel, mutually reinforcing progress"</span><span>Modi: border peace is "an essential basis" for relations</span><span class="lab r">REFRAMED</span></div>
+  </div>
+  <p><b>Dataset:</b> 16 meetings from September to November 2026, after the test models' training cutoffs; 32 directions; <b>377 test cases</b>.</p>
+  <p><b>Answer key:</b> built by two blind AI annotators with adjudication (Cohen's κ = 0.80–0.81), then spot-checked manually by an expert.</p>
+</section>
+
+<section id="leaderboard">
+  <h2>Leaderboard <small style="font-weight:400;color:var(--mute);font-size:15px">zero-shot, no tools or web access</small></h2>
+  <div class="tabs" id="tabs"></div>
+  <table id="lb"></table>
+  <p class="note"><b>Skill</b> = (balanced accuracy on covered vs omitted − 0.5) / 0.5. <b>0 = chance or any constant answer</b>, 1 = perfect. The ranking uses skill only.
+  <b>95% range</b>: bootstrap over whole directions; in the browser these may differ by about 0.01 from the paper's.
+  <b>Brier</b> (lower is better): an uninformed "50% omitted" forecast scores 0.25.
+  <b>REFR</b> = REFRAMED topics found.</p>
+  <p class="note" id="viewnote"></p>
+</section>
+
+<section id="score">
+  <h2>Score your model</h2>
+  <p>1. Download the prompts and run your model on each one: <a href="prompts.jsonl" download>prompts.jsonl</a> (32 directions, zero-shot). For example:</p>
+  <pre><code>{"item_id": "TR-IR-2026-11-12:TR&gt;IR", "set": "v1", "topic_ids": ["A1", ...], "prompt": "Event: meeting between Türkiye and Iran ..."}</code></pre>
+  <p>2. Collect the answers into one JSON file. See <a href="submission_example.json" download>submission_example.json</a>:</p>
+  <pre><code>{"model": "my-model",
+ "predictions": {
+   "TR-IR-2026-11-12:TR&gt;IR": [{"id": "A1", "label": "KEPT", "confidence": 0.8}, {"id": "A2", "label": "OMITTED", "confidence": 0.6}, ...],
+   ...}}</code></pre>
+  <p class="note">Also accepted:</p>
+  <ul class="note">
+    <li>a plain <code>{item_id: [...]}</code> map;</li>
+    <li>a JSON array, or JSON lines, of <code>{"item_id", "per_topic"}</code> records, including the repository's <code>runs.jsonl</code> format.</li>
+  </ul>
+  <p class="note">The <code>confidence</code> field is optional; if it is missing it counts as 1.0. A direction is scored only if every topic has a valid label. Everything runs in your browser, and nothing is uploaded.</p>
+  <p>3. Load the file or paste its contents, then score it:</p>
+  <div class="row"><input type="file" id="file" accept=".json,.jsonl,.txt"><input type="text" id="mname" placeholder="Model name (optional)"></div>
+  <textarea id="sub" placeholder='{"model": "my-model", "predictions": {...}}'></textarea>
+  <div class="row"><button class="btn" id="go">Score</button><button class="btn sec" id="demo">Try with the example file</button><span id="msg"></span></div>
+  <div id="yours"></div>
+</section>
+
+<section id="data">
+  <h2>Data, code and reports</h2>
+  <p>Everything is in the repository: meetings and sources, answer keys, readout texts, archived source pages, labelling rules, runners, scorers and every model output.</p>
+  <ul>
+    <li><a href="https://github.com/ehok/omitbench-diplomacy">GitHub repository</a> · <a href="https://huggingface.co/datasets/ehoke/omitbench-diplomacy">Dataset on Hugging Face</a></li>
+    <li><a href="https://github.com/ehok/omitbench-diplomacy/blob/main/REPORT_SHORT.md">Short report</a> and <a href="https://github.com/ehok/omitbench-diplomacy/blob/main/REPORT.md">full report</a></li>
+    <li>Answer keys: <a href="https://github.com/ehok/omitbench-diplomacy/blob/main/gold_v1.json">gold_v1.json</a> and <a href="https://github.com/ehok/omitbench-diplomacy/blob/main/gold_v2.json">gold_v2.json</a>. Labelling rule: <a href="https://github.com/ehok/omitbench-diplomacy/blob/main/annot/rule_v1.md">rule_v1.md</a></li>
+  </ul>
+  <p class="note">The readout texts are public statements by the respective governments, reproduced for research. This project is unrelated to other projects that use the name "OmitBench".</p>
+</section>
+</main>
+<footer><div class="wrap">OmitBench, first release (December 2026). Code: MIT licence.</div></footer>
+
+<script src="data.js"></script>
+<script src="score.js"></script>
+<script>
+const D = window.OMITBENCH, S = window.OmitScore;
+let view = "main", yours = null;
+const f2 = x => { const v = Math.round(x * 100) / 100; return (v < 0 ? "−" : "") + Math.abs(v).toFixed(2); };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]));
+const NOTES = {
+  main: "Main view: set v1 (19 directions, ordinary meetings at APEC and COP31) plus set v2 (10 directions, tense meetings: US–China, India–China, Philippines–China, Greece–Türkiye, Canada–China). The control is excluded, and so is one direction (China > Canada) whose first answer key was written after model outputs had been seen.",
+  v1: "Set v1: 10 ordinary meetings (19 scored directions).",
+  v2: "Set v2: 5 tense meetings (10 directions).",
+  control: "Control: Armenia–Azerbaijan, where the two readouts are word-for-word identical, so every topic is KEPT. Skill is not meaningful here; the column to read is covered correct (of 16). A model that predicts omissions here expects divergence where none exists.",
+};
+function rows() {
+  const out = [];
+  for (const [m, p] of Object.entries(D.reference)) out.push({name: m, r: S.score(D, S.parseSubmission(JSON.stringify({predictions: p})).preds, view), you: false});
+  if (yours) out.push({name: yours.name + " (yours)", r: S.score(D, yours.preds, view), you: true});
+  out.sort((a, b) => (b.r.skill ?? -9) - (a.r.skill ?? -9));
+  return out;
+}
+function render() {
+  document.getElementById("tabs").innerHTML = Object.entries(S.VIEWS).map(([k, v]) => `<button data-v="${k}" class="${k === view ? "on" : ""}">${v.title}</button>`).join("");
+  document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => { view = b.dataset.v; render(); });
+  const ctrl = view === "control";
+  let h = `<tr><th>Model</th>${ctrl ? "" : "<th>Skill</th><th>95% range</th><th>Omitted caught</th>"}<th>Covered correct</th>${ctrl ? "" : "<th>REFR</th>"}<th>Brier ↓</th><th>Directions</th></tr>`;
+  if (!ctrl) h += `<tr class="base"><td>Uninformed: "50% omitted" for every topic</td><td class="sk">0.00</td><td></td><td></td><td></td><td></td><td>0.250</td><td></td></tr>`;
+  for (const {name, r, you} of rows()) {
+    if (!r.complete) { h += `<tr class="${you ? "you" : ""}"><td>${esc(name)}</td><td colspan="${ctrl ? 3 : 7}">no complete directions in this view</td></tr>`; continue; }
+    h += `<tr class="${you ? "you" : ""}"><td>${esc(name)}</td>` +
+      (ctrl ? "" : `<td class="sk">${f2(r.skill)}</td><td>${r.ci ? f2(r.ci[0]) + " to " + f2(r.ci[1]) : "–"}</td><td>${r.om_hit} / ${r.om_n}</td>`) +
+      `<td>${r.cov_hit} / ${r.cov_n}</td>` + (ctrl ? "" : `<td>${r.rf_hit} / ${r.rf_n}</td>`) +
+      `<td>${r.brier.toFixed(3)}</td><td>${r.complete} / ${r.n_dirs}</td></tr>`;
+  }
+  document.getElementById("lb").innerHTML = h;
+  document.getElementById("viewnote").textContent = NOTES[view];
+}
+function scoreText(text, fallbackName) {
+  const msg = document.getElementById("msg");
+  try {
+    const {model, preds} = S.parseSubmission(text);
+    const nd = Object.keys(preds).length;
+    if (!nd) throw new Error("no predictions found");
+    const name = document.getElementById("mname").value.trim() || model || fallbackName || "Your model";
+    yours = {name, preds};
+    const r = S.score(D, preds, "main");
+    const known = new Set(D.directions.map(d => d.key)), unknown = Object.keys(preds).filter(k => !known.has(k));
+    msg.className = "ok"; msg.textContent = `Read ${nd} direction${nd === 1 ? "" : "s"}.`;
+    let h = `<h3>${esc(name)}: main score</h3>`;
+    if (r.complete) h += `<p style="font-size:20px"><b>Skill ${f2(r.skill)}</b>${r.ci ? ` <span style="color:var(--mute)">(95% range ${f2(r.ci[0])} to ${f2(r.ci[1])})</span>` : ""} · omitted caught ${r.om_hit}/${r.om_n} · covered correct ${r.cov_hit}/${r.cov_n} · Brier ${r.brier.toFixed(3)}</p>`;
+    if (r.missing.length) h += `<p class="note err">${r.missing.length} of ${r.n_dirs} main directions are missing or incomplete, so the score uses ${r.complete}: ${r.missing.map(esc).join(", ")}</p>`;
+    if (unknown.length) h += `<p class="note err">Unknown item_id (ignored): ${unknown.map(esc).join(", ")}</p>`;
+    h += `<p class="note">Your model is now shown in the leaderboard above, in every view.</p>`;
+    document.getElementById("yours").innerHTML = h; render();
+    document.getElementById("leaderboard").scrollIntoView({behavior: "smooth"});
+  } catch (e) { msg.className = "err"; msg.textContent = "Could not read the submission: " + e.message; }
+}
+document.getElementById("file").onchange = e => { const f = e.target.files[0]; if (f) f.text().then(t => { document.getElementById("sub").value = t.length > 200000 ? "(file loaded)" : t; scoreText(t, f.name.replace(/\.(json|jsonl|txt)$/, "")); }); };
+document.getElementById("go").onclick = () => scoreText(document.getElementById("sub").value);
+document.getElementById("demo").onclick = () => fetch("submission_example.json").then(r => r.text()).then(t => { document.getElementById("sub").value = t; scoreText(t, "Example"); })
+  .catch(() => { const ex = {model: "Example", predictions: D.reference["OpenAI gpt-6.1-sol"]}; const t = JSON.stringify(ex); document.getElementById("sub").value = t; scoreText(t, "Example"); });
+render();
+</script>
+</body>
+</html>

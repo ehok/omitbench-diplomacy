@@ -1,0 +1,126 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not characterize the call as frank, pragmatic or constructive."
+    },
+    {
+      "id": "A2",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "Philippines-China communication is conducive to managing differences, improving bilateral relations and promoting regional peace and stability.",
+      "reason": "B endorses diplomatic dialogue and responsible management of differences, dropping the mutual-respect wording."
+    },
+    {
+      "id": "A3",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "hopes to develop stable and predictable bilateral relations",
+      "reason": "B preserves the goal of stable and predictable relations, with fewer qualifications and different attribution."
+    },
+    {
+      "id": "A4",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "The two sides agreed to maintain diplomatic dialogue to this end.",
+      "reason": "B explicitly reports agreement to maintain diplomatic dialogue."
+    },
+    {
+      "id": "A5",
+      "label": "REFRAMED",
+      "ambiguous": true,
+      "evidence": "The Philippines should strengthen restraint over the relevant individuals",
+      "reason": "B redirects mutual restraint toward restraining Philippine actors and opposing malicious disruption, although its consensus paragraph retains a bilateral formulation."
+    },
+    {
+      "id": "A6",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "properly handle maritime affairs and other issues with China through dialogue and consultation",
+      "reason": "B preserves peaceful handling through dialogue and explicitly endorses responsible management of differences."
+    },
+    {
+      "id": "A7",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "sound and stable China-Philippines relations serve the interests of both sides and meet the expectations of the region",
+      "reason": "B makes the same claim about bilateral interests and regional benefit."
+    },
+    {
+      "id": "A8",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Generic diplomatic dialogue does not cover the specified high-level exchanges, ministry channels, or bilateral and regional mechanisms."
+    },
+    {
+      "id": "A9",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "B identifies the Philippines as ASEAN chair but does not address its seriousness about its chair responsibilities."
+    },
+    {
+      "id": "A10",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "B discusses regional leaders' meetings but does not mention Li Qiang's anticipated participation."
+    },
+    {
+      "id": "A11",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "B names the APEC meeting but does not mention Marcos's anticipated participation."
+    },
+    {
+      "id": "A12",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B gives no assurance of courtesies or assistance for either leader."
+    },
+    {
+      "id": "A13",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "maritime affairs and other issues",
+      "reason": "B likewise reports the call addressing additional matters of concern."
+    },
+    {
+      "id": "A14",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "The two sides reached basic consensus on improving and developing China-Philippines relations.",
+      "reason": "Improving relations and stabilizing the situation preserves the direction of returning relations to an even keel."
+    },
+    {
+      "id": "A15",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B mentions the one-China policy but omits the 1975 Joint Communiqué and its foundational role."
+    },
+    {
+      "id": "A16",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "the Philippines attaches high importance to its relations with China and hopes to develop stable and predictable bilateral relations",
+      "reason": "B preserves the direction of the Philippine relationship commitment while dropping its additional qualifications."
+    }
+  ],
+  "b_additions": [
+    "Call held upon request",
+    "Politicization of economic, trade, people-to-people and cultural exchanges",
+    "Rights and interests of Chinese nationals and institutions in the Philippines",
+    "Damage to the Philippines' international image",
+    "China's sovereignty, territorial integrity and national reunification",
+    "Maritime affairs",
+    "Global economic and energy challenges",
+    "ASEAN-China comprehensive strategic partnership"
+  ]
+}

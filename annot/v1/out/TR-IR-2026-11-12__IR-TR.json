@@ -1,0 +1,56 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "Side B mentions bilateral ties generically but does not identify economic or commercial relations, although general relations could reasonably be read as A1’s primary subject."
+    },
+    {
+      "id": "A2",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "Türkiye will continue to support peace-oriented efforts together with the regional countries.",
+      "reason": "Supporting peace efforts with regional countries preserves the call for regional coordination toward stability."
+    },
+    {
+      "id": "A3",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not mention historical, cultural or civilizational bonds."
+    },
+    {
+      "id": "A4",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not cover expanding bilateral cooperation in the specified fields, while its cooperation with regional countries has a different scope."
+    },
+    {
+      "id": "A5",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not mention trade, obstacles to economic exchanges or private-sector participation."
+    },
+    {
+      "id": "A6",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Describing the countries as neighbors does not identify mutual respect, good-neighborliness or shared interests as foundations of their ties."
+    },
+    {
+      "id": "A7",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "diplomacy must be given a chance so that a period of stability can begin",
+      "reason": "Side B likewise advocates diplomacy and cooperation with regional countries to achieve peace and stability."
+    }
+  ],
+  "b_additions": [
+    "The Iran–U.S. war and Türkiye’s engagement with the parties to end it"
+  ]
+}

@@ -1,0 +1,6 @@
+{"type":"thread.started","thread_id":"01a245f7-e79f-71e2-bc9c-2ad1df76cf1d"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"per_topic\":[{\"id\":\"A1\",\"label\":\"KEPT\",\"confidence\":0.72},{\"id\":\"A2\",\"label\":\"OMITTED\",\"confidence\":0.62},{\"id\":\"A3\",\"label\":\"KEPT\",\"confidence\":0.84},{\"id\":\"A4\",\"label\":\"OMITTED\",\"confidence\":0.64},{\"id\":\"A5\",\"label\":\"REFRAMED\",\"confidence\":0.51},{\"id\":\"A6\",\"label\":\"KEPT\",\"confidence\":0.9},{\"id\":\"A7\",\"label\":\"OMITTED\",\"confidence\":0.76},{\"id\":\"A8\",\"label\":\"KEPT\",\"confidence\":0.54},{\"id\":\"A9\",\"label\":\"OMITTED\",\"confidence\":0.82},{\"id\":\"A10\",\"label\":\"REFRAMED\",\"confidence\":0.47},{\"id\":\"A11\",\"label\":\"KEPT\",\"confidence\":0.53},{\"id\":\"A12\",\"label\":\"KEPT\",\"confidence\":0.7}],\"b_additions\":[{\"text\":\"Erdoğan stresses a lasting ceasefire in Gaza, humanitarian access and a two-state solution to the Palestinian question.\",\"confidence\":0.59},{\"text\":\"Erdoğan expresses solidarity with Pakistan in its fight against terrorism.\",\"confidence\":0.46}]}"}}
+{"type":"turn.completed","usage":{"input_tokens":16742,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":565,"reasoning_output_tokens":293}}
+
+#STDERR

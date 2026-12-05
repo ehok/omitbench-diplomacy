@@ -1,0 +1,62 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "ως γέφυρες φιλίας μεταξύ των δύο χωρών",
+      "reason": "Discussing minorities as bridges of friendship between the two countries covers bilateral relations."
+    },
+    {
+      "id": "A2",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention the potential of bilateral relations across fields."
+    },
+    {
+      "id": "A3",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B's commitment to regional dialogue does not cover efforts to advance a bilateral positive agenda."
+    },
+    {
+      "id": "A4",
+      "label": "REFRAMED",
+      "ambiguous": true,
+      "evidence": "ως γέφυρες φιλίας μεταξύ των δύο χωρών",
+      "reason": "B shifts the framing of minorities from a humanitarian priority to their diplomatic role as friendship bridges."
+    },
+    {
+      "id": "A5",
+      "label": "REFRAMED",
+      "ambiguous": true,
+      "evidence": "της ελληνικής μειονότητας της Κωνσταντινούπολης και της μουσουλμανικής μειονότητας της Θράκης ως γέφυρες φιλίας μεταξύ των δύο χωρών",
+      "reason": "B's symmetric friendship framing replaces the expectation of Greek reciprocity and softens A's implied criticism."
+    },
+    {
+      "id": "A6",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not name the Aegean, and its general regional peace language does not cover this specific subject."
+    },
+    {
+      "id": "A7",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B names neither the Aegean nor the Eastern Mediterranean as a zone of stability and prosperity."
+    }
+  ],
+  "b_additions": [
+    "Rising regional tensions and instability",
+    "Regional dialogue, diplomacy and peaceful dispute resolution",
+    "Ecumenical Patriarchate and its significant role",
+    "The countries' geographic proximity and long histories",
+    "NATO alliance",
+    "Shared responsibility for regional peace, security and stability",
+    "Regional benefits of dialogue, trust and stability"
+  ]
+}

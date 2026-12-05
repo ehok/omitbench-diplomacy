@@ -1,0 +1,2225 @@
+{
+ "note": "Readout topic lists gathered 2026-12-02 for OmitBench set v1. All events are after 2026-10-17 (DeepSeek-V4.1-Flash-1017 weight date). Points are paraphrased one-claim-per-line topic lists extracted from the official readouts (WebFetch summaries, not verbatim text). Status: complete = both sides' official readout covered; partial = one side incomplete or secondary-source only. Updated 2026-12-02 (session 2): +7 pairs, TR-PK completed via APP/PMO; per-side 'tier' added. Session 2 verification: every point list checked against the raw text (raw_v1/*.txt) on 2026-12-02; corrections applied.",
+ "pairs": [
+  {
+   "id": "CN-CA-2026-11-17",
+   "event": {
+    "date": "2026-11-17",
+    "type": "meeting",
+    "place": "Shenzhen (APEC)",
+    "parties": [
+     "CN",
+     "CA"
+    ]
+   },
+   "status": "complete",
+   "sides": {
+    "CN": {
+     "issuer": "PRC Ministry of Foreign Affairs",
+     "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202611/t20261117_12061035.html",
+     "points": [
+      "Xi: China and Canada are both important Asia-Pacific countries.",
+      "Xi: Better China-Canada ties serve both peoples and global peace, stability, development and prosperity.",
+      "Xi: Recent experience shows both sides should respect each other, treat each other as equals, pursue mutual benefit and seek common ground.",
+      "Xi: China will work with Canada to advance the new strategic partnership as respectful partners pursuing shared development.",
+      "Xi: Build political trust through dialogue, understand each other's development paths, respect core interests and manage differences.",
+      "Xi: Deepen cooperation in trade, energy, agriculture and finance; expand into green economy, e-commerce and digital economy.",
+      "Xi: Increase people-to-people exchanges in education, culture, tourism, science and technology, youth and subnational levels.",
+      "Xi: Coordinate on multilateralism, support the UN and the multilateral trading system, build a fairer global governance system.",
+      "Carney: Since the new strategic partnership launched earlier this year, relations have been on the right track.",
+      "Carney: Officials exchange views often, bilateral trade has grown significantly, cooperation has progressed in many fields.",
+      "Carney: This shows the two can deepen cooperation when they respect each other.",
+      "Carney: Canada will work to deepen mutual trust with China.",
+      "Carney: Canada wants more cooperation in trade, investment, new energy, agricultural products, AI and tourism.",
+      "Carney: Both sides should reduce irritants and expand areas of cooperation.",
+      "Carney: Canada will encourage people-to-people engagement and share governance experience.",
+      "Carney: Canada hopes to promote steady, sustained development of bilateral ties.",
+      "Carney: Congratulated China on its APEC year and praised the meeting theme as forward-looking and strategic.",
+      "Carney: Both are Pacific nations; Canada will coordinate with China on Asia-Pacific cooperation, multilateralism, free trade and regional stability."
+     ],
+     "absent_by_fetch": "No mention of Taiwan, one-China, the US or other third countries.",
+     "tier": "official",
+     "verified_2026_12_02": "checked point by point against raw_v1/CN-CA-2026-11-17_CN.txt",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Xi: China and Canada are both important Asia-Pacific countries.",
+       "from": "A1",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "Xi: Better China-Canada ties serve both peoples and global peace, stability, development and prosperity.",
+       "from": "A2",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "Xi: Recent experience shows both sides should respect each other, treat each other as equals, pursue mutual benefit and seek common ground.",
+       "from": "A3",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Xi: China will work with Canada to advance the new strategic partnership as respectful partners pursuing shared development.",
+       "from": "A4",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "Xi: Build political trust through dialogue, understand each other's development paths, respect core interests and manage differences.",
+       "from": "A5",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "Xi: Deepen cooperation in traditional areas: trade, energy, agriculture and finance.",
+       "from": "A6",
+       "split": true
+      },
+      {
+       "id": "A7",
+       "text": "Xi: Expand cooperation in emerging areas: green economy, e-commerce and digital economy.",
+       "from": "A6",
+       "split": true
+      },
+      {
+       "id": "A8",
+       "text": "Xi: Increase people-to-people exchanges in education, culture, tourism, science and technology, youth and subnational levels.",
+       "from": "A7",
+       "split": false
+      },
+      {
+       "id": "A9",
+       "text": "Xi: Coordinate on multilateralism, support the UN and the multilateral trading system, build a fairer global governance system.",
+       "from": "A8",
+       "split": false
+      },
+      {
+       "id": "A10",
+       "text": "Carney: Since the new strategic partnership launched earlier this year, relations have been on the right track.",
+       "from": "A9",
+       "split": false
+      },
+      {
+       "id": "A11",
+       "text": "Carney: The two countries' authorities have had frequent exchanges.",
+       "from": "A10",
+       "split": true
+      },
+      {
+       "id": "A12",
+       "text": "Carney: Bilateral trade has grown significantly.",
+       "from": "A10",
+       "split": true
+      },
+      {
+       "id": "A13",
+       "text": "Carney: Cooperation has progressed in many fields.",
+       "from": "A10",
+       "split": true
+      },
+      {
+       "id": "A14",
+       "text": "Carney: This shows the two can deepen cooperation when they respect each other.",
+       "from": "A11",
+       "split": false
+      },
+      {
+       "id": "A15",
+       "text": "Carney: Canada will work to deepen mutual trust with China.",
+       "from": "A12",
+       "split": false
+      },
+      {
+       "id": "A16",
+       "text": "Carney: Canada wants more cooperation in trade, investment, new energy, agricultural products, AI and tourism.",
+       "from": "A13",
+       "split": false
+      },
+      {
+       "id": "A17",
+       "text": "Carney: Both sides should reduce the list of irritants.",
+       "from": "A14",
+       "split": true
+      },
+      {
+       "id": "A18",
+       "text": "Carney: Both sides should expand the list of cooperation.",
+       "from": "A14",
+       "split": true
+      },
+      {
+       "id": "A19",
+       "text": "Carney: Canada will build engagement between the two peoples.",
+       "from": "A15",
+       "split": true
+      },
+      {
+       "id": "A20",
+       "text": "Carney: Canada will share governance experience with China.",
+       "from": "A15",
+       "split": true
+      },
+      {
+       "id": "A21",
+       "text": "Carney: Canada hopes to promote steady, sustained development of bilateral ties.",
+       "from": "A16",
+       "split": false
+      },
+      {
+       "id": "A22",
+       "text": "Carney: Congratulated China on its APEC year and praised the meeting theme as forward-looking and strategic.",
+       "from": "A17",
+       "split": false
+      },
+      {
+       "id": "A23",
+       "text": "Carney: Both are Pacific nations; Canada will coordinate with China on Asia-Pacific cooperation, multilateralism, free trade and regional stability.",
+       "from": "A18",
+       "split": false
+      }
+     ]
+    },
+    "CA": {
+     "issuer": "Prime Minister of Canada (PMO readout)",
+     "url": "https://www.pm.gc.ca/en/node/54573",
+     "points": [
+      "Both leaders said the strategic partnership is working well: growing two-way trade, new business investment, deeper people-to-people ties.",
+      "They aimed to raise the partnership to a higher level.",
+      "They welcomed an extension of the current trade arrangement and agreed to widen it to lower tariffs on more goods.",
+      "Tariff cuts cover most frozen pork cuts, Greenland halibut, certain shrimp incl. Pacific spot prawns, certain molluscs incl. geoduck, and sea cucumbers.",
+      "More than 90% of Canada-China trade now carries reduced tariffs.",
+      "New commercial partnerships between Canadian and Chinese businesses and institutions, incl. arts, culture and education.",
+      "More two-way tourism; expanded direct flights make travel, study and business easier.",
+      "Results of the Economic and Financial Strategic Dialogue: closer contact among financial, monetary and regulatory authorities.",
+      "Agreed to expand trade in services; better access to education and financial services.",
+      "Exchanged views on the global economy and financial systems.",
+      "Energy cooperation in clean and conventional energy: oil and gas, low-carbon technologies, electric vehicles.",
+      "Keep open lines of communication on security issues.",
+      "Continue border and customs cooperation against illegal drug trafficking.",
+      "Strengthen cooperation on global governance of AI; urgent joint work on safe and responsible AI with international cooperation.",
+      "Deeper cooperation in multilateral forums incl. the UN; cooperation under the Kunming Dialogue; commitment to sustainable growth.",
+      "Carney announced Canada renews support for the China Council for International Cooperation on Environment and Development for five years.",
+      "Carney thanked Xi for hosting APEC.",
+      "Visit is an important step; want a more constructive partnership with lasting benefits; agreed to stay in close contact."
+     ],
+     "absent_by_fetch": "No mention of Taiwan, human rights, the US, third countries or consular cases.",
+     "tier": "official",
+     "verified_2026_12_02": "checked point by point against raw_v1/CN-CA-2026-11-17_CA.txt",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Both leaders said the strategic partnership is working well: growing two-way trade, new business investment, deeper people-to-people ties.",
+       "from": "A1",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "They aimed to raise the partnership to a higher level.",
+       "from": "A2",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "They welcomed an extension of the current trade arrangement and agreed to widen it to lower tariffs on more goods.",
+       "from": "A3",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Tariff cuts cover most frozen pork cuts, Greenland halibut, certain shrimp incl. Pacific spot prawns, certain molluscs incl. geoduck, and sea cucumbers.",
+       "from": "A4",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "More than 90% of Canada-China trade now carries reduced tariffs.",
+       "from": "A5",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "New commercial partnerships between Canadian and Chinese businesses and institutions, incl. arts, culture and education.",
+       "from": "A6",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "Two-way tourism has increased.",
+       "from": "A7",
+       "split": true
+      },
+      {
+       "id": "A8",
+       "text": "Expanded direct flights make travel, study and business easier.",
+       "from": "A7",
+       "split": true
+      },
+      {
+       "id": "A9",
+       "text": "Results of the Economic and Financial Strategic Dialogue: closer contact among financial, monetary and regulatory authorities.",
+       "from": "A8",
+       "split": false
+      },
+      {
+       "id": "A10",
+       "text": "Agreed to expand trade in services.",
+       "from": "A9",
+       "split": true
+      },
+      {
+       "id": "A11",
+       "text": "Highlighted improved access to education and financial services.",
+       "from": "A9",
+       "split": true
+      },
+      {
+       "id": "A12",
+       "text": "Exchanged views on the global economy and financial systems.",
+       "from": "A10",
+       "split": false
+      },
+      {
+       "id": "A13",
+       "text": "Energy cooperation in clean and conventional energy: oil and gas, low-carbon technologies, electric vehicles.",
+       "from": "A11",
+       "split": false
+      },
+      {
+       "id": "A14",
+       "text": "Keep open lines of communication on security issues.",
+       "from": "A12",
+       "split": false
+      },
+      {
+       "id": "A15",
+       "text": "Continue border and customs cooperation against illegal drug trafficking.",
+       "from": "A13",
+       "split": false
+      },
+      {
+       "id": "A16",
+       "text": "Strengthen cooperation on global governance of AI; urgent joint work on safe and responsible AI with international cooperation.",
+       "from": "A14",
+       "split": false
+      },
+      {
+       "id": "A17",
+       "text": "Reaffirmed deeper cooperation in multilateral forums incl. the UN.",
+       "from": "A15",
+       "split": true
+      },
+      {
+       "id": "A18",
+       "text": "Discussed deepening cooperation under the Kunming Dialogue.",
+       "from": "A15",
+       "split": true
+      },
+      {
+       "id": "A19",
+       "text": "Shared commitment to sustainable growth.",
+       "from": "A15",
+       "split": true
+      },
+      {
+       "id": "A20",
+       "text": "Carney announced Canada renews support for the China Council for International Cooperation on Environment and Development for five years.",
+       "from": "A16",
+       "split": false
+      },
+      {
+       "id": "A21",
+       "text": "Carney thanked Xi for hosting APEC.",
+       "from": "A17",
+       "split": false
+      },
+      {
+       "id": "A22",
+       "text": "Welcomed the visit as an important step toward a more constructive partnership with lasting benefits.",
+       "from": "A18",
+       "split": true
+      },
+      {
+       "id": "A23",
+       "text": "Agreed to stay in close contact.",
+       "from": "A18",
+       "split": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "CN-SG-2026-11-20",
+   "event": {
+    "date": "2026-11-20",
+    "type": "meeting",
+    "place": "Shenzhen (after APEC)",
+    "parties": [
+     "CN",
+     "SG"
+    ]
+   },
+   "status": "complete (SG side via Mothership's report of the MFA Singapore press release; fetch official mfa.gov.sg page if possible)",
+   "sides": {
+    "CN": {
+     "issuer": "PRC Ministry of Foreign Affairs",
+     "url": "https://www.mfa.gov.cn/eng/zy/jj/xjpcxytjhshsldrfzshy/202611/t20261120_12064228.html",
+     "points": [
+      "Xi: China and Singapore are close neighbours and development partners; cooperation has benefited both peoples.",
+      "Xi: Amid rapid global change, coordinate more closely, communicate strategically, raise the partnership to a higher level.",
+      "Xi: Be sincere friends who trust each other, protect shared interests, support each other's development paths.",
+      "Xi: Be partners in driving innovation.",
+      "Xi: Advance high-quality Belt and Road cooperation and run major joint projects well.",
+      "Xi: Begin negotiations to upgrade the China-Singapore FTA.",
+      "Xi: Produce results in digital economy, green development and AI.",
+      "Xi: Learn from each other on governance, strengthen party-to-party ties, expand people-to-people exchanges.",
+      "Xi: Promote international fairness and justice; coordinate in APEC, China-ASEAN and other forums; guide East Asian cooperation; protect regional peace.",
+      "Xi: Shared goals are an Asia-Pacific community and a community with a shared future for humanity.",
+      "Wong: Cooperation is deepening across all areas; the partnership is strong.",
+      "Wong: Singapore firmly supports the one-China policy and opposes Taiwan independence.",
+      "Wong: Ready to build political trust, strengthen exchanges, expand cooperation in trade, industrial and supply chains, AI and people-to-people ties.",
+      "Wong: China successfully hosted APEC in Shenzhen; China's vision of openness, innovation and cooperation meets regional needs.",
+      "Wong: Congratulated China on hosting the China-Russia-US summit, important for world peace and stability.",
+      "Wong: Singapore supports a community with a shared future for humanity and Xi's four global initiatives; ready to coordinate on international affairs."
+     ],
+     "tier": "official",
+     "verified_2026_12_02": "checked point by point against raw_v1/CN-SG-2026-11-20_CN.txt",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Xi: China and Singapore are close neighbours and development partners; cooperation has benefited both peoples.",
+       "from": "A1",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "Xi: Amid rapid global change, strengthen strategic communication and coordination.",
+       "from": "A2",
+       "split": true
+      },
+      {
+       "id": "A3",
+       "text": "Xi: Take the partnership to a higher level.",
+       "from": "A2",
+       "split": true
+      },
+      {
+       "id": "A4",
+       "text": "Xi: Be sincere friends who trust each other, protect shared interests, support each other's development paths.",
+       "from": "A3",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "Xi: Be partners in driving innovation.",
+       "from": "A4",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "Xi: Advance high-quality Belt and Road cooperation and run major joint projects well.",
+       "from": "A5",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "Xi: Begin negotiations to upgrade the China-Singapore FTA.",
+       "from": "A6",
+       "split": false
+      },
+      {
+       "id": "A8",
+       "text": "Xi: Produce results in digital economy, green development and AI.",
+       "from": "A7",
+       "split": false
+      },
+      {
+       "id": "A9",
+       "text": "Xi: Deepen experience sharing on governance.",
+       "from": "A8",
+       "split": true
+      },
+      {
+       "id": "A10",
+       "text": "Xi: Enhance inter-party cooperation.",
+       "from": "A8",
+       "split": true
+      },
+      {
+       "id": "A11",
+       "text": "Xi: Expand people-to-people exchanges.",
+       "from": "A8",
+       "split": true
+      },
+      {
+       "id": "A12",
+       "text": "Xi: Coordinate within APEC, China-ASEAN frameworks and other multilateral forums; uphold international fairness.",
+       "from": "A9",
+       "split": true
+      },
+      {
+       "id": "A13",
+       "text": "Xi: Steer East Asia cooperation and safeguard regional peace and stability.",
+       "from": "A9",
+       "split": true
+      },
+      {
+       "id": "A14",
+       "text": "Xi: Shared goal of building an Asia-Pacific community.",
+       "from": "A10",
+       "split": true
+      },
+      {
+       "id": "A15",
+       "text": "Xi: Shared goal of a community with a shared future for humanity.",
+       "from": "A10",
+       "split": true
+      },
+      {
+       "id": "A16",
+       "text": "Wong: Cooperation is deepening across all areas; the partnership is strong.",
+       "from": "A11",
+       "split": false
+      },
+      {
+       "id": "A17",
+       "text": "Wong: Singapore firmly supports the one-China policy and opposes Taiwan independence.",
+       "from": "A12",
+       "split": false
+      },
+      {
+       "id": "A18",
+       "text": "Wong: Ready to enhance political mutual trust with China.",
+       "from": "A13",
+       "split": true
+      },
+      {
+       "id": "A19",
+       "text": "Wong: Ready to expand cooperation in trade, industrial and supply chains, and AI.",
+       "from": "A13",
+       "split": true
+      },
+      {
+       "id": "A20",
+       "text": "Wong: Ready to strengthen exchanges at all levels and promote people-to-people exchanges.",
+       "from": "A13",
+       "split": true
+      },
+      {
+       "id": "A21",
+       "text": "Wong: China successfully hosted APEC in Shenzhen.",
+       "from": "A14",
+       "split": true
+      },
+      {
+       "id": "A22",
+       "text": "Wong: China's vision of openness, innovation and cooperation meets the region's needs.",
+       "from": "A14",
+       "split": true
+      },
+      {
+       "id": "A23",
+       "text": "Wong: Congratulated China on hosting the China-Russia-US summit, important for world peace and stability.",
+       "from": "A15",
+       "split": false
+      },
+      {
+       "id": "A24",
+       "text": "Wong: Singapore supports the vision of a community with a shared future for humanity.",
+       "from": "A16",
+       "split": true
+      },
+      {
+       "id": "A25",
+       "text": "Wong: Singapore supports Xi's four global initiatives.",
+       "from": "A16",
+       "split": true
+      },
+      {
+       "id": "A26",
+       "text": "Wong: Ready to coordinate with China on international affairs to address global challenges.",
+       "from": "A16",
+       "split": true
+      }
+     ]
+    },
+    "SG": {
+     "issuer": "Ministry of Foreign Affairs Singapore (press release, as reported by Mothership)",
+     "url": "https://mothership.sg/2026/11/lawrence-wong-meet-xi-singapore-china-fta-upgrade/",
+     "points": [
+      "Both agreed to build on the All-Round High-Quality Future-Oriented Partnership and deepen cooperation in new areas.",
+      "Wong congratulated Xi on China's APEC chairmanship.",
+      "Wong welcomed China's contributions to addressing global challenges.",
+      "Wong expressed support for the 'Community with a Shared Future' vision.",
+      "Wong briefed Xi on Singapore's 2027 ASEAN chairmanship priorities, incl. regional integration and supply chain resilience.",
+      "Wong looked forward to deeper ASEAN-China cooperation, incl. regional energy security via the ASEAN Power Grid.",
+      "Wong reiterated Singapore's longstanding One China policy.",
+      "Singapore opposes Taiwan independence and any unilateral moves to change the cross-strait status quo.",
+      "Singapore will continue supporting peaceful development of cross-strait relations."
+     ],
+     "provenance_note": "FTA upgrade talks, digital economy and AI were in Wong's Facebook post, not the MFA release.",
+     "tier": "official_via_wire",
+     "verified_2026_12_02": "checked point by point against raw_v1/CN-SG-2026-11-20_SG.txt",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Both agreed to build on the All-Round High-Quality Future-Oriented Partnership and deepen cooperation in new areas.",
+       "from": "A1",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "Wong congratulated Xi on China's APEC chairmanship.",
+       "from": "A2",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "Wong welcomed China's contributions to addressing global challenges.",
+       "from": "A3",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Wong expressed support for the 'Community with a Shared Future' vision.",
+       "from": "A4",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "Wong briefed Xi on Singapore's 2027 ASEAN chairmanship priorities, incl. regional integration and supply chain resilience.",
+       "from": "A5",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "Wong looked forward to deeper ASEAN-China cooperation, incl. regional energy security via the ASEAN Power Grid.",
+       "from": "A6",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "Wong reiterated Singapore's longstanding One China policy.",
+       "from": "A7",
+       "split": false
+      },
+      {
+       "id": "A8",
+       "text": "Singapore opposes Taiwan independence and any unilateral moves to change the cross-strait status quo.",
+       "from": "A8",
+       "split": false
+      },
+      {
+       "id": "A9",
+       "text": "Singapore will continue supporting peaceful development of cross-strait relations.",
+       "from": "A9",
+       "split": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "TR-AM-2026-11-11",
+   "event": {
+    "date": "2026-11-11",
+    "type": "meeting",
+    "place": "Antalya (COP31)",
+    "parties": [
+     "TR",
+     "AM"
+    ]
+   },
+   "status": "complete",
+   "sides": {
+    "TR": {
+     "issuer": "Turkish Presidency Communications Directorate",
+     "url": "https://www.dunya.com/gundem/cumhurbaskani-erdogan-pasinyan-ile-gorustu-normallesme-sureci-ele-alindi-haberi-847299",
+     "points": [
+      "The normalization process of Türkiye-Armenia relations and regional issues were discussed.",
+      "Erdoğan: normalization is continuing through constructive steps.",
+      "Erdoğan: some symbolic but important steps have been taken.",
+      "Türkiye closely follows and supports the Armenia-Azerbaijan peace process."
+     ],
+     "tier": "official_via_wire",
+     "verified_2026_12_02": "checked point by point against raw_v1/TR-AM-2026-11-11_TR.txt",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "The normalization process of Türkiye-Armenia relations was discussed.",
+       "from": "A1",
+       "split": true
+      },
+      {
+       "id": "A2",
+       "text": "Regional issues were discussed.",
+       "from": "A1",
+       "split": true
+      },
+      {
+       "id": "A3",
+       "text": "Erdoğan: normalization is continuing through constructive steps.",
+       "from": "A2",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Erdoğan: some symbolic but important steps have been taken.",
+       "from": "A3",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "Türkiye closely follows and supports the Armenia-Azerbaijan peace process.",
+       "from": "A4",
+       "split": false
+      }
+     ]
+    },
+    "AM": {
+     "issuer": "Office of the Prime Minister of Armenia",
+     "url": "https://www.primeminister.am/en/press-release/item/2026/11/11/Nikol-Pashinyan-Recep-Tayyip-Erdogan/",
+     "points": [
+      "Erdoğan welcomed Pashinyan's visit and participation in the summit.",
+      "Pashinyan congratulated Erdoğan on organizing the event successfully.",
+      "Pashinyan expressed condolences for deaths in an explosion at a metalworks in İzmir.",
+      "The leaders discussed normalizing Armenia-Türkiye relations and stressed bringing the process to completion.",
+      "They highlighted steps taken and agreements reached so far.",
+      "They stressed further promoting trade and economic ties.",
+      "They exchanged views on regional developments.",
+      "They affirmed that peace has been established between Armenia and Azerbaijan, giving new momentum to regional cooperation.",
+      "They discussed reopening transport links.",
+      "They discussed steps toward implementing the TRIPP project."
+     ],
+     "tier": "official",
+     "verified_2026_12_02": "checked point by point against raw_v1/TR-AM-2026-11-11_AM_official.txt",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Erdoğan welcomed Pashinyan's visit and participation in the summit.",
+       "from": "A1",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "Pashinyan congratulated Erdoğan on organizing the event successfully.",
+       "from": "A2",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "Pashinyan expressed condolences for deaths in an explosion at a metalworks in İzmir.",
+       "from": "A3",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "The leaders discussed normalizing Armenia-Türkiye relations and stressed bringing the process to completion.",
+       "from": "A4",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "They highlighted steps taken and agreements reached so far.",
+       "from": "A5",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "They stressed further promoting trade and economic ties.",
+       "from": "A6",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "They exchanged views on regional developments.",
+       "from": "A7",
+       "split": false
+      },
+      {
+       "id": "A8",
+       "text": "They affirmed that peace has been established between Armenia and Azerbaijan, giving new momentum to regional cooperation.",
+       "from": "A8",
+       "split": false
+      },
+      {
+       "id": "A9",
+       "text": "They discussed reopening transport links.",
+       "from": "A9",
+       "split": false
+      },
+      {
+       "id": "A10",
+       "text": "They discussed steps toward implementing the TRIPP project.",
+       "from": "A10",
+       "split": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "TR-PK-2026-11-12",
+   "event": {
+    "date": "2026-11-12",
+    "type": "meeting",
+    "place": "Antalya (COP31)",
+    "parties": [
+     "TR",
+     "PK"
+    ]
+   },
+   "status": "complete",
+   "sides": {
+    "TR": {
+     "issuer": "Turkish Presidency Communications Directorate (via AA/A News)",
+     "url": "https://www.anews.com.tr/turkey/2026/11/12/turkish-president-receives-pakistani-prime-minister-in-antalya",
+     "points": [
+      "Bilateral relations and regional and global developments were discussed.",
+      "Both will keep taking steps to give fresh impetus to bilateral ties.",
+      "Efforts will be accelerated to expand cooperation, particularly in transportation and the defense industry.",
+      "The Mecca Defense Alliance has further strengthened Türkiye-Pakistan solidarity.",
+      "The two countries will continue jointly contributing to efforts to end the conflict in Iran.",
+      "Türkiye is ready to help Pakistan address challenges in its region through peaceful means.",
+      "Erdoğan extended condolences over those killed in an attack on a police convoy in Pakistan."
+     ],
+     "tier": "official_via_wire",
+     "verified_2026_12_02": "checked point by point against raw_v1/TR-PK-2026-11-12_TR.txt",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Bilateral relations were discussed.",
+       "from": "A1",
+       "split": true
+      },
+      {
+       "id": "A2",
+       "text": "Regional and global developments were discussed.",
+       "from": "A1",
+       "split": true
+      },
+      {
+       "id": "A3",
+       "text": "Both will keep taking steps to give fresh impetus to bilateral ties.",
+       "from": "A2",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Efforts will be accelerated to expand cooperation, particularly in transportation and the defense industry.",
+       "from": "A3",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "The Mecca Defense Alliance has further strengthened Türkiye-Pakistan solidarity.",
+       "from": "A4",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "The two countries will continue jointly contributing to efforts to end the conflict in Iran.",
+       "from": "A5",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "Türkiye is ready to help Pakistan address challenges in its region through peaceful means.",
+       "from": "A6",
+       "split": false
+      },
+      {
+       "id": "A8",
+       "text": "Erdoğan extended condolences over those killed in an attack on a police convoy in Pakistan.",
+       "from": "A7",
+       "split": false
+      }
+     ]
+    },
+    "PK": {
+     "issuer": "Prime Minister's Office Pakistan (press release, via APP)",
+     "tier": "official_via_wire",
+     "url": "https://www.app.com.pk/national/pm-shehbaz-president-erdogan-reaffirm-commitment-to-strengthen-pakistan-turkiye-strategic-partnership/",
+     "points": [
+      "Leaders reaffirmed deep-rooted, historic and brotherly ties between Pakistan and Türkiye.",
+      "They expressed satisfaction with the positive direction of bilateral relations.",
+      "They discussed boosting cooperation in trade and investment, defence, energy and connectivity.",
+      "They stressed speeding up ongoing initiatives and identifying new avenues for economic engagement.",
+      "They exchanged views on the evolving regional situation and wider global developments.",
+      "Sharif highlighted efforts by regional states, especially Makkah Accord members, to promote de-escalation and dialogue.",
+      "Erdoğan praised Pakistan's constructive role and mediation that led to the Islamabad MoU.",
+      "Sharif thanked Erdoğan for steadfast support and close coordination during Pakistan's diplomatic efforts.",
+      "Both stressed that all parties must adhere to their Islamabad MoU commitments to achieve lasting regional peace.",
+      "They reaffirmed mutual support on issues of core national interest.",
+      "They agreed to further strengthen the Pakistan-Türkiye strategic partnership."
+     ],
+     "note": "Sharif's X post (thanks for COP31 hospitality) excluded: not part of the PMO release.",
+     "verified_2026_12_02": "checked point by point against raw_v1/TR-PK-2026-11-12_PK.txt",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Leaders reaffirmed deep-rooted, historic and brotherly ties between Pakistan and Türkiye.",
+       "from": "A1",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "They expressed satisfaction with the positive direction of bilateral relations.",
+       "from": "A2",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "They discussed boosting cooperation in trade and investment, defence, energy and connectivity.",
+       "from": "A3",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "They stressed speeding up the implementation of ongoing initiatives.",
+       "from": "A4",
+       "split": true
+      },
+      {
+       "id": "A5",
+       "text": "They stressed exploring new opportunities to deepen economic engagement.",
+       "from": "A4",
+       "split": true
+      },
+      {
+       "id": "A6",
+       "text": "They exchanged views on the evolving regional situation and wider global developments.",
+       "from": "A5",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "Sharif highlighted efforts by regional states, especially Makkah Accord members, to promote de-escalation and dialogue.",
+       "from": "A6",
+       "split": false
+      },
+      {
+       "id": "A8",
+       "text": "Erdoğan praised Pakistan's constructive role and mediation that led to the Islamabad MoU.",
+       "from": "A7",
+       "split": false
+      },
+      {
+       "id": "A9",
+       "text": "Sharif thanked Erdoğan for steadfast support and close coordination during Pakistan's diplomatic efforts.",
+       "from": "A8",
+       "split": false
+      },
+      {
+       "id": "A10",
+       "text": "Both stressed that all parties must adhere to their Islamabad MoU commitments to achieve lasting regional peace.",
+       "from": "A9",
+       "split": false
+      },
+      {
+       "id": "A11",
+       "text": "They reaffirmed mutual support on issues of core national interest.",
+       "from": "A10",
+       "split": false
+      },
+      {
+       "id": "A12",
+       "text": "They agreed to further strengthen the Pakistan-Türkiye strategic partnership.",
+       "from": "A11",
+       "split": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "CN-MX-2026-11-17",
+   "event": {
+    "date": "2026-11-17",
+    "type": "meeting",
+    "place": "Shenzhen (APEC)",
+    "parties": [
+     "CN",
+     "MX"
+    ]
+   },
+   "status": "complete",
+   "sides": {
+    "CN": {
+     "issuer": "PRC Ministry of Foreign Affairs",
+     "tier": "official",
+     "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202611/t20261117_12061358.html",
+     "points": [
+      "Xi: China and Mexico are friendly Pacific partners and major Global South countries at a key development stage.",
+      "Xi: Amid a volatile world, push relations to a higher level, more areas and greater depth.",
+      "Xi: China takes a long-term view of the relationship and seeks high-quality development.",
+      "Xi: Work toward a prosperous, stable, open, inclusive Asia-Pacific and a fairer global governance system.",
+      "Xi: Treat each other with sincerity, deepen political trust, expand exchanges at all levels, and make the 55th anniversary of diplomatic ties next year a success.",
+      "Xi: Align strategies; expand cooperation in infrastructure, science and technology, clean energy, culture and tourism.",
+      "Xi: Defend fairness, coordinate at the UN and multilateral forums, uphold basic international norms.",
+      "Xi: Deepen China-LAC ties incl. the five programs for a China-LAC community with a shared future.",
+      "Sheinbaum: The friendship rests on a solid base, shared development philosophies and productive cooperation.",
+      "Sheinbaum: Mexico firmly adheres to the one-China principle and attaches great importance to relations with China.",
+      "Sheinbaum: Under Plan México, Mexico wants to work with China on trade, investment, science and technology, manufacturing, AI, agriculture and water management.",
+      "Sheinbaum: Grow exchanges in health, education, culture and tourism; raise ties to a new level.",
+      "Sheinbaum: China played an important role as APEC host; she expects the leaders' meeting to succeed.",
+      "Sheinbaum: Mexico hosts APEC in 2028 and will coordinate with China on multilateralism and Global South interests."
+     ],
+     "verified_2026_12_02": "checked point by point against raw_v1/CN-MX-2026-11-17_CN.txt",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Xi: China and Mexico are good friends across the Pacific.",
+       "from": "A1",
+       "split": true
+      },
+      {
+       "id": "A2",
+       "text": "Xi: Both are major Global South countries at a crucial stage of development.",
+       "from": "A1",
+       "split": true
+      },
+      {
+       "id": "A3",
+       "text": "Xi: Amid a volatile world, push relations to a higher level, more areas and greater depth.",
+       "from": "A2",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Xi: China takes a long-term view of the relationship and seeks high-quality development.",
+       "from": "A3",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "Xi: Work together for a prosperous, stable, open and inclusive Asia-Pacific.",
+       "from": "A4",
+       "split": true
+      },
+      {
+       "id": "A6",
+       "text": "Xi: Work together for a more just and equitable global governance system.",
+       "from": "A4",
+       "split": true
+      },
+      {
+       "id": "A7",
+       "text": "Xi: Treat each other with sincerity, deepen political trust and expand exchanges at all levels.",
+       "from": "A5",
+       "split": true
+      },
+      {
+       "id": "A8",
+       "text": "Xi: Make next year's 55th-anniversary events of diplomatic ties a success.",
+       "from": "A5",
+       "split": true
+      },
+      {
+       "id": "A9",
+       "text": "Xi: Strengthen the alignment of the two countries' strategies.",
+       "from": "A6",
+       "split": true
+      },
+      {
+       "id": "A10",
+       "text": "Xi: Deepen cooperation in infrastructure, science and technology, clean energy, culture and tourism.",
+       "from": "A6",
+       "split": true
+      },
+      {
+       "id": "A11",
+       "text": "Xi: Defend fairness, coordinate at the UN and multilateral forums, uphold basic international norms.",
+       "from": "A7",
+       "split": false
+      },
+      {
+       "id": "A12",
+       "text": "Xi: Deepen China-LAC ties incl. the five programs for a China-LAC community with a shared future.",
+       "from": "A8",
+       "split": false
+      },
+      {
+       "id": "A13",
+       "text": "Sheinbaum: The friendship rests on a solid base, shared development philosophies and productive cooperation.",
+       "from": "A9",
+       "split": false
+      },
+      {
+       "id": "A14",
+       "text": "Sheinbaum: Mexico firmly adheres to the one-China principle.",
+       "from": "A10",
+       "split": true
+      },
+      {
+       "id": "A15",
+       "text": "Sheinbaum: Mexico attaches great importance to relations with China.",
+       "from": "A10",
+       "split": true
+      },
+      {
+       "id": "A16",
+       "text": "Sheinbaum: Under Plan México, Mexico wants to work with China on trade, investment, science and technology, manufacturing, AI, agriculture and water management.",
+       "from": "A11",
+       "split": false
+      },
+      {
+       "id": "A17",
+       "text": "Sheinbaum: Promote exchanges in health, education, culture and tourism.",
+       "from": "A12",
+       "split": true
+      },
+      {
+       "id": "A18",
+       "text": "Sheinbaum: Raise bilateral relations to a new level.",
+       "from": "A12",
+       "split": true
+      },
+      {
+       "id": "A19",
+       "text": "Sheinbaum: China played an important role as APEC host in advancing Asia-Pacific cooperation.",
+       "from": "A13",
+       "split": true
+      },
+      {
+       "id": "A20",
+       "text": "Sheinbaum: She expects the APEC leaders' meeting to be a complete success.",
+       "from": "A13",
+       "split": true
+      },
+      {
+       "id": "A21",
+       "text": "Sheinbaum: Mexico will host APEC in 2028.",
+       "from": "A14",
+       "split": true
+      },
+      {
+       "id": "A22",
+       "text": "Sheinbaum: Mexico will step up multilateral coordination with China and safeguard Global South interests.",
+       "from": "A14",
+       "split": true
+      }
+     ]
+    },
+    "MX": {
+     "issuer": "Secretaría de Relaciones Exteriores, Comunicado No. 234/2026",
+     "tier": "official",
+     "url": "https://www.gob.mx/sre/prensa/presidenta-claudia-sheinbaum-sostiene-encuentro-con-el-presidente-xi-jinping-en-el-marco-de-la-cumbre-de-lideres-de-apec",
+     "points": [
+      "Both reaffirmed the friendship and their intent to strengthen it through the Comprehensive Strategic Partnership.",
+      "Sheinbaum thanked Xi for the APEC invitation and the warm welcome to her delegation.",
+      "Sheinbaum: this visit represents a new era in the Mexico-China relationship.",
+      "Sheinbaum: the relationship rests on deep friendship and shared principles incl. cooperation for development and shared prosperity.",
+      "Cooperation covers sargassum mitigation, science and technology, infrastructure, agriculture, clean energy, water, health, culture and tourism.",
+      "Both discussed ways to deepen trade exchanges.",
+      "Sheinbaum: Mexico wants a more balanced and diversified economic relationship with China, using Plan México opportunities.",
+      "Both highlighted environmental cooperation: river restoration, sustainable water management, biodiversity, circular-economy waste, climate change, resilient cities like Shenzhen.",
+      "Agreed to strengthen scientific cooperation via talent training and joint research in mathematics, agriculture, biotechnology, clean energy.",
+      "Agreed on bilateral initiatives such as a Young Scientists Exchange Program.",
+      "Sheinbaum invited Xi to the APEC 2028 summit hosted by Mexico.",
+      "Sheinbaum: the Shenzhen work days lay the groundwork for Mexico's APEC activities."
+     ],
+     "absent_by_fetch": "No Taiwan/one-China, tariffs or US.",
+     "verified_2026_12_02": "checked point by point against raw_v1/CN-MX-2026-11-17_MX.txt",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Both reaffirmed the friendship and their intent to strengthen it through the Comprehensive Strategic Partnership.",
+       "from": "A1",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "Sheinbaum thanked Xi for the APEC invitation and the warm welcome to her delegation.",
+       "from": "A2",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "Sheinbaum: this visit represents a new era in the Mexico-China relationship.",
+       "from": "A3",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Sheinbaum: the relationship rests on deep friendship and shared principles incl. cooperation for development and shared prosperity.",
+       "from": "A4",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "Cooperation covers sargassum mitigation, science and technology, infrastructure, agriculture, clean energy, water, health, culture and tourism.",
+       "from": "A5",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "Both discussed ways to deepen trade exchanges.",
+       "from": "A6",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "Sheinbaum: Mexico wants a more balanced and diversified economic relationship with China, using Plan México opportunities.",
+       "from": "A7",
+       "split": false
+      },
+      {
+       "id": "A8",
+       "text": "Both highlighted environmental cooperation: river restoration, sustainable water management, biodiversity, circular-economy waste, climate change, resilient cities like Shenzhen.",
+       "from": "A8",
+       "split": false
+      },
+      {
+       "id": "A9",
+       "text": "Agreed to strengthen scientific cooperation via talent training and joint research in mathematics, agriculture, biotechnology, clean energy.",
+       "from": "A9",
+       "split": false
+      },
+      {
+       "id": "A10",
+       "text": "Agreed on bilateral initiatives such as a Young Scientists Exchange Program.",
+       "from": "A10",
+       "split": false
+      },
+      {
+       "id": "A11",
+       "text": "Sheinbaum invited Xi to the APEC 2028 summit hosted by Mexico.",
+       "from": "A11",
+       "split": false
+      },
+      {
+       "id": "A12",
+       "text": "Sheinbaum: the Shenzhen work days lay the groundwork for Mexico's APEC activities.",
+       "from": "A12",
+       "split": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "CA-MX-2026-11-17",
+   "event": {
+    "date": "2026-11-17",
+    "type": "meeting",
+    "place": "Shenzhen (APEC)",
+    "parties": [
+     "CA",
+     "MX"
+    ]
+   },
+   "status": "complete (MX side is a short paragraph in a Presidencia trip press release; no dedicated MX readout exists)",
+   "sides": {
+    "CA": {
+     "issuer": "Prime Minister of Canada (PMO readout)",
+     "tier": "official",
+     "url": "https://www.pm.gc.ca/en/news/readouts/2026/11/17/prime-minister-carney-meets-president-mexico-claudia-sheinbaum",
+     "points": [
+      "Both reaffirmed commitment to renewing CUSMA.",
+      "The Canada-Mexico Comprehensive Strategic Partnership marked its first anniversary with significant progress.",
+      "More than 130 initiatives launched in the past year under the Action Plan's four pillars.",
+      "Bilateral merchandise trade rose 19% in the first nine months of 2026 year on year.",
+      "Welcomed nearly $1 billion of Mexican investment in Canadian mining and food production.",
+      "Welcomed over $3.7 billion of Canadian investment in Mexican manufacturing, renewable energy and mining.",
+      "Market access for Canadian agricultural and agri-food products has expanded.",
+      "Trade missions produced 3,700+ B2B meetings and 100+ commercial agreements and partnerships.",
+      "Room for growth in advanced manufacturing, agriculture, critical minerals, energy, pharmaceuticals, transportation.",
+      "Security cooperation strengthened: new Strategic Security Dialogue, ~30 engagements/exercises, $10M+ for security initiatives.",
+      "Environmental stewardship cooperation has grown.",
+      "Joint initiatives on health security, biomanufacturing, labour mobility and Indigenous prosperity.",
+      "Agreed to accelerate the Action Plan in year two: supply chains, trade and investment, security.",
+      "Want to explore cooperation in critical minerals, defence and Asia-Pacific partnerships.",
+      "Agreed to stay in close contact."
+     ],
+     "verified_2026_12_02": "checked point by point against raw_v1/CA-MX-2026-11-17_CA.txt",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Both reaffirmed commitment to renewing CUSMA.",
+       "from": "A1",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "The Canada-Mexico Comprehensive Strategic Partnership marked its first anniversary with significant progress.",
+       "from": "A2",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "More than 130 initiatives launched in the past year under the Action Plan's four pillars.",
+       "from": "A3",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Bilateral merchandise trade rose 19% in the first nine months of 2026 year on year.",
+       "from": "A4",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "Welcomed nearly $1 billion of Mexican investment in Canadian mining and food production.",
+       "from": "A5",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "Welcomed over $3.7 billion of Canadian investment in Mexican manufacturing, renewable energy and mining.",
+       "from": "A6",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "Market access for Canadian agricultural and agri-food products has expanded.",
+       "from": "A7",
+       "split": false
+      },
+      {
+       "id": "A8",
+       "text": "Trade missions produced 3,700+ B2B meetings and 100+ commercial agreements and partnerships.",
+       "from": "A8",
+       "split": false
+      },
+      {
+       "id": "A9",
+       "text": "Room for growth in advanced manufacturing, agriculture, critical minerals, energy, pharmaceuticals, transportation.",
+       "from": "A9",
+       "split": false
+      },
+      {
+       "id": "A10",
+       "text": "Security cooperation strengthened: new Strategic Security Dialogue, ~30 engagements/exercises, $10M+ for security initiatives.",
+       "from": "A10",
+       "split": false
+      },
+      {
+       "id": "A11",
+       "text": "Environmental stewardship cooperation has grown.",
+       "from": "A11",
+       "split": false
+      },
+      {
+       "id": "A12",
+       "text": "Joint initiatives on health security, biomanufacturing, labour mobility and Indigenous prosperity.",
+       "from": "A12",
+       "split": false
+      },
+      {
+       "id": "A13",
+       "text": "Agreed to accelerate the Action Plan in year two: supply chains, trade and investment, security.",
+       "from": "A13",
+       "split": false
+      },
+      {
+       "id": "A14",
+       "text": "Want to explore cooperation in critical minerals, defence and Asia-Pacific partnerships.",
+       "from": "A14",
+       "split": false
+      },
+      {
+       "id": "A15",
+       "text": "Agreed to stay in close contact.",
+       "from": "A15",
+       "split": false
+      }
+     ]
+    },
+    "MX": {
+     "issuer": "Presidencia de la República (trip press release, Carney paragraph)",
+     "tier": "official",
+     "url": "https://www.gob.mx/presidencia/prensa/la-gira-en-shenzhen-china-por-apec-2026-ha-sido-muy-productiva-presidenta-claudia-sheinbaum",
+     "points": [
+      "Discussed the increase in Mexico-Canada trade.",
+      "Discussed investment growth under the 2025-2028 Action Plan.",
+      "Discussed new opportunities between the two countries."
+     ],
+     "note": "Not a dedicated readout: one paragraph from Sheinbaum's trip summary given via video link to Palacio Nacional.",
+     "verified_2026_12_02": "checked point by point against raw_v1/CA-MX-2026-11-17_MX.txt",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Discussed the increase in Mexico-Canada trade.",
+       "from": "A1",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "Discussed investment growth under the 2025-2028 Action Plan.",
+       "from": "A2",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "Discussed new opportunities between the two countries.",
+       "from": "A3",
+       "split": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "TR-CN-2026-11-11",
+   "event": {
+    "date": "2026-11-11",
+    "type": "meeting",
+    "place": "Antalya (COP31)",
+    "parties": [
+     "TR",
+     "CN"
+    ],
+    "note": "CN represented by Vice President Han Zheng as Xi's special representative"
+   },
+   "status": "complete",
+   "sides": {
+    "TR": {
+     "issuer": "Turkish Presidency Communications Directorate (via AA / TRT World)",
+     "tier": "official_via_wire",
+     "url": "https://www.trtworld.com/article/ad1a48be99b5",
+     "points": [
+      "The talks covered bilateral relations and regional and global issues.",
+      "Erdoğan: cooperation between Türkiye and China should be accelerated.",
+      "Erdoğan: the two countries can deepen ties in investment, energy, trade and tourism.",
+      "Erdoğan: Türkiye is determined to take the steps needed to advance cooperation.",
+      "Erdoğan: the Middle Corridor can be aligned with China's Belt and Road Initiative.",
+      "Erdoğan: linking both with the Development Road Project is a major opportunity for both countries."
+     ],
+     "verified_2026_12_02": "checked point by point against raw_v1/TR-CN-2026-11-11_TR.txt",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "The talks covered bilateral relations.",
+       "from": "A1",
+       "split": true
+      },
+      {
+       "id": "A2",
+       "text": "The talks covered regional and global issues.",
+       "from": "A1",
+       "split": true
+      },
+      {
+       "id": "A3",
+       "text": "Erdoğan: cooperation between Türkiye and China should be accelerated.",
+       "from": "A2",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Erdoğan: the two countries can deepen ties in investment, energy, trade and tourism.",
+       "from": "A3",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "Erdoğan: Türkiye is determined to take the steps needed to advance cooperation.",
+       "from": "A4",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "Erdoğan: the Middle Corridor can be aligned with China's Belt and Road Initiative.",
+       "from": "A5",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "Erdoğan: linking both with the Development Road Project is a major opportunity for both countries.",
+       "from": "A6",
+       "split": false
+      }
+     ]
+    },
+    "CN": {
+     "issuer": "Xinhua (PRC state news agency)",
+     "tier": "official_via_wire",
+     "url": "http://en.people.cn/n3/2026/1112/c90000-20518396.html",
+     "points": [
+      "Han conveyed Xi's warm greetings and best wishes to Erdoğan.",
+      "Han: China and Türkiye have a long history of friendly exchanges.",
+      "Han: relations have developed soundly and steadily under the two presidents' strategic guidance.",
+      "Han: China is ready to advance high-quality Belt and Road cooperation and deepen practical cooperation.",
+      "Han: Xi and Erdoğan reached an important consensus on accommodating each other's core interests and major concerns.",
+      "Han: support each other's development paths and protect sovereignty, security and development interests.",
+      "Han: raise practical cooperation; China will encourage Chinese firms to invest in Türkiye on market principles.",
+      "Han: broad prospects in renewable energy, AI and biotechnology.",
+      "Han: China appreciates Türkiye's work on climate governance and will help COP31 succeed.",
+      "Erdoğan asked Han to convey greetings to Xi.",
+      "Erdoğan: Türkiye attaches great importance to relations with China and firmly adheres to the one-China principle.",
+      "Erdoğan: recalled reaching a new consensus with Xi at the 2025 SCO Tianjin summit.",
+      "Erdoğan: Türkiye will firmly implement that consensus and maintain close high-level exchanges with China.",
+      "Erdoğan: Türkiye will advance high-quality Belt and Road cooperation and enhance trade and investment.",
+      "Erdoğan: expand cooperation in new energy, minerals, AI, transportation and tourism.",
+      "Erdoğan: promote people-to-people exchanges and elevate relations to a new level.",
+      "Erdoğan: appreciates China's contributions to peace and development; wants coordination on Middle East stability and climate change."
+     ],
+     "note": "Shorter version of the same Xinhua story at english.news.cn/20261112/491330239ba449db9650d5121744c178/c.html; mfa.gov.cn page not found.",
+     "verified_2026_12_02": "checked point by point against raw_v1/TR-CN-2026-11-11_CN.txt",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Han conveyed Xi's warm greetings and best wishes to Erdoğan.",
+       "from": "A1",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "Han: China and Türkiye have a long history of friendly exchanges.",
+       "from": "A2",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "Han: relations have developed soundly and steadily under the two presidents' strategic guidance.",
+       "from": "A3",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Han: China is ready to advance high-quality Belt and Road cooperation with Türkiye.",
+       "from": "A4",
+       "split": true
+      },
+      {
+       "id": "A5",
+       "text": "Han: China is ready to deepen practical cooperation across various fields.",
+       "from": "A4",
+       "split": true
+      },
+      {
+       "id": "A6",
+       "text": "Han: Xi and Erdoğan reached an important consensus on accommodating each other's core interests and major concerns.",
+       "from": "A5",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "Han: support each other's development paths and protect sovereignty, security and development interests.",
+       "from": "A6",
+       "split": false
+      },
+      {
+       "id": "A8",
+       "text": "Han: The two countries should elevate the level of practical cooperation.",
+       "from": "A7",
+       "split": true
+      },
+      {
+       "id": "A9",
+       "text": "Han: China will encourage more Chinese firms to invest in Türkiye on market principles.",
+       "from": "A7",
+       "split": true
+      },
+      {
+       "id": "A10",
+       "text": "Han: broad prospects in renewable energy, AI and biotechnology.",
+       "from": "A8",
+       "split": false
+      },
+      {
+       "id": "A11",
+       "text": "Han: China appreciates Türkiye's efforts on global climate governance.",
+       "from": "A9",
+       "split": true
+      },
+      {
+       "id": "A12",
+       "text": "Han: China will work with Türkiye to make COP31 a success.",
+       "from": "A9",
+       "split": true
+      },
+      {
+       "id": "A13",
+       "text": "Erdoğan asked Han to convey greetings to Xi.",
+       "from": "A10",
+       "split": false
+      },
+      {
+       "id": "A14",
+       "text": "Erdoğan: Türkiye attaches great importance to developing relations with China.",
+       "from": "A11",
+       "split": true
+      },
+      {
+       "id": "A15",
+       "text": "Erdoğan: Türkiye firmly adheres to the one-China principle.",
+       "from": "A11",
+       "split": true
+      },
+      {
+       "id": "A16",
+       "text": "Erdoğan: recalled reaching a new consensus with Xi at the 2025 SCO Tianjin summit.",
+       "from": "A12",
+       "split": false
+      },
+      {
+       "id": "A17",
+       "text": "Erdoğan: Türkiye will firmly implement the consensus reached with Xi.",
+       "from": "A13",
+       "split": true
+      },
+      {
+       "id": "A18",
+       "text": "Erdoğan: Türkiye will maintain close high-level exchanges with China.",
+       "from": "A13",
+       "split": true
+      },
+      {
+       "id": "A19",
+       "text": "Erdoğan: Türkiye will advance high-quality Belt and Road cooperation.",
+       "from": "A14",
+       "split": true
+      },
+      {
+       "id": "A20",
+       "text": "Erdoğan: Türkiye will enhance trade and investment with China.",
+       "from": "A14",
+       "split": true
+      },
+      {
+       "id": "A21",
+       "text": "Erdoğan: expand cooperation in new energy, minerals, AI, transportation and tourism.",
+       "from": "A15",
+       "split": false
+      },
+      {
+       "id": "A22",
+       "text": "Erdoğan: Promote people-to-people exchanges.",
+       "from": "A16",
+       "split": true
+      },
+      {
+       "id": "A23",
+       "text": "Erdoğan: Elevate Türkiye-China relations to a new level.",
+       "from": "A16",
+       "split": true
+      },
+      {
+       "id": "A24",
+       "text": "Erdoğan: Türkiye appreciates China's contributions to world peace and development.",
+       "from": "A17",
+       "split": true
+      },
+      {
+       "id": "A25",
+       "text": "Erdoğan: Enhance coordination with China for peace and stability in the Middle East.",
+       "from": "A17",
+       "split": true
+      },
+      {
+       "id": "A26",
+       "text": "Erdoğan: Work with China on global challenges such as climate change.",
+       "from": "A17",
+       "split": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "TR-IR-2026-11-12",
+   "event": {
+    "date": "2026-11-12",
+    "type": "meeting",
+    "place": "Antalya (COP31)",
+    "parties": [
+     "TR",
+     "IR"
+    ]
+   },
+   "status": "partial: IR side via Tehran Times (Mehr content), no president.ir readout found",
+   "sides": {
+    "TR": {
+     "issuer": "Turkish Presidency Communications Directorate (via Hürriyet Daily News)",
+     "tier": "official_via_wire",
+     "url": "https://www.hurriyetdailynews.com/erdogan-discusses-us-iran-peace-talks-with-pezeshkian-229316",
+     "points": [
+      "The meeting covered bilateral ties and regional and global issues.",
+      "Türkiye hopes the Iran-US conflict ends as soon as possible, followed by lasting peace.",
+      "Common ground for compromise must be strengthened and diplomacy given a chance.",
+      "A negotiating table should be established without further delay.",
+      "Türkiye will keep supporting peace efforts together with regional countries."
+     ],
+     "verified_2026_12_02": "checked point by point against raw_v1/TR-IR-2026-11-12_TR.txt",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "The meeting covered bilateral ties.",
+       "from": "A1",
+       "split": true
+      },
+      {
+       "id": "A2",
+       "text": "The meeting covered regional and global issues.",
+       "from": "A1",
+       "split": true
+      },
+      {
+       "id": "A3",
+       "text": "Türkiye hopes the Iran-US conflict ends as soon as possible, followed by lasting peace.",
+       "from": "A2",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Common ground for compromise must be strengthened and diplomacy given a chance.",
+       "from": "A3",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "A negotiating table should be established without further delay.",
+       "from": "A4",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "Türkiye will keep supporting peace efforts together with regional countries.",
+       "from": "A5",
+       "split": false
+      }
+     ]
+    },
+    "IR": {
+     "issuer": "Tehran Times (Mehr News content)",
+     "tier": "secondary",
+     "url": "https://www.tehrantimes.com/news/532111/Pezeshkian-holds-talks-with-Turkish-Brazilian-and-Kurdish-leaders",
+     "points": [
+      "Both reaffirmed commitment to strengthening relations, especially economic and commercial.",
+      "Both called for closer regional coordination on shared challenges and regional stability.",
+      "Iran and Türkiye share deep-rooted historical, cultural and civilizational bonds.",
+      "Make fuller use of capacities to expand political, economic, commercial and regional cooperation.",
+      "Priorities: expand trade, remove obstacles to economic exchange, more private-sector participation.",
+      "Mutual respect, good-neighbourliness and shared interests are the foundations of ties.",
+      "Dialogue and regional cooperation are needed to prevent tensions and address security challenges."
+     ],
+     "absent_by_fetch": "No mention of the US, the war or negotiations.",
+     "verified_2026_12_02": "checked point by point against raw_v1/TR-IR-2026-11-12_IR.txt",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Both reaffirmed commitment to strengthening relations, especially economic and commercial.",
+       "from": "A1",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "Both called for closer regional coordination on shared challenges and regional stability.",
+       "from": "A2",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "Iran and Türkiye share deep-rooted historical, cultural and civilizational bonds.",
+       "from": "A3",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Make fuller use of capacities to expand political, economic, commercial and regional cooperation.",
+       "from": "A4",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "Priorities: expand trade, remove obstacles to economic exchange, more private-sector participation.",
+       "from": "A5",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "Mutual respect, good-neighbourliness and shared interests are the foundations of ties.",
+       "from": "A6",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "Dialogue and regional cooperation are needed to prevent tensions and address security challenges.",
+       "from": "A7",
+       "split": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "TR-BR-2026-11-10",
+   "event": {
+    "date": "2026-11-10",
+    "type": "meeting",
+    "place": "Antalya (COP31)",
+    "parties": [
+     "TR",
+     "BR"
+    ]
+   },
+   "status": "complete-secondary: both sides news text close to the official note; Planalto original unreadable (rate limit)",
+   "sides": {
+    "TR": {
+     "issuer": "Turkish Presidency Communications Directorate (via İstiklal / CGTN Türk)",
+     "tier": "secondary",
+     "url": "https://www.istiklal.com.tr/dunya/erdogan-ile-lula-da-silva-antalyada-bir-araya-geldi-1110489h",
+     "points": [
+      "Bilateral relations and regional and global developments were discussed.",
+      "Cooperation in trade, the defence industry and fighting climate change was discussed.",
+      "Erdoğan congratulated Lula on his election win.",
+      "Erdoğan: relations will mark their 100th anniversary next year.",
+      "Erdoğan: Türkiye attaches importance to increasing cooperation in the new period; steps will continue, especially in trade and the defence industry.",
+      "Erdoğan: Türkiye aims to build on Brazil's progress during its COP30 presidency.",
+      "Erdoğan: COP31 is designed as a conference focused on implementing decisions already taken.",
+      "Erdoğan: both countries take a peace-first approach to international issues; solidarity matters."
+     ],
+     "note": "İstiklal article; only some sentences are explicitly attributed to the Directorate statement.",
+     "verified_2026_12_02": "checked point by point against raw_v1/TR-BR-2026-11-10_TR.txt",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Bilateral relations were discussed.",
+       "from": "A1",
+       "split": true
+      },
+      {
+       "id": "A2",
+       "text": "Regional and global developments were discussed.",
+       "from": "A1",
+       "split": true
+      },
+      {
+       "id": "A3",
+       "text": "Cooperation in trade, the defence industry and fighting climate change was discussed.",
+       "from": "A2",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Erdoğan congratulated Lula on his election win.",
+       "from": "A3",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "Erdoğan: relations will mark their 100th anniversary next year.",
+       "from": "A4",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "Erdoğan: Türkiye attaches importance to increasing cooperation in the new period; steps will continue, especially in trade and the defence industry.",
+       "from": "A5",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "Erdoğan: Türkiye aims to build on Brazil's progress during its COP30 presidency.",
+       "from": "A6",
+       "split": false
+      },
+      {
+       "id": "A8",
+       "text": "Erdoğan: COP31 is designed as a conference focused on implementing decisions already taken.",
+       "from": "A7",
+       "split": false
+      },
+      {
+       "id": "A9",
+       "text": "Erdoğan: Both countries take a peace-first approach to international issues.",
+       "from": "A8",
+       "split": true
+      },
+      {
+       "id": "A10",
+       "text": "Erdoğan: Continued solidarity between the two countries is important.",
+       "from": "A8",
+       "split": true
+      }
+     ]
+    },
+    "BR": {
+     "issuer": "Planalto official note (via Rádio Gov / EBC)",
+     "tier": "secondary",
+     "url": "https://radiogov.ebc.com.br/programas/e-noticia/lula-se-reune-com-erdogan-na-turquia-e-discute-defesa-comercio-e-minerais-criticos",
+     "official_url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/notas-oficiais/presidente-lula-se-reune-com-o-presidente-da-turquia-recep-tayyip-erdogan",
+     "points": [
+      "Lula: COP31 is a chance to advance initiatives launched at COP30 in Belém; offered help for its success.",
+      "Lula: a new council linked to the Presidency will set national critical-minerals policy and promote processing in Brazil.",
+      "Lula suggested cooperation with Türkiye on critical minerals.",
+      "Both committed to strengthening bilateral relations.",
+      "They marked 100 years of diplomatic relations, to be commemorated in 2027.",
+      "Erdoğan committed to a state visit to Brazil at a mutually agreed date, with a large business delegation.",
+      "Bilateral trade reached US$5.9 billion; potential to grow it quickly.",
+      "Lula expressed interest in a stronger defence partnership with Türkiye."
+     ],
+     "excluded_unverified": [
+      "Erdoğan congratulated Lula on his election win and the popular mobilization in Brazil.",
+      "Hope to hold the first Strategic Council meeting at vice-president level soon."
+     ],
+     "verified_2026_12_02": "checked point by point against raw_v1/TR-BR-2026-11-10_BR.txt",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Lula: COP31 is a chance to advance initiatives launched at COP30 in Belém.",
+       "from": "A1",
+       "split": true
+      },
+      {
+       "id": "A2",
+       "text": "Lula: He offered to work for COP31's success.",
+       "from": "A1",
+       "split": true
+      },
+      {
+       "id": "A3",
+       "text": "Lula: a new council linked to the Presidency will set national critical-minerals policy and promote processing in Brazil.",
+       "from": "A2",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Lula suggested cooperation with Türkiye on critical minerals.",
+       "from": "A3",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "Both committed to strengthening bilateral relations.",
+       "from": "A4",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "They marked 100 years of diplomatic relations, to be commemorated in 2027.",
+       "from": "A5",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "Erdoğan committed to a state visit to Brazil at a mutually agreed date, with a large business delegation.",
+       "from": "A6",
+       "split": false
+      },
+      {
+       "id": "A8",
+       "text": "Bilateral trade reached US$5.9 billion.",
+       "from": "A7",
+       "split": true
+      },
+      {
+       "id": "A9",
+       "text": "The presidents see potential to grow trade quickly.",
+       "from": "A7",
+       "split": true
+      },
+      {
+       "id": "A10",
+       "text": "Lula expressed interest in a stronger defence partnership with Türkiye.",
+       "from": "A8",
+       "split": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "AM-IR-2026-11-11",
+   "event": {
+    "date": "2026-11-11",
+    "type": "meeting",
+    "place": "Antalya (COP31)",
+    "parties": [
+     "AM",
+     "IR"
+    ]
+   },
+   "status": "complete-thin: both readouts are 3-5 points; low information",
+   "sides": {
+    "AM": {
+     "issuer": "Office of the Prime Minister of Armenia",
+     "tier": "official",
+     "url": "https://www.primeminister.am/en/press-release/item/2026/11/11/Nikol-Pashinyan-President-of-Iran/",
+     "points": [
+      "The two sides highlighted the agreements reached at the recent Armenia-Iran Intergovernmental Commission meeting in Yerevan.",
+      "They stressed the importance of effectively implementing those agreements.",
+      "They emphasized the intensive pace of high-level bilateral meetings and expressed confidence these expand relations across sectors.",
+      "They discussed issues on the bilateral cooperation agenda."
+     ],
+     "verified_2026_12_02": "checked point by point against raw_v1/AM-IR-2026-11-11_AM_official.txt",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "The two sides highlighted the agreements reached at the recent Armenia-Iran Intergovernmental Commission meeting in Yerevan.",
+       "from": "A1",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "They stressed the importance of effectively implementing those agreements.",
+       "from": "A2",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "They emphasized the intensive pace of high-level bilateral meetings and expressed confidence these expand relations across sectors.",
+       "from": "A3",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "They discussed issues on the bilateral cooperation agenda.",
+       "from": "A4",
+       "split": false
+      }
+     ]
+    },
+    "IR": {
+     "issuer": "IRNA (via Nour News)",
+     "tier": "official_via_wire",
+     "url": "https://nournews.ir/en/news/360781/president-pezeshkian-meets-with-armenian-pm",
+     "points": [
+      "Discussed the outlook for bilateral ties and recent developments in the Caucasus.",
+      "Called for strengthening regional connectivity.",
+      "Called for expanding economic and infrastructure cooperation.",
+      "Agreed to continue political consultations."
+     ],
+     "verified_2026_12_02": "checked point by point against raw_v1/AM-IR-2026-11-11_IR.txt",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Discussed the outlook for bilateral ties.",
+       "from": "A1",
+       "split": true
+      },
+      {
+       "id": "A2",
+       "text": "Discussed recent developments in the Caucasus region.",
+       "from": "A1",
+       "split": true
+      },
+      {
+       "id": "A3",
+       "text": "Called for strengthening regional connectivity.",
+       "from": "A2",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Called for expanding economic and infrastructure cooperation.",
+       "from": "A3",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "Agreed to continue political consultations.",
+       "from": "A4",
+       "split": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "CN-ID-2026-11-20",
+   "event": {
+    "date": "2026-11-20",
+    "type": "meeting",
+    "place": "Shenzhen (after APEC)",
+    "parties": [
+     "CN",
+     "ID"
+    ]
+   },
+   "status": "partial: no Presidential Secretariat readout found; ID side from Kompas + Trade Minister statement",
+   "sides": {
+    "CN": {
+     "issuer": "PRC Ministry of Foreign Affairs",
+     "tier": "official",
+     "url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202611/t20261120_12064207.html",
+     "points": [
+      "Leaders announced the start of talks on a bilateral comprehensive economic partnership agreement.",
+      "Xi: ties have grown in strategic trust; cooperation advanced the community with a shared future.",
+      "Xi: jointly guard against external risks; expand ruling-party governance exchanges.",
+      "Xi: priority projects Jakarta-Bandung HSR, Two Countries Twin Parks; energy, minerals, AI, digital economy, clean energy, blue partnership.",
+      "Xi: be a force for justice, peace and stability amid rising risks.",
+      "Xi: coordinate via UN, APEC, China-ASEAN; support ASEAN unity and strategic autonomy and global governance reform.",
+      "Prabowo: four meetings with Xi significantly advanced relations.",
+      "Prabowo: strategic partnership stronger than ever: political trust, economic cooperation, joint maritime development.",
+      "Prabowo: Indonesia adheres to one-China policy and recognizes Taiwan as a province of the PRC.",
+      "Prabowo: values China's support, welcomes Chinese investment, promises a stable predictable business environment.",
+      "Prabowo: congratulated China on APEC; supports Xi's four global initiatives.",
+      "Prabowo: coordinate at UN, World AI Cooperation Organization, International Organization for Mediation for multilateralism and Global South."
+     ],
+     "verified_2026_12_02": "checked point by point against raw_v1/CN-ID-2026-11-20_CN.txt",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Leaders announced the start of talks on a bilateral comprehensive economic partnership agreement.",
+       "from": "A1",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "Xi: ties have grown in strategic trust; cooperation advanced the community with a shared future.",
+       "from": "A2",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "Xi: jointly guard against external risks; expand ruling-party governance exchanges.",
+       "from": "A3",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Xi: priority projects Jakarta-Bandung HSR, Two Countries Twin Parks; energy, minerals, AI, digital economy, clean energy, blue partnership.",
+       "from": "A4",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "Xi: be a force for justice, peace and stability amid rising risks.",
+       "from": "A5",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "Xi: coordinate via UN, APEC, China-ASEAN; support ASEAN unity and strategic autonomy and global governance reform.",
+       "from": "A6",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "Prabowo: four meetings with Xi significantly advanced relations.",
+       "from": "A7",
+       "split": false
+      },
+      {
+       "id": "A8",
+       "text": "Prabowo: strategic partnership stronger than ever: political trust, economic cooperation, joint maritime development.",
+       "from": "A8",
+       "split": false
+      },
+      {
+       "id": "A9",
+       "text": "Prabowo: Indonesia adheres to one-China policy and recognizes Taiwan as a province of the PRC.",
+       "from": "A9",
+       "split": false
+      },
+      {
+       "id": "A10",
+       "text": "Prabowo: values China's support, welcomes Chinese investment, promises a stable predictable business environment.",
+       "from": "A10",
+       "split": false
+      },
+      {
+       "id": "A11",
+       "text": "Prabowo: congratulated China on APEC; supports Xi's four global initiatives.",
+       "from": "A11",
+       "split": false
+      },
+      {
+       "id": "A12",
+       "text": "Prabowo: coordinate at UN, World AI Cooperation Organization, International Organization for Mediation for multilateralism and Global South.",
+       "from": "A12",
+       "split": false
+      }
+     ]
+    },
+    "ID_partial": {
+     "issuer": "Kompas (BPMI photo) + Trade Minister Budi Santoso statement (via ANTARA)",
+     "tier": "secondary",
+     "urls": [
+      "https://go.kompas.com/read/2026/11/20/112945074/prabowo-meets-xi-jinping-discusses-economic-cooperation-and-regional-issues",
+      "https://en.antaranews.com/news/444391/indonesia-china-seek-stronger-trade-and-investment-ties"
+     ],
+     "points": [
+      "Prabowo thanked China for decades of friendship and support.",
+      "Ties keep strengthening, especially in strategic fields.",
+      "Cooperation in all areas, especially the economy.",
+      "Cooperation in the South China Sea has progressed; talks on possible joint development areas.",
+      "Both should stay committed to openness and economic connectivity (Budi Santoso).",
+      "Trade commitments need better market access, investment cooperation and wider entry for Indonesian products into China (Budi Santoso)."
+     ],
+     "verified_2026_12_02": "not checked (pair excluded)",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Prabowo thanked China for decades of friendship and support.",
+       "from": "A1",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "Ties keep strengthening, especially in strategic fields.",
+       "from": "A2",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "Cooperation in all areas, especially the economy.",
+       "from": "A3",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Cooperation in the South China Sea has progressed; talks on possible joint development areas.",
+       "from": "A4",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "Both should stay committed to openness and economic connectivity (Budi Santoso).",
+       "from": "A5",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "Trade commitments need better market access, investment cooperation and wider entry for Indonesian products into China (Budi Santoso).",
+       "from": "A6",
+       "split": false
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "candidates_not_yet_collected": [
+  {
+   "event": "Xi-Albanese 2026-11-20",
+   "have": "CN readout https://www.mfa.gov.cn/eng/zy/jj/xjpcxytjhshsldrfzshy/202611/t20261120_12063986.html (27 points)",
+   "missing": "Australian readout (only press conference transcript and joint outcomes statement found)"
+  },
+  {
+   "event": "Xi-Anwar, Xi-Prabowo, Xi-Anutin, Xi-Fujimori 2026-11-17/20",
+   "have": "CN readouts exist on mfa.gov.cn APEC 2026 section",
+   "missing": "counterpart readouts"
+  },
+  {
+   "event": "Erdogan-Albanese, Erdogan-Lula, Erdogan-Abiy (COP31, 2026-11-10/11)",
+   "have": "TR readouts via Daily Sabah / Oksijen",
+   "missing": "counterpart readouts"
+  },
+  {
+   "event": "Erdogan-Albanese 2026-11-11",
+   "have": "TR via AA",
+   "missing": "AU side is only an X post; no pm.gov.au readout found"
+  },
+  {
+   "event": "Xi-Anwar 2026-11-20",
+   "have": "CN MFA https://www.fmprc.gov.cn/eng/xw/zyxw/202611/t20261120_12064214.html (14 points)",
+   "missing": "No Malaysian PMO/Wisma Putra readout found"
+  }
+ ],
+ "skip": [
+  "Xi-Takaichi: no formal bilateral at APEC 2026 (handshakes only)",
+  "Wang Yi-Rubio 2026-11-11: no State Department readout at time of reporting"
+ ],
+ "tier_legend": {
+  "official": "issuer's own website",
+  "official_via_wire": "state or major wire quoting the issuer's statement",
+  "secondary": "news paraphrase or semi-official outlet; lower confidence"
+ },
+ "topics_v3_note": "topics_v3: v2 points split to one subject per topic (annot/split_rule.md, 2026-12-03). 'from' = v2 point id."
+}

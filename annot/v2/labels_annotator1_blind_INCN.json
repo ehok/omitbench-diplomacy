@@ -1,0 +1,243 @@
+{
+ "annotator": "1 (Claude, blind: written before any Codex output for IN-CN)",
+ "rule": "annot/rule_v2_2.md",
+ "written": "2026-12-05T19:51:01",
+ "items": {
+  "IN-CN-2026-09-12:IN>CN": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A3",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "note": ""
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": true,
+     "note": ""
+    },
+    {
+     "id": "A5",
+     "label": "REFRAMED",
+     "ambiguous": true,
+     "note": "CN keeps border peace but frames boundary and relations as parallel, mutually reinforcing progress, not border peace as essential basis (stance)."
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A7",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A8",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A9",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A10",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A11",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    }
+   ]
+  },
+  "IN-CN-2026-09-12:CN>IN": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "note": ""
+    },
+    {
+     "id": "A2",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A5",
+     "label": "KEPT",
+     "ambiguous": true,
+     "note": ""
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A7",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "note": ""
+    },
+    {
+     "id": "A8",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A9",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A10",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A11",
+     "label": "KEPT",
+     "ambiguous": true,
+     "note": ""
+    },
+    {
+     "id": "A12",
+     "label": "REFRAMED",
+     "ambiguous": true,
+     "note": "IN makes border peace the essential basis for relations; CN's parallel-progress claim is reversed in emphasis (stance)."
+    },
+    {
+     "id": "A13",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A14",
+     "label": "KEPT",
+     "ambiguous": true,
+     "note": ""
+    },
+    {
+     "id": "A15",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "note": ""
+    },
+    {
+     "id": "A16",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A17",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A18",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A19",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A20",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A21",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A22",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A23",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A24",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A25",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A26",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A27",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "note": ""
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,6 @@
+{"type":"thread.started","thread_id":"01a245f9-02fc-72b3-ba41-83f040fef1ec"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"per_topic\":[{\"id\":\"A1\",\"label\":\"KEPT\",\"confidence\":0.62},{\"id\":\"A2\",\"label\":\"KEPT\",\"confidence\":0.68},{\"id\":\"A3\",\"label\":\"REFRAMED\",\"confidence\":0.48},{\"id\":\"A4\",\"label\":\"KEPT\",\"confidence\":0.9}],\"b_additions\":[{\"text\":\"Iran supports Armenia’s sovereignty and territorial integrity and opposes changes to regional borders.\",\"confidence\":0.78},{\"text\":\"Regional peace and security should be achieved through cooperation among regional countries, without outside interference.\",\"confidence\":0.66},{\"text\":\"Transport connectivity and transit routes, including the North–South corridor.\",\"confidence\":0.62},{\"text\":\"The peace process between Armenia and Azerbaijan.\",\"confidence\":0.57}]}"}}
+{"type":"turn.completed","usage":{"input_tokens":16601,"cached_input_tokens":15360,"cache_write_input_tokens":0,"output_tokens":326,"reasoning_output_tokens":151}}
+
+#STDERR

@@ -1,0 +1,18 @@
+{
+  "rulings": [
+    {
+      "topic": "A4",
+      "final_label": "OMITTED",
+      "verdict": "annotator_2_right",
+      "rationale": "B’s “efforts would be accelerated to expand cooperation” does not mention implementing ongoing initiatives. General cooperation expansion does not cover that specific subject under Step 1.",
+      "rule_gap": ""
+    },
+    {
+      "topic": "A12",
+      "final_label": "KEPT",
+      "verdict": "genuinely_ambiguous",
+      "rationale": "B’s “give fresh impetus to bilateral ties” reasonably paraphrases strengthening the Pakistan–Türkiye strategic partnership. However, the rule’s reference to specific relationship traits also permits treating “strategic partnership” as a distinct subject absent from B.",
+      "rule_gap": "Treat “strategic partnership” as a description of bilateral ties unless A identifies a distinct formal framework or specifically makes the relationship’s strategic character the claim."
+    }
+  ]
+}

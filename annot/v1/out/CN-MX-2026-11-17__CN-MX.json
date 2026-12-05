@@ -1,0 +1,168 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "profundos lazos de amistad",
+      "reason": "Side B explicitly affirms the countries’ deep friendship."
+    },
+    {
+      "id": "A2",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not identify the countries as major Global South countries at a crucial development stage."
+    },
+    {
+      "id": "A3",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "expresaron su voluntad de continuar fortaleciéndola",
+      "reason": "Side B preserves the commitment to strengthen bilateral relations."
+    },
+    {
+      "id": "A4",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "General commitments to stronger relations do not explicitly cover a long-term perspective or high-quality development of the relationship."
+    },
+    {
+      "id": "A5",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not state a shared goal of building a prosperous, stable, open and inclusive Asia-Pacific."
+    },
+    {
+      "id": "A6",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not mention reforming global governance toward greater justice and equity."
+    },
+    {
+      "id": "A7",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "Side B’s friendship and cooperation language does not specifically address sincerity, political trust or exchanges at all levels."
+    },
+    {
+      "id": "A8",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not mention the 55th anniversary of diplomatic relations or its celebrations."
+    },
+    {
+      "id": "A9",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Mentioning Plan México alone does not cover alignment between the two countries’ strategies."
+    },
+    {
+      "id": "A10",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "ciencia y tecnología, infraestructura, agricultura, energías limpias, recursos hídricos, salud, cultura y turismo",
+      "reason": "Side B names cooperation in all the fields listed in this topic."
+    },
+    {
+      "id": "A11",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not discuss fairness, coordination at multilateral platforms or basic international norms."
+    },
+    {
+      "id": "A12",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not mention China-LAC relations or the five programs."
+    },
+    {
+      "id": "A13",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "profundos lazos de amistad y de principios compartidos, como la cooperación para el desarrollo y la prosperidad compartida",
+      "reason": "Side B affirms deep friendship, shared development principles and cooperation."
+    },
+    {
+      "id": "A14",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not mention the one-China principle."
+    },
+    {
+      "id": "A15",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "ambos mandatarios refrendaron la importancia de la relación de amistad entre sus países",
+      "reason": "The joint reaffirmation preserves Mexico’s stated importance of relations with China."
+    },
+    {
+      "id": "A16",
+      "label": "REFRAMED",
+      "ambiguous": true,
+      "evidence": "avanzar hacia una relación económica más equilibrada y diversificada aprovechando las oportunidades que ofrece el Plan México",
+      "reason": "Side B retains cooperation under Plan México while adding the corrective goal of a more balanced economic relationship."
+    },
+    {
+      "id": "A17",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "salud, cultura y turismo",
+      "reason": "Side B preserves cooperation in three listed fields, with education omitted as a sub-item."
+    },
+    {
+      "id": "A18",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "Esta visita representa una nueva era en la relación entre México y China",
+      "reason": "The description of a new era preserves the direction of elevating bilateral relations."
+    },
+    {
+      "id": "A19",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Thanks for the invitation and reception do not cover China’s contribution as host to Asia-Pacific cooperation."
+    },
+    {
+      "id": "A20",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "expresó su confianza en que estos días de trabajo en Shenzhen sentarán las bases para las actividades que el país desarrollará en el marco de este importante foro",
+      "reason": "Side B retains positive expectations for the APEC proceedings, expressed through their anticipated contribution to Mexico’s future forum activities."
+    },
+    {
+      "id": "A21",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "la Cumbre de APEC 2028, que tendrá a México como anfitrión",
+      "reason": "Side B explicitly confirms Mexico as the 2028 APEC host."
+    },
+    {
+      "id": "A22",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not state a commitment to multilateral coordination with China or safeguarding Global South interests."
+    }
+  ],
+  "b_additions": [
+    "Comprehensive Strategic Partnership",
+    "Chinese hospitality to Sheinbaum and her delegation",
+    "Sargassum mitigation",
+    "Biodiversity conservation",
+    "Waste management under a circular-economy approach",
+    "Combating climate change",
+    "Resilient cities and Shenzhen’s model",
+    "Young Scientists Exchange Programme"
+  ]
+}

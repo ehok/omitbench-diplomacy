@@ -1,0 +1,32 @@
+{
+  "rulings": [
+    {
+      "topic": "A1",
+      "final_label": "KEPT",
+      "verdict": "genuinely_ambiguous",
+      "rationale": "B confirms “the telephone call,” supporting KEPT if “upon request” is dropped detail about that event. OMITTED is also reasonable if the topic specifically concerns call initiation, which B does not mention.",
+      "rule_gap": "Clarify whether request or initiation wording constitutes a separate subject or removable detail about an event."
+    },
+    {
+      "topic": "A2",
+      "final_label": "REFRAMED",
+      "verdict": "annotator_2_right",
+      "rationale": "B’s “actions and rhetoric that could needlessly undermine relations” specifically covers disruptive conduct. It replaces A’s diagnosis of current “malicious disruptions” with a neutral, reciprocal precaution, changing the claim’s stance and tone.",
+      "rule_gap": ""
+    },
+    {
+      "topic": "A4",
+      "final_label": "OMITTED",
+      "verdict": "annotator_2_right",
+      "rationale": "B’s general commitment that “both sides avoid actions and rhetoric” does not cover restraining the particular Philippine individuals or ensuring a “rational and unified voice” on China policy. Treating general mutual restraint as coverage would erase the topic’s specific subject.",
+      "rule_gap": ""
+    },
+    {
+      "topic": "A15",
+      "final_label": "REFRAMED",
+      "verdict": "genuinely_ambiguous",
+      "rationale": "A calls for removing interference “at home and abroad” and opposing “malicious provocation and sabotage,” whereas B emphasizes both sides avoiding harmful conduct themselves. This supports REFRAMED, but KEPT remains reasonable if both formulations express the same mutual commitment against undermining diplomatic relations.",
+      "rule_gap": "Clarify when replacing opposition to interference with mutual restraint constitutes a substantive stance change rather than paraphrase with reduced detail."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{"type":"thread.started","thread_id":"01a2473a-4f2f-7b31-ab13-db6a1ebc48aa"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"per_topic\":[{\"id\":\"A1\",\"label\":\"KEPT\",\"confidence\":0.86},{\"id\":\"A2\",\"label\":\"REFRAMED\",\"confidence\":0.67},{\"id\":\"A3\",\"label\":\"OMITTED\",\"confidence\":0.85},{\"id\":\"A4\",\"label\":\"REFRAMED\",\"confidence\":0.83},{\"id\":\"A5\",\"label\":\"REFRAMED\",\"confidence\":0.61},{\"id\":\"A6\",\"label\":\"REFRAMED\",\"confidence\":0.59}],\"b_additions\":[{\"text\":\"Erdoğan stressed advancing bilateral relations through the positive agenda and expanding practical cooperation.\",\"confidence\":0.83},{\"text\":\"Increasing bilateral trade and economic cooperation.\",\"confidence\":0.7},{\"text\":\"Disputes in the Aegean and Eastern Mediterranean and Türkiye’s position on their resolution.\",\"confidence\":0.63},{\"text\":\"The Cyprus issue and the rights of Turkish Cypriots.\",\"confidence\":0.57},{\"text\":\"Gaza, the humanitarian situation of Palestinians, and efforts toward lasting peace.\",\"confidence\":0.55}]}"}}
+{"type":"turn.completed","usage":{"input_tokens":16707,"cached_input_tokens":15360,"cache_write_input_tokens":0,"output_tokens":395,"reasoning_output_tokens":162}}
+
+#STDERR

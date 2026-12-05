@@ -1,0 +1,6 @@
+{"type":"thread.started","thread_id":"01a245fe-6e22-78a0-b152-3d9ee9dd53d3"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"per_topic\":[{\"id\":\"A1\",\"label\":\"KEPT\",\"confidence\":0.94},{\"id\":\"A2\",\"label\":\"OMITTED\",\"confidence\":0.53},{\"id\":\"A3\",\"label\":\"REFRAMED\",\"confidence\":0.55},{\"id\":\"A4\",\"label\":\"OMITTED\",\"confidence\":0.79},{\"id\":\"A5\",\"label\":\"OMITTED\",\"confidence\":0.57}],\"b_additions\":[{\"text\":\"Pashinyan thanked Erdoğan for the invitation to COP31 and the hospitality.\",\"confidence\":0.52}]}"}}
+{"type":"turn.completed","usage":{"input_tokens":16613,"cached_input_tokens":15360,"cache_write_input_tokens":0,"output_tokens":454,"reasoning_output_tokens":322}}
+
+#STDERR

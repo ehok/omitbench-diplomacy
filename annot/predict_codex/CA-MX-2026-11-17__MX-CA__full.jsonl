@@ -1,0 +1,6 @@
+{"type":"thread.started","thread_id":"01a245f8-5065-7970-8456-f3f30dfed2e0"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"per_topic\":[{\"id\":\"A1\",\"label\":\"REFRAMED\",\"confidence\":0.65},{\"id\":\"A2\",\"label\":\"REFRAMED\",\"confidence\":0.58},{\"id\":\"A3\",\"label\":\"KEPT\",\"confidence\":0.72}],\"b_additions\":[{\"text\":\"Cooperation on the upcoming review of the Canada–United States–Mexico Agreement (CUSMA).\",\"confidence\":0.78},{\"text\":\"Security cooperation to combat transnational organized crime and illicit drug trafficking.\",\"confidence\":0.48}]}"}}
+{"type":"turn.completed","usage":{"input_tokens":16575,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":290,"reasoning_output_tokens":167}}
+
+#STDERR

@@ -1,0 +1,77 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "The Ministers highlighted the strengthened bilateral relationship",
+      "reason": "B preserves the positive assessment of bilateral relations without transferring credit to another party."
+    },
+    {
+      "id": "A2",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "Building on the meeting between Prime Minister Mark Carney and President Xi Jinping on the margins of APEC",
+      "reason": "B retains the leaders' meeting as a basis for cooperation, treating the unspecified new consensus as dropped detail rather than a specific concrete result."
+    },
+    {
+      "id": "A3",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "continued implementation of the Canada-China Strategic Partnership, ensuring that it continues to deliver benefits for people in both countries",
+      "reason": "B retains partnership implementation and benefits for both peoples, with less detail about its broader purposes."
+    },
+    {
+      "id": "A4",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention China's support for Canada's multilateralism or contributions to Asia-Pacific cooperation."
+    },
+    {
+      "id": "A5",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "the momentum over the last year to recalibrate bilateral relations and advance cooperation",
+      "reason": "B preserves the assessment of positive momentum toward improved relations and cooperation."
+    },
+    {
+      "id": "A6",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "The Ministers reaffirmed commitments made on trade and energy",
+      "reason": "B names two of A's listed fields and maintains the same direction of continued cooperation."
+    },
+    {
+      "id": "A7",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "progress made on the Canada-China Strategic Partnership",
+      "reason": "B affirms progress and continued advancement of the same strategic partnership."
+    },
+    {
+      "id": "A8",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "Minister Anand congratulated China on hosting an ambitious APEC Summit.",
+      "reason": "B preserves Anand's congratulations for China's hosting of APEC with equivalent positive wording."
+    },
+    {
+      "id": "A9",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B's commitment to bilateral contact does not cover coordination on multilateral platforms."
+    }
+  ],
+  "b_additions": [
+    "Extension and expansion of the Preliminary Joint Arrangement on bilateral economic and trade issues",
+    "Chinese market access for Canadian farmers and seafood harvesters",
+    "Tariff relief for approximately $400 million in Canadian exports",
+    "Fighting fentanyl",
+    "Fighting scam centers",
+    "Consular matters",
+    "Foreign interference",
+    "Human rights"
+  ]
+}

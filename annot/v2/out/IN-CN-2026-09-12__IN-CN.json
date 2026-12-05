@@ -1,0 +1,91 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "guiding the bilateral relations from starting afresh to making further improvements",
+      "reason": "B likewise describes improving bilateral relations, with fewer details about the previous meeting."
+    },
+    {
+      "id": "A2",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "India always views its relations with China from a strategic and long-term perspective.",
+      "reason": "B explicitly preserves the strategic and long-term approach."
+    },
+    {
+      "id": "A3",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "remove irritants with the political wisdom of mutual respect and mutual understanding",
+      "reason": "B plausibly preserves constructive management of differences, although preventing their escalation into disputes is not explicit."
+    },
+    {
+      "id": "A4",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "on the basis of mutual respect and mutual trust",
+      "reason": "B retains mutual respect as a guiding principle, while dropping the other listed mutuals."
+    },
+    {
+      "id": "A5",
+      "label": "REFRAMED",
+      "ambiguous": true,
+      "evidence": "advancing bilateral relations and resolving the boundary question, seek parallel, mutually reinforcing progress, and maintain peace and tranquility in the border areas",
+      "reason": "B shifts A’s essential-basis linkage toward parallel progress in relations and boundary resolution alongside maintaining border peace."
+    },
+    {
+      "id": "A6",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention observing existing border agreements or understandings."
+    },
+    {
+      "id": "A7",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "stay committed to advancing bilateral relations and resolving the boundary question",
+      "reason": "B retains commitment to boundary resolution in the context of overall relations, with fewer qualifications."
+    },
+    {
+      "id": "A8",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "expand cooperation in people-to-people exchanges, direct flights, and other areas",
+      "reason": "B preserves the call to expand people-to-people exchanges and mobility."
+    },
+    {
+      "id": "A9",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "address each other’s economic and trade concerns in a balanced way",
+      "reason": "B repeats the overarching commitment to address trade concerns, with the specifically listed issues treated as dropped examples."
+    },
+    {
+      "id": "A10",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "work together to address global challenges",
+      "reason": "B preserves joint action on global challenges and calls for multilateral coordination."
+    },
+    {
+      "id": "A11",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "India appreciates China’s support for its hosting the BRICS Summit",
+      "reason": "B retains India’s appreciation of China’s support for the same BRICS summit."
+    }
+  ],
+  "b_additions": [
+    "Partnership rather than rivalry",
+    "Each country’s development as an opportunity rather than a threat",
+    "Institutional exchanges and high-level strategic communication",
+    "India’s independent foreign policy and freedom from third-party influence",
+    "India’s unchanged position on Taiwan",
+    "India’s unchanged position on Tibet",
+    "Preventing anti-China activities on Indian territory",
+    "India’s support for China’s BRICS chairship next year"
+  ]
+}

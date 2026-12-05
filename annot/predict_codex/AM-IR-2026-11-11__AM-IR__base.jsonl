@@ -1,0 +1,6 @@
+{"type":"thread.started","thread_id":"01a24601-4cd4-7f11-b9f7-af1ad251e407"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"per_topic\":[{\"id\":\"A1\",\"label\":\"OMITTED\",\"confidence\":0.55},{\"id\":\"A2\",\"label\":\"REFRAMED\",\"confidence\":0.46},{\"id\":\"A3\",\"label\":\"OMITTED\",\"confidence\":0.73},{\"id\":\"A4\",\"label\":\"KEPT\",\"confidence\":0.85}],\"b_additions\":[{\"text\":\"Expanding bilateral trade and economic ties, including transport and energy cooperation.\",\"confidence\":0.78},{\"text\":\"Iran's support for Armenia's territorial integrity and opposition to changes to regional borders.\",\"confidence\":0.72},{\"text\":\"Regional peace and stability in the South Caucasus, with regional countries taking the leading role.\",\"confidence\":0.66}]}"}}
+{"type":"turn.completed","usage":{"input_tokens":16623,"cached_input_tokens":15360,"cache_write_input_tokens":0,"output_tokens":391,"reasoning_output_tokens":228}}
+
+#STDERR

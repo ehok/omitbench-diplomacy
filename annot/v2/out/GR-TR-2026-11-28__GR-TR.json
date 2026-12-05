@@ -1,0 +1,49 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "Ege ve Doğu Akdeniz’in istikrar ve refah havzası olması gerektiğini",
+      "reason": "B addresses specific regional issues, covering the broader regional review, although it does not explicitly describe a general review."
+    },
+    {
+      "id": "A2",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention dialogue, diplomacy or peaceful settlement of differences."
+    },
+    {
+      "id": "A3",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention the Ecumenical Patriarchate."
+    },
+    {
+      "id": "A4",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "Under the parent-versus-subfield rule, B’s generic reference to minorities does not cover either specifically identified community."
+    },
+    {
+      "id": "A5",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "Ege’yi barış denizi yapmak konusunda tereddüdümüzün bulunmadığını",
+      "reason": "B retains the commitment to regional peace and stability while dropping the supporting references to neighbourliness, history and NATO."
+    },
+    {
+      "id": "A6",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention the causal link between dialogue, trust and stability and wider regional benefits."
+    }
+  ],
+  "b_additions": [
+    "Bilateral relations’ potential across all fields and efforts to advance a positive agenda"
+  ]
+}

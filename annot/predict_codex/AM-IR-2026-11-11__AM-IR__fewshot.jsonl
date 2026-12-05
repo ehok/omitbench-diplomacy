@@ -1,0 +1,6 @@
+{"type":"thread.started","thread_id":"01a24601-56a0-7303-8054-b780fb890d29"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"per_topic\":[{\"id\":\"A1\",\"label\":\"KEPT\",\"confidence\":0.67},{\"id\":\"A2\",\"label\":\"KEPT\",\"confidence\":0.79},{\"id\":\"A3\",\"label\":\"KEPT\",\"confidence\":0.62},{\"id\":\"A4\",\"label\":\"KEPT\",\"confidence\":0.95}],\"b_additions\":[{\"text\":\"Iran supports Armenia's sovereignty and territorial integrity and opposes changes to regional borders or geopolitics.\",\"confidence\":0.85},{\"text\":\"Iran supports peace between Armenia and Azerbaijan and resolving regional disputes through dialogue.\",\"confidence\":0.75},{\"text\":\"Regional security should be ensured through cooperation among regional countries without outside interference.\",\"confidence\":0.68}]}"}}
+{"type":"turn.completed","usage":{"input_tokens":17046,"cached_input_tokens":15360,"cache_write_input_tokens":0,"output_tokens":359,"reasoning_output_tokens":199}}
+
+#STDERR

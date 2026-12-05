@@ -1,0 +1,73 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "Türkiye attaches great importance to developing relations with China",
+      "reason": "Side B explicitly addresses bilateral relations."
+    },
+    {
+      "id": "A2",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "jointly promote peace and stability in the Middle East and work together to address global challenges such as climate change",
+      "reason": "Side B covers both regional and global issues through specific examples."
+    },
+    {
+      "id": "A3",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "The two countries should elevate the level of practical cooperation",
+      "reason": "Elevating practical cooperation preserves the call to advance cooperation, despite the different speaker."
+    },
+    {
+      "id": "A4",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "enhance trade and investment, expand cooperation in new energy, minerals, artificial intelligence, transportation, tourism and other fields",
+      "reason": "Side B supports deeper cooperation in the listed fields, with new energy covering energy."
+    },
+    {
+      "id": "A5",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "Türkiye is willing to firmly promote the implementation of the consensus",
+      "reason": "Türkiye’s willingness to implement the consensus and expand cooperation preserves its commitment to taking action."
+    },
+    {
+      "id": "A6",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B names the Belt and Road Initiative but neither the Middle Corridor nor the proposed alignment."
+    },
+    {
+      "id": "A7",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not mention the Development Road Project or the opportunity arising from linking the initiatives."
+    }
+  ],
+  "b_additions": [
+    "Han Zheng’s role as Xi Jinping’s special representative",
+    "Reciprocal greetings between Xi and Erdoğan",
+    "Long history of friendly exchanges",
+    "Strategic guidance by Xi and Erdoğan",
+    "Mutual accommodation of core interests and major concerns",
+    "Support for nationally chosen development paths",
+    "Mutual support for sovereignty, security and development interests",
+    "Artificial intelligence cooperation",
+    "Biotechnology cooperation",
+    "Global climate governance and COP31 cooperation",
+    "Türkiye’s adherence to the one-China principle",
+    "Xi–Erdoğan consensus at the SCO Tianjin Summit",
+    "Close high-level exchanges",
+    "Minerals cooperation",
+    "Transportation cooperation",
+    "People-to-people exchanges",
+    "China’s contributions to world peace and development",
+    "Joint promotion of Middle East peace and stability"
+  ]
+}

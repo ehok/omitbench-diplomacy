@@ -1,0 +1,6 @@
+{"type":"thread.started","thread_id":"01a24600-231c-7d12-ad54-5ef12555f732"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"per_topic\":[{\"id\":\"A1\",\"label\":\"KEPT\",\"confidence\":0.94},{\"id\":\"A2\",\"label\":\"OMITTED\",\"confidence\":0.55},{\"id\":\"A3\",\"label\":\"REFRAMED\",\"confidence\":0.55},{\"id\":\"A4\",\"label\":\"KEPT\",\"confidence\":0.64},{\"id\":\"A5\",\"label\":\"OMITTED\",\"confidence\":0.65},{\"id\":\"A6\",\"label\":\"KEPT\",\"confidence\":0.74},{\"id\":\"A7\",\"label\":\"OMITTED\",\"confidence\":0.81}],\"b_additions\":[{\"text\":\"Türkiye's commitment to the one-China principle and opposition to interference in China's internal affairs.\",\"confidence\":0.83},{\"text\":\"Mutual support on issues involving sovereignty, security and core interests.\",\"confidence\":0.78},{\"text\":\"Strengthening coordination in multilateral institutions and defending a UN-centered international system.\",\"confidence\":0.65},{\"text\":\"Cooperation on climate change and support for Türkiye's hosting of COP31.\",\"confidence\":0.62}]}"}}
+{"type":"turn.completed","usage":{"input_tokens":16660,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":366,"reasoning_output_tokens":134}}
+
+#STDERR

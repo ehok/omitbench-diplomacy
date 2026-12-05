@@ -1,0 +1,48 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "The two leaders discussed the process of normalizing Armenia-Türkiye relations",
+      "reason": "Side B explicitly reports discussion of bilateral normalization."
+    },
+    {
+      "id": "A2",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "The sides also exchanged views regarding regional processes.",
+      "reason": "Exchanging views on regional processes preserves the claim that regional issues were discussed."
+    },
+    {
+      "id": "A3",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "highlighted the significance of the measures taken and agreements reached thus far",
+      "reason": "Side B preserves constructive progress in normalization and adds a further goal without expressing a reservation."
+    },
+    {
+      "id": "A4",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "highlighted the significance of the measures taken and agreements reached thus far",
+      "reason": "Side B retains completed, important steps, with their symbolic characterization omitted as detail."
+    },
+    {
+      "id": "A5",
+      "label": "REFRAMED",
+      "ambiguous": false,
+      "evidence": "highlighted the establishment of peace between Armenia and Azerbaijan",
+      "reason": "Side B changes the status from an ongoing peace process to established peace."
+    }
+  ],
+  "b_additions": [
+    "Welcome for Pashinyan’s visit and summit participation",
+    "Congratulations on the event’s successful organization",
+    "Condolences for casualties in the İzmir metallurgical plant explosion",
+    "Bilateral trade and economic relations",
+    "Development of regional cooperation",
+    "Unblocking transport and communication links",
+    "Implementation of the TRIPP project"
+  ]
+}

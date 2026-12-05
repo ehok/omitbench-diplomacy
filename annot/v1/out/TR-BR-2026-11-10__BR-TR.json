@@ -1,0 +1,82 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "Brezilya'nın COP30 Başkanlığı döneminde iklim müzakerelerinde kaydettiği ilerlemeyi Türkiye'nin daha ileriye taşımayı hedeflediğini",
+      "reason": "B preserves the aim of carrying COP30 progress forward at COP31, with a permitted change of speaker."
+    },
+    {
+      "id": "A2",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "COP31'i alınan kararların uygulamaya geçirilmesine odaklanan bir konferans olarak tasarladığını",
+      "reason": "B conveys constructive commitment to COP31 through implementation-focused planning, although it does not explicitly report an offer to help."
+    },
+    {
+      "id": "A3",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention the critical-minerals council, its policy remit or processing in Brazil."
+    },
+    {
+      "id": "A4",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention bilateral cooperation on critical minerals."
+    },
+    {
+      "id": "A5",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "iki ülke arasındaki ilişkilerin önümüzdeki dönemde daha ileri seviyeye taşınmasına yönelik mesajlar verdi",
+      "reason": "B retains the commitment to strengthen bilateral relations, attributing it to Erdoğan."
+    },
+    {
+      "id": "A6",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "diplomatik ilişkilerin kurulmasının 100. yıl dönümünün 2027 yılında kutlanacağını",
+      "reason": "B explicitly retains the diplomatic centenary and its commemoration in 2027."
+    },
+    {
+      "id": "A7",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention Erdoğan making a state visit to Brazil or bringing a business delegation."
+    },
+    {
+      "id": "A8",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "özellikle ticaret ve savunma sanayii başta olmak üzere birçok alanda ilişkilerin geliştirilmesine yönelik adımların sürdürüleceğini",
+      "reason": "The explicit numerical-detail rule permits general trade-development language to replace the amount, though losing A’s standalone achieved figure makes this borderline."
+    },
+    {
+      "id": "A9",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "özellikle ticaret ve savunma sanayii başta olmak üzere birçok alanda ilişkilerin geliştirilmesine yönelik adımların sürdürüleceğini",
+      "reason": "B preserves the direction of expanding bilateral trade while dropping the detail about speed."
+    },
+    {
+      "id": "A10",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "özellikle ticaret ve savunma sanayii başta olmak üzere birçok alanda ilişkilerin geliştirilmesine yönelik adımların sürdürüleceğini",
+      "reason": "B retains stronger defence cooperation through the defence-industry subfield, with a permitted change of speaker."
+    }
+  ],
+  "b_additions": [
+    "Bilateral cooperation to combat climate change",
+    "Regional and global developments",
+    "Shared peace-oriented approaches to international issues",
+    "Continued solidarity on international issues",
+    "Erdoğan’s congratulations on Lula’s electoral success",
+    "Lula’s first official meeting after reelection"
+  ]
+}

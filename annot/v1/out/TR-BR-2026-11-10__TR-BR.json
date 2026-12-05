@@ -1,0 +1,79 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "os dois presidentes expressaram determinação de trabalhar pelo fortalecimento das relações bilaterais",
+      "reason": "B explicitly reports discussion of strengthening bilateral relations."
+    },
+    {
+      "id": "A2",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "B does not explicitly discuss regional or global developments, although its COP31 discussion could reasonably be interpreted as covering a global issue."
+    },
+    {
+      "id": "A3",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "o interesse de estabelecer, com a Turquia, parceria mais robusta na área de defesa",
+      "reason": "B names defence cooperation and bilateral trade, which suffices under the rule for claims listing several fields."
+    },
+    {
+      "id": "A4",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B mentions the elections but does not report Erdoğan congratulating Lula on his victory."
+    },
+    {
+      "id": "A5",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "celebraram os cem anos do estabelecimento das relações diplomáticas entre as duas repúblicas, a ser comemorado em 2027",
+      "reason": "B preserves the diplomatic centenary and its 2027 timing."
+    },
+    {
+      "id": "A6",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "avaliaram que há potencial para ampliar esse valor rapidamente. Lula destacou, ainda, o interesse de estabelecer, com a Turquia, parceria mais robusta na área de defesa",
+      "reason": "B preserves the intention to expand cooperation, particularly trade and defence, despite differences in attribution."
+    },
+    {
+      "id": "A7",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "COP31 representa oportunidade de levar adiante iniciativas lançadas na COP30, em Belém",
+      "reason": "B retains the aim of carrying COP30 work forward through COP31, with a different speaker."
+    },
+    {
+      "id": "A8",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "COP31 representa oportunidade de levar adiante iniciativas lançadas na COP30, em Belém",
+      "reason": "Advancing previously launched initiatives broadly preserves the emphasis on following through, although implementing adopted decisions is more specific than B's wording."
+    },
+    {
+      "id": "A9",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention either country's peace-first approach to international issues."
+    },
+    {
+      "id": "A10",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B's general commitment to stronger bilateral relations does not specifically cover continued solidarity."
+    }
+  ],
+  "b_additions": [
+    "Lula’s first bilateral meeting with a head of state after the elections",
+    "Critical-minerals council, domestic processing and possible bilateral cooperation",
+    "Erdoğan’s planned state visit to Brazil with a substantial business delegation"
+  ]
+}

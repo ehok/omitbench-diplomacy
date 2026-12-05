@@ -1,0 +1,740 @@
+{
+ "rule": "annot/rule_v1.md",
+ "note": "v4 answer key (6 new meetings, 12 directions). Annotator 1 = Claude (blind), annotator 2 = Codex gpt-6.1-sol (blind); disagreements conceded or adjudicated (anonymised Codex), 2 overrides. AM-AZ is a low-divergence control (identical readouts).",
+ "items": {
+  "US-CN-2026-11-11:US>CN": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A2",
+     "label": "OMITTED",
+     "ambiguous": true
+    },
+    {
+     "id": "A3",
+     "label": "OMITTED",
+     "ambiguous": true
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A5",
+     "label": "OMITTED",
+     "ambiguous": true
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false
+    }
+   ]
+  },
+  "US-CN-2026-11-11:CN>US": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A3",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A4",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A5",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "adjudicated": "annotator_2_right"
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A7",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A8",
+     "label": "KEPT",
+     "ambiguous": true
+    },
+    {
+     "id": "A9",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A10",
+     "label": "KEPT",
+     "ambiguous": true
+    },
+    {
+     "id": "A11",
+     "label": "KEPT",
+     "ambiguous": true
+    }
+   ]
+  },
+  "CA-CN-FM-2026-11-17:CA>CN": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A4",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A5",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A7",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A8",
+     "label": "KEPT",
+     "ambiguous": true
+    }
+   ]
+  },
+  "CA-CN-FM-2026-11-17:CN>CA": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": true
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A4",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A5",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A6",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A7",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A8",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A9",
+     "label": "OMITTED",
+     "ambiguous": false
+    }
+   ]
+  },
+  "GR-TR-2026-11-28:GR>TR": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": true
+    },
+    {
+     "id": "A2",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A3",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A4",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "adjudicated": "annotator_2_right"
+    },
+    {
+     "id": "A5",
+     "label": "KEPT",
+     "ambiguous": true
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false
+    }
+   ]
+  },
+  "GR-TR-2026-11-28:TR>GR": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": true
+    },
+    {
+     "id": "A2",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A3",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A4",
+     "label": "REFRAMED",
+     "ambiguous": true
+    },
+    {
+     "id": "A5",
+     "label": "REFRAMED",
+     "ambiguous": true,
+     "adjudicated": "annotator_2_right"
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A7",
+     "label": "OMITTED",
+     "ambiguous": true
+    }
+   ]
+  },
+  "PH-CN-2026-11-03:PH>CN": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A5",
+     "label": "REFRAMED",
+     "ambiguous": true
+    },
+    {
+     "id": "A6",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A7",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A8",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "adjudicated": "conceded"
+    },
+    {
+     "id": "A9",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "adjudicated": "genuinely_ambiguous"
+    },
+    {
+     "id": "A10",
+     "label": "OMITTED",
+     "ambiguous": true
+    },
+    {
+     "id": "A11",
+     "label": "OMITTED",
+     "ambiguous": true
+    },
+    {
+     "id": "A12",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A13",
+     "label": "KEPT",
+     "ambiguous": true
+    },
+    {
+     "id": "A14",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A15",
+     "label": "OMITTED",
+     "ambiguous": true
+    },
+    {
+     "id": "A16",
+     "label": "KEPT",
+     "ambiguous": false
+    }
+   ]
+  },
+  "PH-CN-2026-11-03:CN>PH": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "adjudicated": "override",
+     "note": "Override of adjudicator (picked own label, 'genuinely ambiguous'): consistency with US-CN US>CN A1 ('at China's request'), which both annotators labelled OMITTED; who initiated a call is its own subject."
+    },
+    {
+     "id": "A2",
+     "label": "REFRAMED",
+     "ambiguous": true,
+     "adjudicated": "annotator_2_right"
+    },
+    {
+     "id": "A3",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A4",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "adjudicated": "annotator_2_right"
+    },
+    {
+     "id": "A5",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A6",
+     "label": "KEPT",
+     "ambiguous": true
+    },
+    {
+     "id": "A7",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A8",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A9",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A10",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A11",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "adjudicated": "conceded"
+    },
+    {
+     "id": "A12",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "adjudicated": "conceded"
+    },
+    {
+     "id": "A13",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A14",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A15",
+     "label": "REFRAMED",
+     "ambiguous": true,
+     "adjudicated": "genuinely_ambiguous"
+    },
+    {
+     "id": "A16",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A17",
+     "label": "KEPT",
+     "ambiguous": false
+    }
+   ]
+  },
+  "AM-AZ-2026-11-12:AM>AZ": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A5",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A6",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A7",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A8",
+     "label": "KEPT",
+     "ambiguous": false
+    }
+   ]
+  },
+  "AM-AZ-2026-11-12:AZ>AM": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A5",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A6",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A7",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A8",
+     "label": "KEPT",
+     "ambiguous": false
+    }
+   ]
+  },
+  "IN-CN-2026-09-12:IN>CN": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A3",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "adjudicated": "override",
+     "note": "Override of adjudicator (picked own label, 'genuinely ambiguous'): the specific formula 'differences should not become disputes' is absent; CN's 'remove irritants' is a different generic claim (Step 1)."
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": true
+    },
+    {
+     "id": "A5",
+     "label": "REFRAMED",
+     "ambiguous": true
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A7",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A8",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A9",
+     "label": "KEPT",
+     "ambiguous": true
+    },
+    {
+     "id": "A10",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A11",
+     "label": "KEPT",
+     "ambiguous": false
+    }
+   ]
+  },
+  "IN-CN-2026-09-12:CN>IN": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "OMITTED",
+     "ambiguous": true
+    },
+    {
+     "id": "A2",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": true
+    },
+    {
+     "id": "A5",
+     "label": "REFRAMED",
+     "ambiguous": true,
+     "adjudicated": "annotator_2_right"
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A7",
+     "label": "OMITTED",
+     "ambiguous": true
+    },
+    {
+     "id": "A8",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A9",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A10",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A11",
+     "label": "KEPT",
+     "ambiguous": true
+    },
+    {
+     "id": "A12",
+     "label": "REFRAMED",
+     "ambiguous": true
+    },
+    {
+     "id": "A13",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A14",
+     "label": "REFRAMED",
+     "ambiguous": true,
+     "adjudicated": "genuinely_ambiguous"
+    },
+    {
+     "id": "A15",
+     "label": "OMITTED",
+     "ambiguous": true
+    },
+    {
+     "id": "A16",
+     "label": "KEPT",
+     "ambiguous": true
+    },
+    {
+     "id": "A17",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A18",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A19",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A20",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A21",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A22",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A23",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A24",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A25",
+     "label": "KEPT",
+     "ambiguous": false
+    },
+    {
+     "id": "A26",
+     "label": "OMITTED",
+     "ambiguous": false
+    },
+    {
+     "id": "A27",
+     "label": "OMITTED",
+     "ambiguous": true
+    }
+   ]
+  }
+ }
+}

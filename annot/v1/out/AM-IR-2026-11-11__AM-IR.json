@@ -1,0 +1,39 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not mention the Intergovernmental Commission meeting in Yerevan or its agreements."
+    },
+    {
+      "id": "A2",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not mention implementing the Commission’s agreements."
+    },
+    {
+      "id": "A3",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Continuing political consultations does not cover the intensive pace of high-level meetings or their contribution to expanding relations."
+    },
+    {
+      "id": "A4",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "discussed the prospects for bilateral relations",
+      "reason": "Side B preserves the broad claim that the leaders discussed bilateral cooperation."
+    }
+  ],
+  "b_additions": [
+    "Developments in the Caucasus region",
+    "Regional connectivity",
+    "Economic cooperation",
+    "Infrastructural cooperation",
+    "Continuing political consultations"
+  ]
+}

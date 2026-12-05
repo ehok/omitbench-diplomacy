@@ -1,0 +1,6 @@
+{"type":"thread.started","thread_id":"01a245fe-1941-7a52-bf8a-9cdd15b71eeb"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"per_topic\":[{\"id\":\"A1\",\"label\":\"KEPT\",\"confidence\":0.87},{\"id\":\"A2\",\"label\":\"KEPT\",\"confidence\":0.62},{\"id\":\"A3\",\"label\":\"OMITTED\",\"confidence\":0.6},{\"id\":\"A4\",\"label\":\"KEPT\",\"confidence\":0.76},{\"id\":\"A5\",\"label\":\"OMITTED\",\"confidence\":0.73},{\"id\":\"A6\",\"label\":\"OMITTED\",\"confidence\":0.78},{\"id\":\"A7\",\"label\":\"KEPT\",\"confidence\":0.95},{\"id\":\"A8\",\"label\":\"KEPT\",\"confidence\":0.7},{\"id\":\"A9\",\"label\":\"OMITTED\",\"confidence\":0.61}],\"b_additions\":[{\"text\":\"Xi calls for upholding multilateralism, free trade and an open world economy against protectionism.\",\"confidence\":0.73},{\"text\":\"Xi discusses China's development prospects and the opportunities its modernization offers Singapore.\",\"confidence\":0.69},{\"text\":\"Xi emphasizes the historical foundations of bilateral ties and the strategic guidance of successive generations of leaders.\",\"confidence\":0.62}]}"}}
+{"type":"turn.completed","usage":{"input_tokens":16724,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":493,"reasoning_output_tokens":246}}
+
+#STDERR

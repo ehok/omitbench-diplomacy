@@ -1,0 +1,623 @@
+{
+ "annotator": "1 (Claude, blind: written before any Codex output for v4)",
+ "rule": "annot/rule_v2_2.md",
+ "written": "2026-12-05T19:45:39",
+ "items": {
+  "US-CN-2026-11-11:US>CN": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": "CN text does not say who requested the call."
+    },
+    {
+     "id": "A2",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "note": "CN mentions supporting each other in hosting APEC, not Trump's travel; head-of-state interactions are generic."
+    },
+    {
+     "id": "A3",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "note": "CN mentions hosting the G20, not Xi's visit to Florida."
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A5",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "note": "CN has head-of-state interactions but no peace/denuclearization goal; generic does not cover specific."
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    }
+   ]
+  },
+  "US-CN-2026-11-11:CN>US": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A3",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A4",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A5",
+     "label": "KEPT",
+     "ambiguous": true,
+     "note": "US recalls the leader-level commitment to the constructive relationship (the 'new vision'); enrichment detail dropped."
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A7",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A8",
+     "label": "KEPT",
+     "ambiguous": true,
+     "note": "US: importance of leader-level conversations (subfield of communication covers parent)."
+    },
+    {
+     "id": "A9",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A10",
+     "label": "KEPT",
+     "ambiguous": true,
+     "note": "US names both summits (travel/visit) but not mutual support in hosting; same events, claim not in REFRAMED list."
+    },
+    {
+     "id": "A11",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    }
+   ]
+  },
+  "CA-CN-FM-2026-11-17:CA>CN": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A4",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A5",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A7",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A8",
+     "label": "KEPT",
+     "ambiguous": true,
+     "note": "CN: implement consensus, enrich/advance the strategic partnership; 'close contact' not explicit."
+    }
+   ]
+  },
+  "CA-CN-FM-2026-11-17:CN>CA": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A4",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A5",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A6",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A7",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A8",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A9",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    }
+   ]
+  },
+  "GR-TR-2026-11-28:GR>TR": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": true,
+     "note": "TR addresses bilateral relations plus Aegean/East Med (regional) only as Erdogan's wish."
+    },
+    {
+     "id": "A2",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A3",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A4",
+     "label": "REFRAMED",
+     "ambiguous": true,
+     "note": "Minorities present in TR but framed as a reciprocity demand rather than bridges of friendship (tone)."
+    },
+    {
+     "id": "A5",
+     "label": "KEPT",
+     "ambiguous": true,
+     "note": "TR: Aegean/East Med should be zone of stability, sea of peace; NATO/neighbour responsibility dropped."
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    }
+   ]
+  },
+  "GR-TR-2026-11-28:TR>GR": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": true,
+     "note": "GR frames a review of regional issues; bilateral ties only implicit (minorities as bridges between the two countries)."
+    },
+    {
+     "id": "A2",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A3",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A4",
+     "label": "REFRAMED",
+     "ambiguous": true,
+     "note": "GR: minorities as bridges of friendship vs TR humanitarian-approach claim with implicit complaint (tone)."
+    },
+    {
+     "id": "A5",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A7",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "note": "GR: peace, security, stability in 'our region' is generic; Aegean/East Med not named."
+    }
+   ]
+  },
+  "PH-CN-2026-11-03:PH>CN": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A5",
+     "label": "REFRAMED",
+     "ambiguous": true,
+     "note": "CN places the blame on Philippine politicians and asks PH to restrain them; PH frames mutual restraint (blame moves)."
+    },
+    {
+     "id": "A6",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A7",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A8",
+     "label": "KEPT",
+     "ambiguous": true,
+     "note": "CN: agreed to maintain diplomatic dialogue; specific channels dropped."
+    },
+    {
+     "id": "A9",
+     "label": "KEPT",
+     "ambiguous": true,
+     "note": "CN mentions PH as rotating ASEAN chair (expects China role)."
+    },
+    {
+     "id": "A10",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "note": "CN exchanged views on the East Asia leaders' meetings; Li Qiang's participation not named."
+    },
+    {
+     "id": "A11",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "note": "CN mentions APEC in Shenzhen but not Marcos's participation."
+    },
+    {
+     "id": "A12",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A13",
+     "label": "KEPT",
+     "ambiguous": true,
+     "note": "CN covers many concerns (maritime, red lines); generic topic."
+    },
+    {
+     "id": "A14",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A15",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "note": "CN has the one-China policy but not the 1975 Joint Communique."
+    },
+    {
+     "id": "A16",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    }
+   ]
+  },
+  "PH-CN-2026-11-03:CN>PH": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A2",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A3",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A4",
+     "label": "REFRAMED",
+     "ambiguous": true,
+     "note": "PH frames restraint on rhetoric as mutual ('both sides avoid'); blame moves from PH politicians to both."
+    },
+    {
+     "id": "A5",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A6",
+     "label": "KEPT",
+     "ambiguous": true,
+     "note": "PH upholds the communique basis of its One China Policy: same direction, CN phrased as admonition."
+    },
+    {
+     "id": "A7",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A8",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A9",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A10",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A11",
+     "label": "KEPT",
+     "ambiguous": true,
+     "note": "PH: resolve disputes peacefully; other matters of concern; maritime not named."
+    },
+    {
+     "id": "A12",
+     "label": "KEPT",
+     "ambiguous": true,
+     "note": "PH: ASEAN chair responsibilities and Li Qiang at the ASEAN summit; China's role in partnership not explicit."
+    },
+    {
+     "id": "A13",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A14",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A15",
+     "label": "KEPT",
+     "ambiguous": true,
+     "note": "PH: avoid actions and rhetoric that undermine relations; 'interference at home and abroad' not named."
+    },
+    {
+     "id": "A16",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A17",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    }
+   ]
+  },
+  "AM-AZ-2026-11-12:AM>AZ": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A5",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A6",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A7",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A8",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    }
+   ]
+  },
+  "AM-AZ-2026-11-12:AZ>AM": {
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A5",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A6",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A7",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    },
+    {
+     "id": "A8",
+     "label": "KEPT",
+     "ambiguous": false,
+     "note": ""
+    }
+   ]
+  }
+ }
+}

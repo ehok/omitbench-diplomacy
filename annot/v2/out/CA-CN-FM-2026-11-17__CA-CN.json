@@ -1,0 +1,69 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "She congratulated China on successfully hosting APEC",
+      "reason": "Side B preserves Anand’s congratulations on China’s hosting of APEC."
+    },
+    {
+      "id": "A2",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "the momentum for the improvement and development of Canada-China relations is strong",
+      "reason": "Side B likewise describes positive bilateral momentum and connects further cooperation to the Xi–Carney meeting."
+    },
+    {
+      "id": "A3",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "China-Canada relations have entered a track of sound and steady development",
+      "reason": "Side B retains the positive assessment of bilateral relations and the direction of advancing the strategic partnership."
+    },
+    {
+      "id": "A4",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Generic trade ambitions do not cover the specific Preliminary Joint Arrangement, its extension and expansion, or its market-access and tariff outcomes."
+    },
+    {
+      "id": "A5",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "set more ambitious goals in areas such as trade, finance, science and technology, tourism and energy",
+      "reason": "Side B retains the commitment to advancing trade and energy cooperation through prospective wording."
+    },
+    {
+      "id": "A6",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B mentions neither fentanyl nor scam centers."
+    },
+    {
+      "id": "A7",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B mentions none of the specified subjects of consular matters, foreign interference or human rights."
+    },
+    {
+      "id": "A8",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "We should implement them with concrete actions, continuously enrich the China-Canada new strategic partnership",
+      "reason": "Side B preserves the direction of carrying the partnership forward, although treating continued bilateral ministerial contact as the specific subject would support omission."
+    }
+  ],
+  "b_additions": [
+    "Finance cooperation",
+    "Science and technology cooperation",
+    "Tourism cooperation",
+    "Upholding multilateralism",
+    "Canada’s contributions to Asia-Pacific cooperation",
+    "Communication and position coordination on multilateral platforms",
+    "Regional and global stability and prosperity"
+  ]
+}

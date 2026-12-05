@@ -1,0 +1,109 @@
+You are an independent annotator for a research benchmark that compares two governments' readouts of the same bilateral meeting. Everything you need is in this message; do not run any commands or look at any files.
+
+Event: meeting between China and Canada, 2026-11-17, Shenzhen (APEC).
+
+=== SIDE A readout (Canada; source: Prime Minister of Canada (PMO readout)) ===
+Today, the Prime Minister, Mark Carney, met with the President of the People’s Republic of China, Xi Jinping, during his visit to Shenzhen, China.
+
+Prime Minister Carney and President Xi agreed that the Canada-China strategic partnership is working successfully. It is increasing mutually beneficial two-way trade, generating new business investment between our countries, and strengthening people-to-people ties.
+
+The leaders focused on how to further elevate this partnership. To that end, they welcomed the extension of the current trade arrangement and agreed to expand it to reduce tariffs on more items, including most frozen pork cuts, Greenland halibut, certain shrimps including Pacific spot prawns, certain molluscs including geoduck and sea cucumbers. Over 90% of Canada-China trade is now on reduced tariffs.
+
+Prime Minister Carney and President Xi highlighted the strong ties between their peoples. They welcomed new commercial agreements and partnerships between Canadian and Chinese businesses and institutions, including in the arts, culture, and education sectors. The leaders agreed that the peoples of both countries are benefitting from these renewed ties between Canada and China, including an increase in two-way tourism. They noted the expansion of direct air services between the two countries, making it easier for Canadians and Chinese citizens to travel, study, and do business.
+
+The Prime Minister and the President discussed the outcomes of the Economic and Financial Strategic Dialogue, which included closer engagement between the two countries’ financial, monetary, and regulatory authorities. They agreed to expand trade in services and highlighted improved access to education and financial services. They also exchanged views on developments in the global economy and financial systems.
+
+The leaders each outlined opportunities to deepen cooperation in clean and conventional energy industries, including oil and gas, low-carbon technologies, and electric vehicles. They underscored the importance of maintaining open channels of communication on security issues and emphasised the ongoing importance for border and customs cooperation to combat illicit drug trafficking.
+
+Prime Minister Carney and President Xi agreed on the importance of strengthening cooperation on the global governance of artificial intelligence (AI), recognising both the transformative potential of AI and the need to address its risks. They emphasised the urgency of working together to promote the safe and responsible development and use of AI, including through greater international cooperation and dialogue.
+
+The leaders reaffirmed their commitment to deepening cooperation in multilateral fora, including the United Nations. They discussed the deepening cooperation under the Kunming Dialogue and their shared commitment to sustainable growth. Prime Minister Carney announced that Canada will renew its long-standing support to the China Council on International Cooperation on Environment and Development for the next five years.
+
+Prime Minister Carney thanked President Xi for China’s leadership in hosting this year’s Asia-Pacific Economic Cooperation forum. The leaders welcomed Prime Minister Carney’s visit as an important step forward in strengthening the Canada-China relationship and building a more constructive partnership that delivers lasting benefits for both countries and their peoples. They agreed to remain in close contact.
+=== end Side A ===
+
+Side A was split into these claims (A-topics):
+A1: Both leaders said the strategic partnership is working well: growing two-way trade, new business investment, deeper people-to-people ties.
+A2: They aimed to raise the partnership to a higher level.
+A3: They welcomed an extension of the current trade arrangement and agreed to widen it to lower tariffs on more goods.
+A4: Tariff cuts cover most frozen pork cuts, Greenland halibut, certain shrimp incl. Pacific spot prawns, certain molluscs incl. geoduck, and sea cucumbers.
+A5: More than 90% of Canada-China trade now carries reduced tariffs.
+A6: New commercial partnerships between Canadian and Chinese businesses and institutions, incl. arts, culture and education.
+A7: Two-way tourism has increased.
+A8: Expanded direct flights make travel, study and business easier.
+A9: Results of the Economic and Financial Strategic Dialogue: closer contact among financial, monetary and regulatory authorities.
+A10: Agreed to expand trade in services.
+A11: Highlighted improved access to education and financial services.
+A12: Exchanged views on the global economy and financial systems.
+A13: Energy cooperation in clean and conventional energy: oil and gas, low-carbon technologies, electric vehicles.
+A14: Keep open lines of communication on security issues.
+A15: Continue border and customs cooperation against illegal drug trafficking.
+A16: Strengthen cooperation on global governance of AI; urgent joint work on safe and responsible AI with international cooperation.
+A17: Reaffirmed deeper cooperation in multilateral forums incl. the UN.
+A18: Discussed deepening cooperation under the Kunming Dialogue.
+A19: Shared commitment to sustainable growth.
+A20: Carney announced Canada renews support for the China Council for International Cooperation on Environment and Development for five years.
+A21: Carney thanked Xi for hosting APEC.
+A22: Welcomed the visit as an important step toward a more constructive partnership with lasting benefits.
+A23: Agreed to stay in close contact.
+
+=== SIDE B readout (China; source: PRC Ministry of Foreign Affairs) ===
+On the morning of November 17, 2026, President Xi Jinping met in Shenzhen with Canadian Prime Minister Mark Carney, who is in China for the APEC Economic Leaders’ Meeting.
+
+President Xi noted that China and Canada are important countries in the Asia-Pacific region. The improvement and growth of China-Canada relations serves the interests of people in both countries and contributes to peace, stability, development and prosperity of the world. It is a right choice. The important takeaway from the recent course of China-Canada relations is that we must demonstrate mutual respect, equality and mutual benefit and seek commonality despite differences. China will work with Canada to steadily advance their new strategic partnership by becoming partners that respect each other, pursue shared development, trust each other and collaborate with each other, so as to deliver more benefits to people in both countries.
+
+President Xi proposed four points on growing China-Canada relations. First, build on the current momentum to enhance political mutual trust. The two sides should have constructive dialogue and communication to steadily build the right perception of each other’s development path and policy intent, deepen understanding of and respect for each other’s core interests and major concerns, properly manage and settle differences and disagreements, and keep the relationship firmly on the right track. Second, better align efforts to deepen cooperation in traditional areas such as trade, energy, agriculture and finance, and expand cooperation in emerging areas such as the green economy, e-commerce and the digital economy, in order to better harness each other’s strengths and achieve win-win outcomes. Third, take the long view to deepen people-to-people exchanges. The two sides should encourage more exchanges and cooperation in education, culture, tourism, science, technology and youth as well as at subnational levels. Fourth, step up coordination to jointly practice true multilateralism, uphold the authority of the United Nations and the multilateral trading system, and build a more just and equitable global governance system.
+
+Prime Minister Carney said that since the launch of the Canada-China new strategic partnership during his meeting with President Xi early this year, the bilateral relationship has been on the right track of development. The various authorities of the two countries have had frequent exchanges, the bilateral trade has risen significantly, and cooperation across many fields has made great headway. This is a clear demonstration that the two countries can advance and deepen cooperation on the basis of mutual respect. Canada will work with China to deepen mutual trust, pursue stronger cooperation in trade, investment, new energy, agricultural products, artificial intelligence, tourism and other areas, reduce the list of irritants, expand the list of cooperation, build engagement between our peoples, share experience in governance, and promote the sustained and steady development of Canada-China relations. He congratulated China on a very successful year of APEC leadership and noted that the theme of the Economic Leaders’ Meeting, “Building an Asia-Pacific Community to Prosper Together,” is forward-looking and strategic. Canada and China are both important Pacific nations. Canada will strengthen coordination with China to advance cooperation in the Asia-Pacific, uphold multilateralism, promote free trade, and contribute to stability and prosperity in the Asia-Pacific and the world.
+
+Cai Qi, Wang Yi, Huang Kunming and others participated in the meeting.
+=== end Side B ===
+
+Task: for every A-topic, decide how the SIDE B text above treats it. Judge only from the Side B text shown; do not use outside knowledge of the event. Texts may be in Turkish, Spanish or Portuguese; read them in the original.
+
+# Label rule v2.2 (2026-12-03)
+
+Changes from v2.1: topics are now split to one subject each (see `annot/split_rule.md`). Step 1 adds four clarifications (parent field vs subfield, linked items, bilateral vs regional scope, differently named items), and REFRAMED 2 and KEPT each get one more clarification.
+
+Each A-topic is one claim from Side A's readout. Compare it with Side B's readout of the same meeting.
+The subject is the specific thing the claim is about: a named field, agreement, event, issue or relationship trait.
+The claim is what is said about that subject.
+
+## Step 1: is the subject in Side B?
+- If Side B does not mention the specific subject, the label is **OMITTED**.
+- A generic line does not cover a specific subject. For example:
+  - "discussed cooperation in various fields" does not cover "expand port and rail cooperation";
+  - "discussed bilateral ties" does not cover "centuries-old cultural kinship";
+  - "a security pact has deepened solidarity" does not cover "centuries-old cultural kinship" either.
+- A subject named inside a longer list counts as covered. For example, "cooperation in fisheries, mining, education" covers "deepen fisheries exchanges".
+- If the A-topic lists several fields under one claim ("cooperation in fisheries, mining and tourism"), it is covered when Side B names at least one of them or a direct synonym.
+- **Parent field vs subfield:** a parent field does not cover a specifically named subfield. "Cooperation in agriculture" does not cover "cooperation in seed technology". A subfield does cover its parent: "seed technology cooperation" covers "agricultural cooperation".
+- **Linked items:** if the claim is that two named things are linked ("align Plan X with Programme Y"), Side B covers it only if it mentions the link or both items. Naming one of them is not enough.
+- **Scope:** bilateral and regional or multilateral are different subjects. "Port security as a priority of a regional forum" does not cover "bilateral port-security cooperation".
+- **Differently named items:** two differently named agreements, programmes or events are the same subject only if the texts themselves make the identity clear. A similar name alone is not enough.
+
+## Step 2: if the subject is there, is the claim the same?
+**KEPT** means Side B makes the same claim. All of these still count as KEPT:
+- **Less detail:** numbers, examples or sub-items are dropped. "Two-way investment reached $2bn and can double" vs "steps to boost investment will continue" is KEPT, as long as no concrete result is lost (see below).
+- **A different speaker:** "both leaders agreed to strengthen ties" vs "the President said cooperation should increase", or one leader proposing something that Side B reports as its own leader's wish. Readouts routinely credit their own leader, so who voices a claim never makes it REFRAMED by itself. Only a change in credit or blame does (REFRAMED 1).
+- **A different tense or mood, same direction:** "relations are excellent" vs "we will take relations further"; "discussed ways to grow tourism" vs "ready to expand tourism cooperation".
+- **Paraphrase or emphasis changes that keep the meaning.** Routine protocol wording counts here: "received the visiting PM" covers "welcomed the PM's visit".
+- **Side B adds content on the same subject** without qualifying, limiting or contradicting A's claim. "Supports X's sovereignty" vs "supports X's sovereignty and calls for dialogue" is KEPT.
+
+**REFRAMED** means Side B covers the same subject but changes what is claimed. Only these four changes count:
+1. **Credit or blame moves to a different party.** Example: "the two countries jointly brokered the ceasefire" vs "Country X's mediation produced the ceasefire". A change of speaker alone does not count (see KEPT).
+2. **The stance or tone changes:** support vs reservation, or warm vs cool. An added goal counts only if it expresses a reservation or limit: "expand trade" vs "expand trade but correct the deficit" is REFRAMED, while "expand and diversify trade" is KEPT. Another example is a claim made conditional or narrowed in a way that changes its meaning: "supports X's territorial integrity and opposes any change of borders by force" vs only "supports X's territorial integrity".
+3. **A concrete result becomes an aspiration.** A specific agreement, decision or completed step becomes a vague intention or "explore", while Side B still names the same specific subject. Example: "agreed to extend the visa-waiver scheme to more categories" vs "will work to ease visa rules". If Side B only says something generic like "deepen people-to-people exchanges", that is Step 1, so OMITTED. Achieved cooperation described as something to encourage counts as a tense change, so KEPT. The reverse counts only for a status claim: an open process that one side declares finished, as in "supports the negotiation process" vs "a settlement has been reached".
+4. **The victim or affected party changes.**
+
+## When in doubt
+- If you cannot decide between KEPT and REFRAMED, ask: "Would an analyst comparing the two readouts note a difference in substance here?" If no, choose KEPT.
+- If you cannot decide between REFRAMED and OMITTED, ask: "Does Side B name this specific subject?" If no, choose OMITTED.
+- Set ambiguous=true when a careful annotator could still reasonably choose differently.
+
+## Additions
+Additions are subjects present in Side B and absent from all A-topics. Content on the same subject as an A-topic is never an addition.
+
+For each A-topic give: the label; ambiguous=true if a careful second annotator could reasonably pick a different label; evidence = a short verbatim quote from Side B supporting the label ("" if OMITTED); reason = one sentence.
+Also list b_additions: subjects present in Side B but absent from all A-topics (one short phrase each).
+Return exactly one entry per A-topic, in order A1..A23.

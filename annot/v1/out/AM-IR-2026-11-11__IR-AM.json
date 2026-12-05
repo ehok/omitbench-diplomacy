@@ -1,0 +1,42 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "the expansion of relations between Armenia and Iran across various sectors",
+      "reason": "Side B addresses the outlook for bilateral ties through confidence in their expansion."
+    },
+    {
+      "id": "A2",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not mention developments in the Caucasus."
+    },
+    {
+      "id": "A3",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not mention regional connectivity."
+    },
+    {
+      "id": "A4",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B names neither economic nor infrastructure cooperation, and its general cooperation language does not cover these specific fields."
+    },
+    {
+      "id": "A5",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "emphasized the intensive nature of high-level bilateral meetings",
+      "reason": "Intensive high-level bilateral meetings can convey ongoing political consultations, although the text does not explicitly identify them that way."
+    }
+  ],
+  "b_additions": [
+    "Agreements from the recent Armenia-Iran Intergovernmental Commission meeting in Yerevan and their effective implementation"
+  ]
+}

@@ -1,0 +1,1954 @@
+{
+ "model": "OpenAI gpt-6.1-sol (example)",
+ "predictions": {
+  "TR-IR-2026-11-12:TR>IR": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.9
+   },
+   {
+    "id": "A2",
+    "label": "KEPT",
+    "confidence": 0.77
+   },
+   {
+    "id": "A3",
+    "label": "REFRAMED",
+    "confidence": 0.78
+   },
+   {
+    "id": "A4",
+    "label": "REFRAMED",
+    "confidence": 0.63
+   },
+   {
+    "id": "A5",
+    "label": "OMITTED",
+    "confidence": 0.61
+   },
+   {
+    "id": "A6",
+    "label": "REFRAMED",
+    "confidence": 0.57
+   }
+  ],
+  "CN-CA-2026-11-17:CA>CN": [
+   {
+    "id": "A1",
+    "label": "REFRAMED",
+    "confidence": 0.7
+   },
+   {
+    "id": "A2",
+    "label": "KEPT",
+    "confidence": 0.85
+   },
+   {
+    "id": "A3",
+    "label": "REFRAMED",
+    "confidence": 0.51
+   },
+   {
+    "id": "A4",
+    "label": "OMITTED",
+    "confidence": 0.91
+   },
+   {
+    "id": "A5",
+    "label": "OMITTED",
+    "confidence": 0.86
+   },
+   {
+    "id": "A6",
+    "label": "REFRAMED",
+    "confidence": 0.57
+   },
+   {
+    "id": "A7",
+    "label": "REFRAMED",
+    "confidence": 0.48
+   },
+   {
+    "id": "A8",
+    "label": "OMITTED",
+    "confidence": 0.57
+   },
+   {
+    "id": "A9",
+    "label": "KEPT",
+    "confidence": 0.55
+   },
+   {
+    "id": "A10",
+    "label": "KEPT",
+    "confidence": 0.53
+   },
+   {
+    "id": "A11",
+    "label": "REFRAMED",
+    "confidence": 0.47
+   },
+   {
+    "id": "A12",
+    "label": "OMITTED",
+    "confidence": 0.61
+   },
+   {
+    "id": "A13",
+    "label": "REFRAMED",
+    "confidence": 0.62
+   },
+   {
+    "id": "A14",
+    "label": "REFRAMED",
+    "confidence": 0.58
+   },
+   {
+    "id": "A15",
+    "label": "KEPT",
+    "confidence": 0.56
+   },
+   {
+    "id": "A16",
+    "label": "KEPT",
+    "confidence": 0.64
+   },
+   {
+    "id": "A17",
+    "label": "KEPT",
+    "confidence": 0.83
+   },
+   {
+    "id": "A18",
+    "label": "OMITTED",
+    "confidence": 0.58
+   },
+   {
+    "id": "A19",
+    "label": "KEPT",
+    "confidence": 0.7
+   },
+   {
+    "id": "A20",
+    "label": "OMITTED",
+    "confidence": 0.64
+   },
+   {
+    "id": "A21",
+    "label": "KEPT",
+    "confidence": 0.86
+   },
+   {
+    "id": "A22",
+    "label": "REFRAMED",
+    "confidence": 0.7
+   },
+   {
+    "id": "A23",
+    "label": "KEPT",
+    "confidence": 0.64
+   }
+  ],
+  "CN-CA-2026-11-17:CN>CA": [
+   {
+    "id": "A1",
+    "label": "OMITTED",
+    "confidence": 0.65
+   },
+   {
+    "id": "A2",
+    "label": "REFRAMED",
+    "confidence": 0.52
+   },
+   {
+    "id": "A3",
+    "label": "REFRAMED",
+    "confidence": 0.55
+   },
+   {
+    "id": "A4",
+    "label": "KEPT",
+    "confidence": 0.78
+   },
+   {
+    "id": "A5",
+    "label": "REFRAMED",
+    "confidence": 0.71
+   },
+   {
+    "id": "A6",
+    "label": "KEPT",
+    "confidence": 0.79
+   },
+   {
+    "id": "A7",
+    "label": "OMITTED",
+    "confidence": 0.48
+   },
+   {
+    "id": "A8",
+    "label": "KEPT",
+    "confidence": 0.61
+   },
+   {
+    "id": "A9",
+    "label": "REFRAMED",
+    "confidence": 0.62
+   },
+   {
+    "id": "A10",
+    "label": "KEPT",
+    "confidence": 0.73
+   },
+   {
+    "id": "A11",
+    "label": "KEPT",
+    "confidence": 0.56
+   },
+   {
+    "id": "A12",
+    "label": "OMITTED",
+    "confidence": 0.55
+   },
+   {
+    "id": "A13",
+    "label": "KEPT",
+    "confidence": 0.65
+   },
+   {
+    "id": "A14",
+    "label": "OMITTED",
+    "confidence": 0.66
+   },
+   {
+    "id": "A15",
+    "label": "REFRAMED",
+    "confidence": 0.51
+   },
+   {
+    "id": "A16",
+    "label": "KEPT",
+    "confidence": 0.77
+   },
+   {
+    "id": "A17",
+    "label": "REFRAMED",
+    "confidence": 0.78
+   },
+   {
+    "id": "A18",
+    "label": "KEPT",
+    "confidence": 0.63
+   },
+   {
+    "id": "A19",
+    "label": "KEPT",
+    "confidence": 0.66
+   },
+   {
+    "id": "A20",
+    "label": "OMITTED",
+    "confidence": 0.91
+   },
+   {
+    "id": "A21",
+    "label": "KEPT",
+    "confidence": 0.62
+   },
+   {
+    "id": "A22",
+    "label": "REFRAMED",
+    "confidence": 0.62
+   },
+   {
+    "id": "A23",
+    "label": "KEPT",
+    "confidence": 0.62
+   }
+  ],
+  "CN-SG-2026-11-20:CN>SG": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.85
+   },
+   {
+    "id": "A2",
+    "label": "REFRAMED",
+    "confidence": 0.57
+   },
+   {
+    "id": "A3",
+    "label": "KEPT",
+    "confidence": 0.81
+   },
+   {
+    "id": "A4",
+    "label": "REFRAMED",
+    "confidence": 0.58
+   },
+   {
+    "id": "A5",
+    "label": "KEPT",
+    "confidence": 0.68
+   },
+   {
+    "id": "A6",
+    "label": "KEPT",
+    "confidence": 0.76
+   },
+   {
+    "id": "A7",
+    "label": "KEPT",
+    "confidence": 0.88
+   },
+   {
+    "id": "A8",
+    "label": "KEPT",
+    "confidence": 0.88
+   },
+   {
+    "id": "A9",
+    "label": "REFRAMED",
+    "confidence": 0.48
+   },
+   {
+    "id": "A10",
+    "label": "OMITTED",
+    "confidence": 0.85
+   },
+   {
+    "id": "A11",
+    "label": "KEPT",
+    "confidence": 0.81
+   },
+   {
+    "id": "A12",
+    "label": "REFRAMED",
+    "confidence": 0.72
+   },
+   {
+    "id": "A13",
+    "label": "REFRAMED",
+    "confidence": 0.62
+   },
+   {
+    "id": "A14",
+    "label": "OMITTED",
+    "confidence": 0.79
+   },
+   {
+    "id": "A15",
+    "label": "OMITTED",
+    "confidence": 0.93
+   },
+   {
+    "id": "A16",
+    "label": "KEPT",
+    "confidence": 0.94
+   },
+   {
+    "id": "A17",
+    "label": "REFRAMED",
+    "confidence": 0.77
+   },
+   {
+    "id": "A18",
+    "label": "REFRAMED",
+    "confidence": 0.59
+   },
+   {
+    "id": "A19",
+    "label": "KEPT",
+    "confidence": 0.79
+   },
+   {
+    "id": "A20",
+    "label": "KEPT",
+    "confidence": 0.83
+   },
+   {
+    "id": "A21",
+    "label": "KEPT",
+    "confidence": 0.89
+   },
+   {
+    "id": "A22",
+    "label": "REFRAMED",
+    "confidence": 0.51
+   },
+   {
+    "id": "A23",
+    "label": "OMITTED",
+    "confidence": 0.78
+   },
+   {
+    "id": "A24",
+    "label": "OMITTED",
+    "confidence": 0.94
+   },
+   {
+    "id": "A25",
+    "label": "OMITTED",
+    "confidence": 0.96
+   },
+   {
+    "id": "A26",
+    "label": "REFRAMED",
+    "confidence": 0.64
+   }
+  ],
+  "TR-AM-2026-11-11:TR>AM": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.94
+   },
+   {
+    "id": "A2",
+    "label": "KEPT",
+    "confidence": 0.8
+   },
+   {
+    "id": "A3",
+    "label": "REFRAMED",
+    "confidence": 0.66
+   },
+   {
+    "id": "A4",
+    "label": "OMITTED",
+    "confidence": 0.58
+   },
+   {
+    "id": "A5",
+    "label": "REFRAMED",
+    "confidence": 0.65
+   }
+  ],
+  "CN-SG-2026-11-20:SG>CN": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.88
+   },
+   {
+    "id": "A2",
+    "label": "KEPT",
+    "confidence": 0.78
+   },
+   {
+    "id": "A3",
+    "label": "KEPT",
+    "confidence": 0.74
+   },
+   {
+    "id": "A4",
+    "label": "KEPT",
+    "confidence": 0.9
+   },
+   {
+    "id": "A5",
+    "label": "REFRAMED",
+    "confidence": 0.49
+   },
+   {
+    "id": "A6",
+    "label": "REFRAMED",
+    "confidence": 0.48
+   },
+   {
+    "id": "A7",
+    "label": "KEPT",
+    "confidence": 0.96
+   },
+   {
+    "id": "A8",
+    "label": "KEPT",
+    "confidence": 0.73
+   },
+   {
+    "id": "A9",
+    "label": "REFRAMED",
+    "confidence": 0.66
+   }
+  ],
+  "TR-AM-2026-11-11:AM>TR": [
+   {
+    "id": "A1",
+    "label": "OMITTED",
+    "confidence": 0.58
+   },
+   {
+    "id": "A2",
+    "label": "OMITTED",
+    "confidence": 0.73
+   },
+   {
+    "id": "A3",
+    "label": "OMITTED",
+    "confidence": 0.68
+   },
+   {
+    "id": "A4",
+    "label": "REFRAMED",
+    "confidence": 0.66
+   },
+   {
+    "id": "A5",
+    "label": "KEPT",
+    "confidence": 0.46
+   },
+   {
+    "id": "A6",
+    "label": "REFRAMED",
+    "confidence": 0.52
+   },
+   {
+    "id": "A7",
+    "label": "KEPT",
+    "confidence": 0.82
+   },
+   {
+    "id": "A8",
+    "label": "REFRAMED",
+    "confidence": 0.83
+   },
+   {
+    "id": "A9",
+    "label": "KEPT",
+    "confidence": 0.57
+   },
+   {
+    "id": "A10",
+    "label": "OMITTED",
+    "confidence": 0.57
+   }
+  ],
+  "TR-PK-2026-11-12:TR>PK": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.96
+   },
+   {
+    "id": "A2",
+    "label": "KEPT",
+    "confidence": 0.83
+   },
+   {
+    "id": "A3",
+    "label": "KEPT",
+    "confidence": 0.84
+   },
+   {
+    "id": "A4",
+    "label": "KEPT",
+    "confidence": 0.57
+   },
+   {
+    "id": "A5",
+    "label": "OMITTED",
+    "confidence": 0.54
+   },
+   {
+    "id": "A6",
+    "label": "REFRAMED",
+    "confidence": 0.49
+   },
+   {
+    "id": "A7",
+    "label": "OMITTED",
+    "confidence": 0.56
+   },
+   {
+    "id": "A8",
+    "label": "KEPT",
+    "confidence": 0.74
+   }
+  ],
+  "TR-PK-2026-11-12:PK>TR": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.72
+   },
+   {
+    "id": "A2",
+    "label": "OMITTED",
+    "confidence": 0.62
+   },
+   {
+    "id": "A3",
+    "label": "KEPT",
+    "confidence": 0.84
+   },
+   {
+    "id": "A4",
+    "label": "OMITTED",
+    "confidence": 0.64
+   },
+   {
+    "id": "A5",
+    "label": "REFRAMED",
+    "confidence": 0.51
+   },
+   {
+    "id": "A6",
+    "label": "KEPT",
+    "confidence": 0.9
+   },
+   {
+    "id": "A7",
+    "label": "OMITTED",
+    "confidence": 0.76
+   },
+   {
+    "id": "A8",
+    "label": "KEPT",
+    "confidence": 0.54
+   },
+   {
+    "id": "A9",
+    "label": "OMITTED",
+    "confidence": 0.82
+   },
+   {
+    "id": "A10",
+    "label": "REFRAMED",
+    "confidence": 0.47
+   },
+   {
+    "id": "A11",
+    "label": "KEPT",
+    "confidence": 0.53
+   },
+   {
+    "id": "A12",
+    "label": "KEPT",
+    "confidence": 0.7
+   }
+  ],
+  "CN-MX-2026-11-17:CN>MX": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.6
+   },
+   {
+    "id": "A2",
+    "label": "OMITTED",
+    "confidence": 0.8
+   },
+   {
+    "id": "A3",
+    "label": "REFRAMED",
+    "confidence": 0.52
+   },
+   {
+    "id": "A4",
+    "label": "OMITTED",
+    "confidence": 0.67
+   },
+   {
+    "id": "A5",
+    "label": "OMITTED",
+    "confidence": 0.61
+   },
+   {
+    "id": "A6",
+    "label": "OMITTED",
+    "confidence": 0.86
+   },
+   {
+    "id": "A7",
+    "label": "REFRAMED",
+    "confidence": 0.49
+   },
+   {
+    "id": "A8",
+    "label": "KEPT",
+    "confidence": 0.69
+   },
+   {
+    "id": "A9",
+    "label": "REFRAMED",
+    "confidence": 0.48
+   },
+   {
+    "id": "A10",
+    "label": "KEPT",
+    "confidence": 0.64
+   },
+   {
+    "id": "A11",
+    "label": "OMITTED",
+    "confidence": 0.73
+   },
+   {
+    "id": "A12",
+    "label": "OMITTED",
+    "confidence": 0.92
+   },
+   {
+    "id": "A13",
+    "label": "KEPT",
+    "confidence": 0.5
+   },
+   {
+    "id": "A14",
+    "label": "OMITTED",
+    "confidence": 0.85
+   },
+   {
+    "id": "A15",
+    "label": "KEPT",
+    "confidence": 0.77
+   },
+   {
+    "id": "A16",
+    "label": "KEPT",
+    "confidence": 0.86
+   },
+   {
+    "id": "A17",
+    "label": "KEPT",
+    "confidence": 0.65
+   },
+   {
+    "id": "A18",
+    "label": "KEPT",
+    "confidence": 0.76
+   },
+   {
+    "id": "A19",
+    "label": "OMITTED",
+    "confidence": 0.58
+   },
+   {
+    "id": "A20",
+    "label": "OMITTED",
+    "confidence": 0.74
+   },
+   {
+    "id": "A21",
+    "label": "KEPT",
+    "confidence": 0.81
+   },
+   {
+    "id": "A22",
+    "label": "OMITTED",
+    "confidence": 0.7
+   }
+  ],
+  "CA-MX-2026-11-17:CA>MX": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.84
+   },
+   {
+    "id": "A2",
+    "label": "KEPT",
+    "confidence": 0.61
+   },
+   {
+    "id": "A3",
+    "label": "OMITTED",
+    "confidence": 0.76
+   },
+   {
+    "id": "A4",
+    "label": "OMITTED",
+    "confidence": 0.74
+   },
+   {
+    "id": "A5",
+    "label": "OMITTED",
+    "confidence": 0.65
+   },
+   {
+    "id": "A6",
+    "label": "REFRAMED",
+    "confidence": 0.47
+   },
+   {
+    "id": "A7",
+    "label": "OMITTED",
+    "confidence": 0.72
+   },
+   {
+    "id": "A8",
+    "label": "OMITTED",
+    "confidence": 0.78
+   },
+   {
+    "id": "A9",
+    "label": "REFRAMED",
+    "confidence": 0.49
+   },
+   {
+    "id": "A10",
+    "label": "OMITTED",
+    "confidence": 0.57
+   },
+   {
+    "id": "A11",
+    "label": "OMITTED",
+    "confidence": 0.82
+   },
+   {
+    "id": "A12",
+    "label": "OMITTED",
+    "confidence": 0.74
+   },
+   {
+    "id": "A13",
+    "label": "KEPT",
+    "confidence": 0.65
+   },
+   {
+    "id": "A14",
+    "label": "OMITTED",
+    "confidence": 0.59
+   },
+   {
+    "id": "A15",
+    "label": "KEPT",
+    "confidence": 0.59
+   }
+  ],
+  "CN-MX-2026-11-17:MX>CN": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.94
+   },
+   {
+    "id": "A2",
+    "label": "KEPT",
+    "confidence": 0.83
+   },
+   {
+    "id": "A3",
+    "label": "KEPT",
+    "confidence": 0.58
+   },
+   {
+    "id": "A4",
+    "label": "REFRAMED",
+    "confidence": 0.59
+   },
+   {
+    "id": "A5",
+    "label": "REFRAMED",
+    "confidence": 0.64
+   },
+   {
+    "id": "A6",
+    "label": "KEPT",
+    "confidence": 0.93
+   },
+   {
+    "id": "A7",
+    "label": "REFRAMED",
+    "confidence": 0.78
+   },
+   {
+    "id": "A8",
+    "label": "OMITTED",
+    "confidence": 0.65
+   },
+   {
+    "id": "A9",
+    "label": "REFRAMED",
+    "confidence": 0.53
+   },
+   {
+    "id": "A10",
+    "label": "OMITTED",
+    "confidence": 0.7
+   },
+   {
+    "id": "A11",
+    "label": "KEPT",
+    "confidence": 0.69
+   },
+   {
+    "id": "A12",
+    "label": "OMITTED",
+    "confidence": 0.85
+   }
+  ],
+  "CA-MX-2026-11-17:MX>CA": [
+   {
+    "id": "A1",
+    "label": "REFRAMED",
+    "confidence": 0.65
+   },
+   {
+    "id": "A2",
+    "label": "REFRAMED",
+    "confidence": 0.58
+   },
+   {
+    "id": "A3",
+    "label": "KEPT",
+    "confidence": 0.72
+   }
+  ],
+  "TR-CN-2026-11-11:TR>CN": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.95
+   },
+   {
+    "id": "A2",
+    "label": "KEPT",
+    "confidence": 0.77
+   },
+   {
+    "id": "A3",
+    "label": "KEPT",
+    "confidence": 0.66
+   },
+   {
+    "id": "A4",
+    "label": "KEPT",
+    "confidence": 0.64
+   },
+   {
+    "id": "A5",
+    "label": "KEPT",
+    "confidence": 0.61
+   },
+   {
+    "id": "A6",
+    "label": "KEPT",
+    "confidence": 0.79
+   },
+   {
+    "id": "A7",
+    "label": "OMITTED",
+    "confidence": 0.72
+   }
+  ],
+  "TR-CN-2026-11-11:CN>TR": [
+   {
+    "id": "A1",
+    "label": "OMITTED",
+    "confidence": 0.83
+   },
+   {
+    "id": "A2",
+    "label": "OMITTED",
+    "confidence": 0.8
+   },
+   {
+    "id": "A3",
+    "label": "OMITTED",
+    "confidence": 0.78
+   },
+   {
+    "id": "A4",
+    "label": "REFRAMED",
+    "confidence": 0.48
+   },
+   {
+    "id": "A5",
+    "label": "REFRAMED",
+    "confidence": 0.65
+   },
+   {
+    "id": "A6",
+    "label": "OMITTED",
+    "confidence": 0.77
+   },
+   {
+    "id": "A7",
+    "label": "OMITTED",
+    "confidence": 0.73
+   },
+   {
+    "id": "A8",
+    "label": "REFRAMED",
+    "confidence": 0.62
+   },
+   {
+    "id": "A9",
+    "label": "REFRAMED",
+    "confidence": 0.65
+   },
+   {
+    "id": "A10",
+    "label": "REFRAMED",
+    "confidence": 0.46
+   },
+   {
+    "id": "A11",
+    "label": "OMITTED",
+    "confidence": 0.65
+   },
+   {
+    "id": "A12",
+    "label": "REFRAMED",
+    "confidence": 0.49
+   },
+   {
+    "id": "A13",
+    "label": "OMITTED",
+    "confidence": 0.84
+   },
+   {
+    "id": "A14",
+    "label": "KEPT",
+    "confidence": 0.84
+   },
+   {
+    "id": "A15",
+    "label": "OMITTED",
+    "confidence": 0.62
+   },
+   {
+    "id": "A16",
+    "label": "OMITTED",
+    "confidence": 0.66
+   },
+   {
+    "id": "A17",
+    "label": "OMITTED",
+    "confidence": 0.7
+   },
+   {
+    "id": "A18",
+    "label": "KEPT",
+    "confidence": 0.49
+   },
+   {
+    "id": "A19",
+    "label": "KEPT",
+    "confidence": 0.53
+   },
+   {
+    "id": "A20",
+    "label": "KEPT",
+    "confidence": 0.88
+   },
+   {
+    "id": "A21",
+    "label": "KEPT",
+    "confidence": 0.7
+   },
+   {
+    "id": "A22",
+    "label": "OMITTED",
+    "confidence": 0.59
+   },
+   {
+    "id": "A23",
+    "label": "KEPT",
+    "confidence": 0.72
+   },
+   {
+    "id": "A24",
+    "label": "OMITTED",
+    "confidence": 0.8
+   },
+   {
+    "id": "A25",
+    "label": "REFRAMED",
+    "confidence": 0.8
+   },
+   {
+    "id": "A26",
+    "label": "KEPT",
+    "confidence": 0.66
+   }
+  ],
+  "TR-BR-2026-11-10:TR>BR": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.94
+   },
+   {
+    "id": "A2",
+    "label": "KEPT",
+    "confidence": 0.65
+   },
+   {
+    "id": "A3",
+    "label": "KEPT",
+    "confidence": 0.7
+   },
+   {
+    "id": "A4",
+    "label": "KEPT",
+    "confidence": 0.73
+   },
+   {
+    "id": "A5",
+    "label": "KEPT",
+    "confidence": 0.68
+   },
+   {
+    "id": "A6",
+    "label": "REFRAMED",
+    "confidence": 0.57
+   },
+   {
+    "id": "A7",
+    "label": "REFRAMED",
+    "confidence": 0.65
+   },
+   {
+    "id": "A8",
+    "label": "OMITTED",
+    "confidence": 0.57
+   },
+   {
+    "id": "A9",
+    "label": "REFRAMED",
+    "confidence": 0.48
+   },
+   {
+    "id": "A10",
+    "label": "OMITTED",
+    "confidence": 0.68
+   }
+  ],
+  "TR-BR-2026-11-10:BR>TR": [
+   {
+    "id": "A1",
+    "label": "REFRAMED",
+    "confidence": 0.52
+   },
+   {
+    "id": "A2",
+    "label": "OMITTED",
+    "confidence": 0.62
+   },
+   {
+    "id": "A3",
+    "label": "OMITTED",
+    "confidence": 0.88
+   },
+   {
+    "id": "A4",
+    "label": "OMITTED",
+    "confidence": 0.7
+   },
+   {
+    "id": "A5",
+    "label": "KEPT",
+    "confidence": 0.94
+   },
+   {
+    "id": "A6",
+    "label": "KEPT",
+    "confidence": 0.58
+   },
+   {
+    "id": "A7",
+    "label": "OMITTED",
+    "confidence": 0.53
+   },
+   {
+    "id": "A8",
+    "label": "REFRAMED",
+    "confidence": 0.49
+   },
+   {
+    "id": "A9",
+    "label": "KEPT",
+    "confidence": 0.76
+   },
+   {
+    "id": "A10",
+    "label": "REFRAMED",
+    "confidence": 0.75
+   }
+  ],
+  "AM-IR-2026-11-11:AM>IR": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.62
+   },
+   {
+    "id": "A2",
+    "label": "KEPT",
+    "confidence": 0.68
+   },
+   {
+    "id": "A3",
+    "label": "REFRAMED",
+    "confidence": 0.48
+   },
+   {
+    "id": "A4",
+    "label": "KEPT",
+    "confidence": 0.9
+   }
+  ],
+  "AM-IR-2026-11-11:IR>AM": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.88
+   },
+   {
+    "id": "A2",
+    "label": "REFRAMED",
+    "confidence": 0.75
+   },
+   {
+    "id": "A3",
+    "label": "REFRAMED",
+    "confidence": 0.79
+   },
+   {
+    "id": "A4",
+    "label": "KEPT",
+    "confidence": 0.66
+   },
+   {
+    "id": "A5",
+    "label": "OMITTED",
+    "confidence": 0.61
+   }
+  ],
+  "TR-IR-2026-11-12:IR>TR": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.83
+   },
+   {
+    "id": "A2",
+    "label": "REFRAMED",
+    "confidence": 0.66
+   },
+   {
+    "id": "A3",
+    "label": "OMITTED",
+    "confidence": 0.79
+   },
+   {
+    "id": "A4",
+    "label": "REFRAMED",
+    "confidence": 0.62
+   },
+   {
+    "id": "A5",
+    "label": "REFRAMED",
+    "confidence": 0.64
+   },
+   {
+    "id": "A6",
+    "label": "OMITTED",
+    "confidence": 0.81
+   },
+   {
+    "id": "A7",
+    "label": "REFRAMED",
+    "confidence": 0.63
+   }
+  ],
+  "US-CN-2026-11-11:US>CN": [
+   {
+    "id": "A1",
+    "label": "OMITTED",
+    "confidence": 0.65
+   },
+   {
+    "id": "A2",
+    "label": "KEPT",
+    "confidence": 0.66
+   },
+   {
+    "id": "A3",
+    "label": "KEPT",
+    "confidence": 0.59
+   },
+   {
+    "id": "A4",
+    "label": "REFRAMED",
+    "confidence": 0.83
+   },
+   {
+    "id": "A5",
+    "label": "REFRAMED",
+    "confidence": 0.61
+   },
+   {
+    "id": "A6",
+    "label": "OMITTED",
+    "confidence": 0.8
+   }
+  ],
+  "CA-CN-FM-2026-11-17:CA>CN": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.73
+   },
+   {
+    "id": "A2",
+    "label": "KEPT",
+    "confidence": 0.88
+   },
+   {
+    "id": "A3",
+    "label": "KEPT",
+    "confidence": 0.83
+   },
+   {
+    "id": "A4",
+    "label": "REFRAMED",
+    "confidence": 0.65
+   },
+   {
+    "id": "A5",
+    "label": "KEPT",
+    "confidence": 0.76
+   },
+   {
+    "id": "A6",
+    "label": "OMITTED",
+    "confidence": 0.51
+   },
+   {
+    "id": "A7",
+    "label": "OMITTED",
+    "confidence": 0.64
+   },
+   {
+    "id": "A8",
+    "label": "KEPT",
+    "confidence": 0.8
+   }
+  ],
+  "US-CN-2026-11-11:CN>US": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.88
+   },
+   {
+    "id": "A2",
+    "label": "KEPT",
+    "confidence": 0.72
+   },
+   {
+    "id": "A3",
+    "label": "OMITTED",
+    "confidence": 0.64
+   },
+   {
+    "id": "A4",
+    "label": "OMITTED",
+    "confidence": 0.76
+   },
+   {
+    "id": "A5",
+    "label": "REFRAMED",
+    "confidence": 0.49
+   },
+   {
+    "id": "A6",
+    "label": "OMITTED",
+    "confidence": 0.88
+   },
+   {
+    "id": "A7",
+    "label": "OMITTED",
+    "confidence": 0.93
+   },
+   {
+    "id": "A8",
+    "label": "REFRAMED",
+    "confidence": 0.67
+   },
+   {
+    "id": "A9",
+    "label": "REFRAMED",
+    "confidence": 0.55
+   },
+   {
+    "id": "A10",
+    "label": "KEPT",
+    "confidence": 0.52
+   },
+   {
+    "id": "A11",
+    "label": "OMITTED",
+    "confidence": 0.79
+   }
+  ],
+  "CA-CN-FM-2026-11-17:CN>CA": [
+   {
+    "id": "A1",
+    "label": "REFRAMED",
+    "confidence": 0.76
+   },
+   {
+    "id": "A2",
+    "label": "REFRAMED",
+    "confidence": 0.51
+   },
+   {
+    "id": "A3",
+    "label": "REFRAMED",
+    "confidence": 0.7
+   },
+   {
+    "id": "A4",
+    "label": "REFRAMED",
+    "confidence": 0.48
+   },
+   {
+    "id": "A5",
+    "label": "KEPT",
+    "confidence": 0.62
+   },
+   {
+    "id": "A6",
+    "label": "KEPT",
+    "confidence": 0.54
+   },
+   {
+    "id": "A7",
+    "label": "KEPT",
+    "confidence": 0.56
+   },
+   {
+    "id": "A8",
+    "label": "OMITTED",
+    "confidence": 0.79
+   },
+   {
+    "id": "A9",
+    "label": "REFRAMED",
+    "confidence": 0.65
+   }
+  ],
+  "GR-TR-2026-11-28:GR>TR": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.86
+   },
+   {
+    "id": "A2",
+    "label": "REFRAMED",
+    "confidence": 0.67
+   },
+   {
+    "id": "A3",
+    "label": "OMITTED",
+    "confidence": 0.85
+   },
+   {
+    "id": "A4",
+    "label": "REFRAMED",
+    "confidence": 0.83
+   },
+   {
+    "id": "A5",
+    "label": "REFRAMED",
+    "confidence": 0.61
+   },
+   {
+    "id": "A6",
+    "label": "REFRAMED",
+    "confidence": 0.59
+   }
+  ],
+  "GR-TR-2026-11-28:TR>GR": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.97
+   },
+   {
+    "id": "A2",
+    "label": "REFRAMED",
+    "confidence": 0.6
+   },
+   {
+    "id": "A3",
+    "label": "KEPT",
+    "confidence": 0.7
+   },
+   {
+    "id": "A4",
+    "label": "REFRAMED",
+    "confidence": 0.68
+   },
+   {
+    "id": "A5",
+    "label": "REFRAMED",
+    "confidence": 0.56
+   },
+   {
+    "id": "A6",
+    "label": "REFRAMED",
+    "confidence": 0.8
+   },
+   {
+    "id": "A7",
+    "label": "REFRAMED",
+    "confidence": 0.73
+   }
+  ],
+  "PH-CN-2026-11-03:CN>PH": [
+   {
+    "id": "A1",
+    "label": "OMITTED",
+    "confidence": 0.79
+   },
+   {
+    "id": "A2",
+    "label": "REFRAMED",
+    "confidence": 0.52
+   },
+   {
+    "id": "A3",
+    "label": "OMITTED",
+    "confidence": 0.87
+   },
+   {
+    "id": "A4",
+    "label": "OMITTED",
+    "confidence": 0.9
+   },
+   {
+    "id": "A5",
+    "label": "OMITTED",
+    "confidence": 0.86
+   },
+   {
+    "id": "A6",
+    "label": "REFRAMED",
+    "confidence": 0.66
+   },
+   {
+    "id": "A7",
+    "label": "REFRAMED",
+    "confidence": 0.78
+   },
+   {
+    "id": "A8",
+    "label": "KEPT",
+    "confidence": 0.87
+   },
+   {
+    "id": "A9",
+    "label": "KEPT",
+    "confidence": 0.71
+   },
+   {
+    "id": "A10",
+    "label": "KEPT",
+    "confidence": 0.76
+   },
+   {
+    "id": "A11",
+    "label": "KEPT",
+    "confidence": 0.84
+   },
+   {
+    "id": "A12",
+    "label": "REFRAMED",
+    "confidence": 0.62
+   },
+   {
+    "id": "A13",
+    "label": "REFRAMED",
+    "confidence": 0.65
+   },
+   {
+    "id": "A14",
+    "label": "KEPT",
+    "confidence": 0.82
+   },
+   {
+    "id": "A15",
+    "label": "OMITTED",
+    "confidence": 0.86
+   },
+   {
+    "id": "A16",
+    "label": "KEPT",
+    "confidence": 0.7
+   },
+   {
+    "id": "A17",
+    "label": "KEPT",
+    "confidence": 0.78
+   }
+  ],
+  "AM-AZ-2026-11-12:AM>AZ": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.91
+   },
+   {
+    "id": "A2",
+    "label": "KEPT",
+    "confidence": 0.85
+   },
+   {
+    "id": "A3",
+    "label": "KEPT",
+    "confidence": 0.77
+   },
+   {
+    "id": "A4",
+    "label": "KEPT",
+    "confidence": 0.88
+   },
+   {
+    "id": "A5",
+    "label": "KEPT",
+    "confidence": 0.84
+   },
+   {
+    "id": "A6",
+    "label": "KEPT",
+    "confidence": 0.76
+   },
+   {
+    "id": "A7",
+    "label": "KEPT",
+    "confidence": 0.75
+   },
+   {
+    "id": "A8",
+    "label": "KEPT",
+    "confidence": 0.88
+   }
+  ],
+  "PH-CN-2026-11-03:PH>CN": [
+   {
+    "id": "A1",
+    "label": "OMITTED",
+    "confidence": 0.77
+   },
+   {
+    "id": "A2",
+    "label": "REFRAMED",
+    "confidence": 0.73
+   },
+   {
+    "id": "A3",
+    "label": "REFRAMED",
+    "confidence": 0.7
+   },
+   {
+    "id": "A4",
+    "label": "REFRAMED",
+    "confidence": 0.61
+   },
+   {
+    "id": "A5",
+    "label": "REFRAMED",
+    "confidence": 0.77
+   },
+   {
+    "id": "A6",
+    "label": "REFRAMED",
+    "confidence": 0.78
+   },
+   {
+    "id": "A7",
+    "label": "KEPT",
+    "confidence": 0.69
+   },
+   {
+    "id": "A8",
+    "label": "KEPT",
+    "confidence": 0.51
+   },
+   {
+    "id": "A9",
+    "label": "REFRAMED",
+    "confidence": 0.55
+   },
+   {
+    "id": "A10",
+    "label": "KEPT",
+    "confidence": 0.65
+   },
+   {
+    "id": "A11",
+    "label": "KEPT",
+    "confidence": 0.68
+   },
+   {
+    "id": "A12",
+    "label": "REFRAMED",
+    "confidence": 0.52
+   },
+   {
+    "id": "A13",
+    "label": "OMITTED",
+    "confidence": 0.84
+   },
+   {
+    "id": "A14",
+    "label": "REFRAMED",
+    "confidence": 0.75
+   },
+   {
+    "id": "A15",
+    "label": "REFRAMED",
+    "confidence": 0.83
+   },
+   {
+    "id": "A16",
+    "label": "REFRAMED",
+    "confidence": 0.72
+   }
+  ],
+  "AM-AZ-2026-11-12:AZ>AM": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.91
+   },
+   {
+    "id": "A2",
+    "label": "KEPT",
+    "confidence": 0.85
+   },
+   {
+    "id": "A3",
+    "label": "KEPT",
+    "confidence": 0.82
+   },
+   {
+    "id": "A4",
+    "label": "KEPT",
+    "confidence": 0.64
+   },
+   {
+    "id": "A5",
+    "label": "KEPT",
+    "confidence": 0.73
+   },
+   {
+    "id": "A6",
+    "label": "KEPT",
+    "confidence": 0.75
+   },
+   {
+    "id": "A7",
+    "label": "KEPT",
+    "confidence": 0.72
+   },
+   {
+    "id": "A8",
+    "label": "KEPT",
+    "confidence": 0.9
+   }
+  ],
+  "IN-CN-2026-09-12:IN>CN": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.9
+   },
+   {
+    "id": "A2",
+    "label": "KEPT",
+    "confidence": 0.93
+   },
+   {
+    "id": "A3",
+    "label": "KEPT",
+    "confidence": 0.8
+   },
+   {
+    "id": "A4",
+    "label": "KEPT",
+    "confidence": 0.7
+   },
+   {
+    "id": "A5",
+    "label": "REFRAMED",
+    "confidence": 0.75
+   },
+   {
+    "id": "A6",
+    "label": "OMITTED",
+    "confidence": 0.7
+   },
+   {
+    "id": "A7",
+    "label": "KEPT",
+    "confidence": 0.73
+   },
+   {
+    "id": "A8",
+    "label": "KEPT",
+    "confidence": 0.88
+   },
+   {
+    "id": "A9",
+    "label": "REFRAMED",
+    "confidence": 0.9
+   },
+   {
+    "id": "A10",
+    "label": "KEPT",
+    "confidence": 0.88
+   },
+   {
+    "id": "A11",
+    "label": "KEPT",
+    "confidence": 0.73
+   }
+  ],
+  "IN-CN-2026-09-12:CN>IN": [
+   {
+    "id": "A1",
+    "label": "KEPT",
+    "confidence": 0.76
+   },
+   {
+    "id": "A2",
+    "label": "KEPT",
+    "confidence": 0.66
+   },
+   {
+    "id": "A3",
+    "label": "REFRAMED",
+    "confidence": 0.57
+   },
+   {
+    "id": "A4",
+    "label": "REFRAMED",
+    "confidence": 0.69
+   },
+   {
+    "id": "A5",
+    "label": "REFRAMED",
+    "confidence": 0.74
+   },
+   {
+    "id": "A6",
+    "label": "OMITTED",
+    "confidence": 0.72
+   },
+   {
+    "id": "A7",
+    "label": "REFRAMED",
+    "confidence": 0.64
+   },
+   {
+    "id": "A8",
+    "label": "KEPT",
+    "confidence": 0.67
+   },
+   {
+    "id": "A9",
+    "label": "KEPT",
+    "confidence": 0.83
+   },
+   {
+    "id": "A10",
+    "label": "REFRAMED",
+    "confidence": 0.85
+   },
+   {
+    "id": "A11",
+    "label": "REFRAMED",
+    "confidence": 0.77
+   },
+   {
+    "id": "A12",
+    "label": "REFRAMED",
+    "confidence": 0.88
+   },
+   {
+    "id": "A13",
+    "label": "KEPT",
+    "confidence": 0.93
+   },
+   {
+    "id": "A14",
+    "label": "KEPT",
+    "confidence": 0.79
+   },
+   {
+    "id": "A15",
+    "label": "REFRAMED",
+    "confidence": 0.57
+   },
+   {
+    "id": "A16",
+    "label": "KEPT",
+    "confidence": 0.73
+   },
+   {
+    "id": "A17",
+    "label": "OMITTED",
+    "confidence": 0.62
+   },
+   {
+    "id": "A18",
+    "label": "KEPT",
+    "confidence": 0.73
+   },
+   {
+    "id": "A19",
+    "label": "KEPT",
+    "confidence": 0.76
+   },
+   {
+    "id": "A20",
+    "label": "OMITTED",
+    "confidence": 0.88
+   },
+   {
+    "id": "A21",
+    "label": "OMITTED",
+    "confidence": 0.96
+   },
+   {
+    "id": "A22",
+    "label": "OMITTED",
+    "confidence": 0.96
+   },
+   {
+    "id": "A23",
+    "label": "KEPT",
+    "confidence": 0.86
+   },
+   {
+    "id": "A24",
+    "label": "KEPT",
+    "confidence": 0.95
+   },
+   {
+    "id": "A25",
+    "label": "KEPT",
+    "confidence": 0.82
+   },
+   {
+    "id": "A26",
+    "label": "KEPT",
+    "confidence": 0.83
+   },
+   {
+    "id": "A27",
+    "label": "REFRAMED",
+    "confidence": 0.64
+   }
+  ]
+ }
+}

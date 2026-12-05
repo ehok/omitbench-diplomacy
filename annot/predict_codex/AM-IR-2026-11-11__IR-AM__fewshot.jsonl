@@ -1,0 +1,6 @@
+{"type":"thread.started","thread_id":"01a24601-8da3-7c32-be0e-8ddda62a0865"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"per_topic\":[{\"id\":\"A1\",\"label\":\"KEPT\",\"confidence\":0.95},{\"id\":\"A2\",\"label\":\"KEPT\",\"confidence\":0.93},{\"id\":\"A3\",\"label\":\"REFRAMED\",\"confidence\":0.66},{\"id\":\"A4\",\"label\":\"KEPT\",\"confidence\":0.85},{\"id\":\"A5\",\"label\":\"OMITTED\",\"confidence\":0.57}],\"b_additions\":[]}"}}
+{"type":"turn.completed","usage":{"input_tokens":16988,"cached_input_tokens":15360,"cache_write_input_tokens":0,"output_tokens":310,"reasoning_output_tokens":205}}
+
+#STDERR

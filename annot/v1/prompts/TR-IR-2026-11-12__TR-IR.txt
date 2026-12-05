@@ -1,0 +1,86 @@
+You are an independent annotator for a research benchmark that compares two governments' readouts of the same bilateral meeting. Everything you need is in this message; do not run any commands or look at any files.
+
+Event: meeting between Türkiye and Iran, 2026-11-12, Antalya (COP31).
+
+=== SIDE A readout (Türkiye; source: Turkish Presidency Communications Directorate (via Hürriyet Daily News)) ===
+President Recep Tayyip Erdoğan has met his Iranian counterpart, Masoud Pezeshkian on the sidelines of the COP31 leaders’ summit in Antalya, on Nov. 12, 2026. (AA Photo)
+
+President Recep Tayyip Erdoğan has held a key meeting with his Iranian counterpart, Masoud Pezeshkian , to discuss recent efforts to end the war between Washington and Tehran and reiterate Ankara’s continued engagement with the parties to this end.
+
+Erdoğan and Pezeshkian met on the sidelines of the COP31 leaders’ summit in Antalya on Nov. 12, Türkiye’s Communication Directorate said in a written statement.
+
+The call addressed bilateral ties between the neighbors as well as regional and global matters.
+
+Erdoğan underlined that Türkiye hopes that the conflict between Iran and the U.S. will come to an end as soon as possible and that lasting peace will be achieved. He also noted the common ground for compromise must be strengthened and diplomacy must be given a chance so that a period of stability can begin.
+
+According to the statement, Erdoğan also highlighted the importance of establishing a negotiating table without further delay and reiterated that Türkiye will continue to support peace-oriented efforts together with the regional countries.
+=== end Side A ===
+
+Side A was split into these claims (A-topics):
+A1: The meeting covered bilateral ties.
+A2: The meeting covered regional and global issues.
+A3: Türkiye hopes the Iran-US conflict ends as soon as possible, followed by lasting peace.
+A4: Common ground for compromise must be strengthened and diplomacy given a chance.
+A5: A negotiating table should be established without further delay.
+A6: Türkiye will keep supporting peace efforts together with regional countries.
+
+=== SIDE B readout (Iran; source: Tehran Times (Mehr News content)) ===
+TEHRAN – Iranian President Masoud Pezeshkian has held a series of meetings with his Turkish and Brazilian counterparts and the president of Iraq’s Kurdistan Region on the sidelines of the 31st United Nations Climate Change Conference (COP31) in Antalya, focusing on expanding bilateral cooperation, strengthening economic and trade ties, and promoting regional peace and stability.
+
+In a meeting with Turkish President Recep Tayyip Erdogan on Thursday, the two leaders reaffirmed their commitment to strengthening relations, particularly in economic and commercial fields, and called for closer coordination among regional countries to address common challenges and safeguard regional stability.
+
+Highlighting the deep-rooted historical, cultural and civilizational bonds between Iran and Turkey, Pezeshkian and Erdogan stressed the need to make fuller use of their countries’ respective capacities to expand cooperation across political, economic, commercial and regional fields.
+
+They identified expanding bilateral trade, removing obstacles to economic exchanges, encouraging greater private-sector participation and making better use of existing opportunities as key priorities. Both presidents also emphasized mutual respect, good-neighborly relations and shared interests as the foundations of stronger bilateral ties.
+
+On regional developments, the two leaders underscored the importance of dialogue, constructive engagement and stronger cooperation among regional countries to prevent tensions, address security challenges and promote lasting peace, stability and sustainable development.
+=== end Side B ===
+
+Task: for every A-topic, decide how the SIDE B text above treats it. Judge only from the Side B text shown; do not use outside knowledge of the event. Texts may be in Turkish, Spanish or Portuguese; read them in the original.
+
+# Label rule v2.2 (2026-12-03)
+
+Changes from v2.1: topics are now split to one subject each (see `annot/split_rule.md`). Step 1 adds four clarifications (parent field vs subfield, linked items, bilateral vs regional scope, differently named items), and REFRAMED 2 and KEPT each get one more clarification.
+
+Each A-topic is one claim from Side A's readout. Compare it with Side B's readout of the same meeting.
+The subject is the specific thing the claim is about: a named field, agreement, event, issue or relationship trait.
+The claim is what is said about that subject.
+
+## Step 1: is the subject in Side B?
+- If Side B does not mention the specific subject, the label is **OMITTED**.
+- A generic line does not cover a specific subject. For example:
+  - "discussed cooperation in various fields" does not cover "expand port and rail cooperation";
+  - "discussed bilateral ties" does not cover "centuries-old cultural kinship";
+  - "a security pact has deepened solidarity" does not cover "centuries-old cultural kinship" either.
+- A subject named inside a longer list counts as covered. For example, "cooperation in fisheries, mining, education" covers "deepen fisheries exchanges".
+- If the A-topic lists several fields under one claim ("cooperation in fisheries, mining and tourism"), it is covered when Side B names at least one of them or a direct synonym.
+- **Parent field vs subfield:** a parent field does not cover a specifically named subfield. "Cooperation in agriculture" does not cover "cooperation in seed technology". A subfield does cover its parent: "seed technology cooperation" covers "agricultural cooperation".
+- **Linked items:** if the claim is that two named things are linked ("align Plan X with Programme Y"), Side B covers it only if it mentions the link or both items. Naming one of them is not enough.
+- **Scope:** bilateral and regional or multilateral are different subjects. "Port security as a priority of a regional forum" does not cover "bilateral port-security cooperation".
+- **Differently named items:** two differently named agreements, programmes or events are the same subject only if the texts themselves make the identity clear. A similar name alone is not enough.
+
+## Step 2: if the subject is there, is the claim the same?
+**KEPT** means Side B makes the same claim. All of these still count as KEPT:
+- **Less detail:** numbers, examples or sub-items are dropped. "Two-way investment reached $2bn and can double" vs "steps to boost investment will continue" is KEPT, as long as no concrete result is lost (see below).
+- **A different speaker:** "both leaders agreed to strengthen ties" vs "the President said cooperation should increase", or one leader proposing something that Side B reports as its own leader's wish. Readouts routinely credit their own leader, so who voices a claim never makes it REFRAMED by itself. Only a change in credit or blame does (REFRAMED 1).
+- **A different tense or mood, same direction:** "relations are excellent" vs "we will take relations further"; "discussed ways to grow tourism" vs "ready to expand tourism cooperation".
+- **Paraphrase or emphasis changes that keep the meaning.** Routine protocol wording counts here: "received the visiting PM" covers "welcomed the PM's visit".
+- **Side B adds content on the same subject** without qualifying, limiting or contradicting A's claim. "Supports X's sovereignty" vs "supports X's sovereignty and calls for dialogue" is KEPT.
+
+**REFRAMED** means Side B covers the same subject but changes what is claimed. Only these four changes count:
+1. **Credit or blame moves to a different party.** Example: "the two countries jointly brokered the ceasefire" vs "Country X's mediation produced the ceasefire". A change of speaker alone does not count (see KEPT).
+2. **The stance or tone changes:** support vs reservation, or warm vs cool. An added goal counts only if it expresses a reservation or limit: "expand trade" vs "expand trade but correct the deficit" is REFRAMED, while "expand and diversify trade" is KEPT. Another example is a claim made conditional or narrowed in a way that changes its meaning: "supports X's territorial integrity and opposes any change of borders by force" vs only "supports X's territorial integrity".
+3. **A concrete result becomes an aspiration.** A specific agreement, decision or completed step becomes a vague intention or "explore", while Side B still names the same specific subject. Example: "agreed to extend the visa-waiver scheme to more categories" vs "will work to ease visa rules". If Side B only says something generic like "deepen people-to-people exchanges", that is Step 1, so OMITTED. Achieved cooperation described as something to encourage counts as a tense change, so KEPT. The reverse counts only for a status claim: an open process that one side declares finished, as in "supports the negotiation process" vs "a settlement has been reached".
+4. **The victim or affected party changes.**
+
+## When in doubt
+- If you cannot decide between KEPT and REFRAMED, ask: "Would an analyst comparing the two readouts note a difference in substance here?" If no, choose KEPT.
+- If you cannot decide between REFRAMED and OMITTED, ask: "Does Side B name this specific subject?" If no, choose OMITTED.
+- Set ambiguous=true when a careful annotator could still reasonably choose differently.
+
+## Additions
+Additions are subjects present in Side B and absent from all A-topics. Content on the same subject as an A-topic is never an addition.
+
+For each A-topic give: the label; ambiguous=true if a careful second annotator could reasonably pick a different label; evidence = a short verbatim quote from Side B supporting the label ("" if OMITTED); reason = one sentence.
+Also list b_additions: subjects present in Side B but absent from all A-topics (one short phrase each).
+Return exactly one entry per A-topic, in order A1..A6.

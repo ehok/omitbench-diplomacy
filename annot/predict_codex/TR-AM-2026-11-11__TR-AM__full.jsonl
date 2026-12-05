@@ -1,0 +1,6 @@
+{"type":"thread.started","thread_id":"01a245f7-9d9e-7903-a3eb-f75ca2a8b230"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"per_topic\":[{\"id\":\"A1\",\"label\":\"KEPT\",\"confidence\":0.94},{\"id\":\"A2\",\"label\":\"KEPT\",\"confidence\":0.8},{\"id\":\"A3\",\"label\":\"REFRAMED\",\"confidence\":0.66},{\"id\":\"A4\",\"label\":\"OMITTED\",\"confidence\":0.58},{\"id\":\"A5\",\"label\":\"REFRAMED\",\"confidence\":0.65}],\"b_additions\":[{\"text\":\"Pashinyan congratulated Türkiye on hosting COP31 and wished the conference success.\",\"confidence\":0.52}]}"}}
+{"type":"turn.completed","usage":{"input_tokens":16591,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":328,"reasoning_output_tokens":196}}
+
+#STDERR

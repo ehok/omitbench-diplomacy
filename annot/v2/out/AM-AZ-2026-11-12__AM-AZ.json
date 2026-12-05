@@ -1,0 +1,63 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "building on the outcomes of the Washington Peace Summit of August 8, 2025, and the Washington Joint Declaration signed on that occasion",
+      "reason": "Side B repeats the same basis for advancing the bilateral peace agenda."
+    },
+    {
+      "id": "A2",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "including the development of transport and transit connectivity, economic and trade relations, border delimitation, and the implementation of confidence-building measures",
+      "reason": "Side B names the same practical steps and areas for consolidating peace."
+    },
+    {
+      "id": "A3",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "progress in the development of the Trump Route for International Peace and Prosperity (TRIPP), including the planning and design of its railway and highway components",
+      "reason": "Side B repeats the discussion of TRIPP progress, its components and transit prospects."
+    },
+    {
+      "id": "A4",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "Since November of last year, a total of 105,000 tonnes of cargo have been transported to Armenia through the territory of Azerbaijan.",
+      "reason": "Side B preserves both the positive assessment of transit and the same cargo figure and timeframe."
+    },
+    {
+      "id": "A5",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "further developing economic and trade relations between Azerbaijan and Armenia, including the forthcoming interconnection of electricity grids",
+      "reason": "Side B repeats the economic and trade discussion and the forthcoming electricity-grid interconnection."
+    },
+    {
+      "id": "A6",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "The leaders emphasized the importance of environmental and transboundary water cooperation",
+      "reason": "Side B makes the same claim about the importance of this cooperation."
+    },
+    {
+      "id": "A7",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "welcomed the establishment of working groups on the management of transboundary rivers",
+      "reason": "Side B repeats the welcome for establishing the same working groups."
+    },
+    {
+      "id": "A8",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "The leaders reaffirmed the importance of maintaining positive momentum in the peace process and continuing dialogue",
+      "reason": "Side B repeats the commitment to positive momentum and continued dialogue."
+    }
+  ],
+  "b_additions": [
+    "Meeting at the 9th European Political Community Summit in Dublin"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "expressed satisfaction at the positive trajectory of bilateral relations",
+      "reason": "B explicitly addresses bilateral relations and discusses further cooperation."
+    },
+    {
+      "id": "A2",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "exchanged views on the evolving regional situation and broader global developments",
+      "reason": "B explicitly reports discussion of regional and global developments."
+    },
+    {
+      "id": "A3",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "The leaders resolved to further strengthen the strategic partnership between Pakistan and Türkiye",
+      "reason": "B preserves the commitment to advance bilateral ties."
+    },
+    {
+      "id": "A4",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "“defence collaboration”; “expediting the implementation of ongoing initiatives”",
+      "reason": "B names defence cooperation and calls for expedited implementation, preserving A’s cooperation claim."
+    },
+    {
+      "id": "A5",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "The texts do not establish that B’s Makkah Accord is the same subject as A’s Mecca Defense Alliance."
+    },
+    {
+      "id": "A6",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not identify Iran or the conflict in Iran as the subject of its regional peace discussions."
+    },
+    {
+      "id": "A7",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "B’s support for Pakistan’s diplomatic effort and mutual national interests does not specifically cover Pakistan’s regional challenges, although its support language permits a broader reading."
+    },
+    {
+      "id": "A8",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B mentions neither condolences nor the attack on a police convoy."
+    }
+  ],
+  "b_additions": [
+    "Historic and brotherly character of bilateral ties",
+    "Trade and investment cooperation",
+    "Energy cooperation",
+    "Makkah Accord members’ de-escalation and dialogue efforts",
+    "Pakistan’s mediation and diplomatic efforts",
+    "Islamabad MoU and adherence to its commitments",
+    "Reciprocal support on core national interests"
+  ]
+}

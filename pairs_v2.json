@@ -1,0 +1,1162 @@
+{
+ "note": "v4 dataset growth (2026-12-05). Topics written under annot/split_rule.md; labels in annot/v2/.",
+ "pairs": [
+  {
+   "id": "US-CN-2026-11-11",
+   "event": {
+    "date": "2026-11-11",
+    "type": "phone call",
+    "place": "by phone",
+    "parties": [
+     "US",
+     "CN"
+    ]
+   },
+   "status": "complete",
+   "tense": true,
+   "sides": {
+    "US": {
+     "issuer": "U.S. Department of State (Office of the Spokesman readout)",
+     "tier": "official",
+     "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/secretary-rubios-call-with-chinas-director-of-the-office-of-the-ccp-central-foreign-affairs-commissionand-foreign-minister-wang/",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "The call took place at China's request.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "Rubio and Wang discussed President Trump's upcoming travel to the APEC Summit in China.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "They discussed General Secretary Xi's upcoming visit to Florida to attend the G20 Summit.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "They recalled the leader-level commitment to a constructive relationship of strategic stability on the basis of respect, fairness and reciprocity.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "They agreed on the importance of meaningful leader-level conversations to advance goals such as peace and denuclearization.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "Such leader-level conversations include any potential trilateral leaders meeting with Russia.",
+       "from": "v4",
+       "split": false
+      }
+     ],
+     "points": [
+      "The call took place at China's request.",
+      "Rubio and Wang discussed President Trump's upcoming travel to the APEC Summit in China.",
+      "They discussed General Secretary Xi's upcoming visit to Florida to attend the G20 Summit.",
+      "They recalled the leader-level commitment to a constructive relationship of strategic stability on the basis of respect, fairness and reciprocity.",
+      "They agreed on the importance of meaningful leader-level conversations to advance goals such as peace and denuclearization.",
+      "Such leader-level conversations include any potential trilateral leaders meeting with Russia."
+     ],
+     "text_file": "annot/texts_v2/US-CN-2026-11-11_US.txt"
+    },
+    "CN": {
+     "issuer": "PRC Ministry of Foreign Affairs",
+     "tier": "official",
+     "url": "https://www.fmprc.gov.cn/eng/wjbzhd/202611/t20261112_12058110.html",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Wang and Rubio had an in-depth exchange of views on China-U.S. relations.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "They exchanged views on the interactions between the two heads of state.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "The phone call was positive and constructive.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Wang said President Xi's visit to the United States in September was smooth and successful.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "Wang said the two heads of state agreed to enrich the content of the new vision of China-U.S. relations, giving clearer strategic guidance on how the two countries should get along.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "Wang said the steady momentum of China-U.S. relations has not come easily and is a rational choice made out of both countries' respective and common interests.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "Wang said China's policy toward the United States remains stable and consistent.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A8",
+       "text": "Wang said China is ready to strengthen communication and cooperation with the United States.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A9",
+       "text": "Wang said China is ready to properly handle differences and sensitive issues.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A10",
+       "text": "Wang said the two sides should support each other in hosting the 2026 APEC Economic Leaders' Meeting and the G20 Summit.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A11",
+       "text": "Wang said China is ready to promote the constructive China-U.S. relationship of strategic stability to deliver real results.",
+       "from": "v4",
+       "split": false
+      }
+     ],
+     "points": [
+      "Wang and Rubio had an in-depth exchange of views on China-U.S. relations.",
+      "They exchanged views on the interactions between the two heads of state.",
+      "The phone call was positive and constructive.",
+      "Wang said President Xi's visit to the United States in September was smooth and successful.",
+      "Wang said the two heads of state agreed to enrich the content of the new vision of China-U.S. relations, giving clearer strategic guidance on how the two countries should get along.",
+      "Wang said the steady momentum of China-U.S. relations has not come easily and is a rational choice made out of both countries' respective and common interests.",
+      "Wang said China's policy toward the United States remains stable and consistent.",
+      "Wang said China is ready to strengthen communication and cooperation with the United States.",
+      "Wang said China is ready to properly handle differences and sensitive issues.",
+      "Wang said the two sides should support each other in hosting the 2026 APEC Economic Leaders' Meeting and the G20 Summit.",
+      "Wang said China is ready to promote the constructive China-U.S. relationship of strategic stability to deliver real results."
+     ],
+     "text_file": "annot/texts_v2/US-CN-2026-11-11_CN.txt"
+    }
+   }
+  },
+  {
+   "id": "CA-CN-FM-2026-11-17",
+   "event": {
+    "date": "2026-11-17",
+    "type": "foreign ministers' meeting",
+    "place": "Shenzhen (APEC)",
+    "parties": [
+     "CA",
+     "CN"
+    ]
+   },
+   "status": "complete",
+   "tense": "moderate",
+   "sides": {
+    "CA": {
+     "issuer": "Global Affairs Canada (readout)",
+     "tier": "official",
+     "url": "https://www.canada.ca/en/global-affairs/news/2026/11/minister-anand-meets-with-director-of-the-office-of-the-central-commission-for-foreign-affairs-and-minister-of-foreign-affairs-of-the-peoples-repub.html",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Anand congratulated China on hosting an ambitious APEC Summit.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "Building on the Carney-Xi meeting at APEC, the ministers reflected on the momentum over the last year to recalibrate bilateral relations and advance cooperation.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "The ministers highlighted the strengthened bilateral relationship, reinforced by progress on the Canada-China Strategic Partnership.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Trade and economic cooperation advanced through the extension and expansion of the Preliminary Joint Arrangement on bilateral economic and trade issues, improving market access for Canada's farmers and seafood harvesters and giving tariff relief for about $400 million in Canadian exports.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "The ministers reaffirmed commitments made on trade and energy.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "The ministers reaffirmed commitments on fighting fentanyl and scam centers.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "The ministers underscored the benefits of a frank, open and constructive dialogue on consular matters, foreign interference and human rights.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A8",
+       "text": "Anand and Wang agreed to remain in close contact on the continued implementation of the Canada-China Strategic Partnership.",
+       "from": "v4",
+       "split": false
+      }
+     ],
+     "points": [
+      "Anand congratulated China on hosting an ambitious APEC Summit.",
+      "Building on the Carney-Xi meeting at APEC, the ministers reflected on the momentum over the last year to recalibrate bilateral relations and advance cooperation.",
+      "The ministers highlighted the strengthened bilateral relationship, reinforced by progress on the Canada-China Strategic Partnership.",
+      "Trade and economic cooperation advanced through the extension and expansion of the Preliminary Joint Arrangement on bilateral economic and trade issues, improving market access for Canada's farmers and seafood harvesters and giving tariff relief for about $400 million in Canadian exports.",
+      "The ministers reaffirmed commitments made on trade and energy.",
+      "The ministers reaffirmed commitments on fighting fentanyl and scam centers.",
+      "The ministers underscored the benefits of a frank, open and constructive dialogue on consular matters, foreign interference and human rights.",
+      "Anand and Wang agreed to remain in close contact on the continued implementation of the Canada-China Strategic Partnership."
+     ],
+     "text_file": "annot/texts_v2/CA-CN-FM-2026-11-17_CA.txt"
+    },
+    "CN": {
+     "issuer": "PRC Ministry of Foreign Affairs",
+     "tier": "official",
+     "url": "https://www.fmprc.gov.cn/eng/wjbzhd/202611/t20261118_12061756.html",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Wang said that, thanks to the leaders' strategic guidance, China-Canada relations have entered a track of sound and steady development.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "Wang said President Xi held a productive meeting with Prime Minister Carney that morning and reached new consensus on cooperation.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "Wang said the two sides should implement that consensus with concrete actions and keep enriching the China-Canada new strategic partnership, bringing benefits to both peoples and stability to a turbulent world.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Wang said China supports Canada in firmly upholding multilateralism and contributing more to Asia-Pacific cooperation.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "Anand said the momentum for improving Canada-China relations is strong and serves both sides' common interests.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "Anand said Canada is ready to set more ambitious goals with China in trade, finance, science and technology, tourism and energy, and to strengthen all-around cooperation.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "Anand said Canada is ready to advance the Canada-China strategic partnership to achieve more outcomes.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A8",
+       "text": "Anand congratulated China on successfully hosting APEC.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A9",
+       "text": "Anand said Canada is ready to strengthen communication and coordinate positions with China on multilateral platforms to safeguard regional and world stability and prosperity.",
+       "from": "v4",
+       "split": false
+      }
+     ],
+     "points": [
+      "Wang said that, thanks to the leaders' strategic guidance, China-Canada relations have entered a track of sound and steady development.",
+      "Wang said President Xi held a productive meeting with Prime Minister Carney that morning and reached new consensus on cooperation.",
+      "Wang said the two sides should implement that consensus with concrete actions and keep enriching the China-Canada new strategic partnership, bringing benefits to both peoples and stability to a turbulent world.",
+      "Wang said China supports Canada in firmly upholding multilateralism and contributing more to Asia-Pacific cooperation.",
+      "Anand said the momentum for improving Canada-China relations is strong and serves both sides' common interests.",
+      "Anand said Canada is ready to set more ambitious goals with China in trade, finance, science and technology, tourism and energy, and to strengthen all-around cooperation.",
+      "Anand said Canada is ready to advance the Canada-China strategic partnership to achieve more outcomes.",
+      "Anand congratulated China on successfully hosting APEC.",
+      "Anand said Canada is ready to strengthen communication and coordinate positions with China on multilateral platforms to safeguard regional and world stability and prosperity."
+     ],
+     "text_file": "annot/texts_v2/CA-CN-FM-2026-11-17_CN.txt"
+    }
+   }
+  },
+  {
+   "id": "GR-TR-2026-11-28",
+   "event": {
+    "date": "2026-11-28",
+    "type": "meeting",
+    "place": "Istanbul (Dolmabahçe)",
+    "parties": [
+     "GR",
+     "TR"
+    ]
+   },
+   "status": "complete",
+   "tense": true,
+   "sides": {
+    "GR": {
+     "issuer": "Presidency of the Hellenic Republic (statement, as reproduced by enikos.gr)",
+     "tier": "official_via_wire",
+     "url": "https://www.enikos.gr/politics/elliniki-proedria-gia-synantisi-tasoula-erntogan-symfonisan-oti-kathistatai-simantiki-i-prosilosi-ston-dialogo-tin-diplomatia-kai-tin-eiriniki-epilysi-ton-diaforon/2684084/",
+     "caveat": "presidency.gr blocks automated fetching (403); text taken from the statement as reproduced in full by enikos.gr (reported speech).",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "The two presidents made a general review of a range of issues concerning the wider region.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "The two presidents agreed that, as tensions sharpen and multiply, commitment to dialogue, diplomacy and the peaceful settlement of differences becomes more important.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "Tasoulas referred to the Ecumenical Patriarchate and its important role.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Tasoulas highlighted the Greek minority of Istanbul and the Muslim minority of Thrace as bridges of friendship between the two countries.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "Tasoulas stressed that Greece and Turkey, as neighbours with a long shared past and NATO allies, have a responsibility to contribute to peace, security and stability in the region.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "Tasoulas said dialogue, trust and stability have a multiplying positive effect on the wider region, especially at a time when sources of instability are emerging.",
+       "from": "v4",
+       "split": false
+      }
+     ],
+     "points": [
+      "The two presidents made a general review of a range of issues concerning the wider region.",
+      "The two presidents agreed that, as tensions sharpen and multiply, commitment to dialogue, diplomacy and the peaceful settlement of differences becomes more important.",
+      "Tasoulas referred to the Ecumenical Patriarchate and its important role.",
+      "Tasoulas highlighted the Greek minority of Istanbul and the Muslim minority of Thrace as bridges of friendship between the two countries.",
+      "Tasoulas stressed that Greece and Turkey, as neighbours with a long shared past and NATO allies, have a responsibility to contribute to peace, security and stability in the region.",
+      "Tasoulas said dialogue, trust and stability have a multiplying positive effect on the wider region, especially at a time when sources of instability are emerging."
+     ],
+     "text_file": "annot/texts_v2/GR-TR-2026-11-28_GR.txt"
+    },
+    "TR": {
+     "issuer": "Presidency of Türkiye, Directorate of Communications (statement)",
+     "tier": "official",
+     "url": "https://www.iletisim.gov.tr/turkce/haberler/detay/cumhurbaskani-erdoganin-yunanistan-cumhurbaskani-tasulas-ile-gorusmesine-iliskin-aciklama",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "The meeting addressed Türkiye-Greece bilateral relations.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "Erdoğan said relations between Türkiye and Greece have serious potential in every area.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "Erdoğan said both sides are making efforts to advance the positive agenda.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Erdoğan said the minorities, a shared heritage, should be approached first of all on a humanitarian basis.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "Erdoğan said Türkiye wants its positive approach on the minorities to be reciprocated in Greece, which would help relations stay on a positive course.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "Erdoğan said Türkiye has no hesitation about making the Aegean a sea of peace.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "Erdoğan said the Aegean and the Eastern Mediterranean should be a zone of stability and prosperity.",
+       "from": "v4",
+       "split": false
+      }
+     ],
+     "points": [
+      "The meeting addressed Türkiye-Greece bilateral relations.",
+      "Erdoğan said relations between Türkiye and Greece have serious potential in every area.",
+      "Erdoğan said both sides are making efforts to advance the positive agenda.",
+      "Erdoğan said the minorities, a shared heritage, should be approached first of all on a humanitarian basis.",
+      "Erdoğan said Türkiye wants its positive approach on the minorities to be reciprocated in Greece, which would help relations stay on a positive course.",
+      "Erdoğan said Türkiye has no hesitation about making the Aegean a sea of peace.",
+      "Erdoğan said the Aegean and the Eastern Mediterranean should be a zone of stability and prosperity."
+     ],
+     "text_file": "annot/texts_v2/GR-TR-2026-11-28_TR.txt"
+    }
+   }
+  },
+  {
+   "id": "PH-CN-2026-11-03",
+   "event": {
+    "date": "2026-11-03",
+    "type": "phone call",
+    "place": "by phone",
+    "parties": [
+     "PH",
+     "CN"
+    ]
+   },
+   "status": "complete",
+   "tense": true,
+   "sides": {
+    "PH": {
+     "issuer": "Philippine Department of Foreign Affairs (statement of 2026-11-04, as quoted by DZRH; plus Secretary Lazaro's X post)",
+     "tier": "official_via_wire",
+     "url": "https://www.dzrh.com.ph/post/lazaro-wang-phone-call-discussion-on-need-for-continued-diplomatic-dialogue-proper-management-of-differences",
+     "caveat": "dfa.gov.ph blocks fetching (403); the side text is reconstructed only from passages DZRH attributes to the DFA statement or to Lazaro's X post. Cross-checked against Philstar and Manila Times quotes.",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "The DFA described the call as frank, pragmatic and constructive.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "Both sides emphasized the need for continued diplomatic dialogue and the proper management of differences anchored on mutual respect.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "The call reflected both sides' interest in a stable and predictable relationship founded on mutual respect and mutually beneficial cooperation.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "The ministers agreed that both sides should maintain diplomacy and dialogue.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "The ministers agreed that both sides should avoid actions and rhetoric that could needlessly undermine relations or heighten tensions.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "The ministers agreed that both sides should resolve disputes peacefully and manage differences responsibly.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "Lazaro said good relations between the Philippines and China serve the interests of both countries and of the region.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A8",
+       "text": "Lazaro said good relations must be sustained through regular high-level exchanges, ministry-to-ministry channels and the appropriate bilateral and regional mechanisms.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A9",
+       "text": "Lazaro stressed that the Philippines takes its responsibilities as ASEAN Chair seriously.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A10",
+       "text": "Lazaro conveyed that President Marcos looks forward to Chinese Premier Li Qiang's participation in the 49th ASEAN Summit in Manila.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A11",
+       "text": "Wang conveyed China's anticipation of President Marcos's participation in the 33rd APEC Economic Leaders' Meeting in Shenzhen.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A12",
+       "text": "Both ministers assured each other that their leaders would be accorded proper courtesies and assistance at these meetings.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A13",
+       "text": "The ministers also covered other matters of concern.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A14",
+       "text": "The call mainly focused on returning the relationship to an even keel.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A15",
+       "text": "The call focused on upholding the 1975 Joint Communiqué, the basis of Philippines-China cooperation and of the Philippines' One China Policy.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A16",
+       "text": "The Philippines remains committed to a stable, predictable, mutually respectful and mutually beneficial relationship with China, in line with the national interest and an independent foreign policy.",
+       "from": "v4",
+       "split": false
+      }
+     ],
+     "points": [
+      "The DFA described the call as frank, pragmatic and constructive.",
+      "Both sides emphasized the need for continued diplomatic dialogue and the proper management of differences anchored on mutual respect.",
+      "The call reflected both sides' interest in a stable and predictable relationship founded on mutual respect and mutually beneficial cooperation.",
+      "The ministers agreed that both sides should maintain diplomacy and dialogue.",
+      "The ministers agreed that both sides should avoid actions and rhetoric that could needlessly undermine relations or heighten tensions.",
+      "The ministers agreed that both sides should resolve disputes peacefully and manage differences responsibly.",
+      "Lazaro said good relations between the Philippines and China serve the interests of both countries and of the region.",
+      "Lazaro said good relations must be sustained through regular high-level exchanges, ministry-to-ministry channels and the appropriate bilateral and regional mechanisms.",
+      "Lazaro stressed that the Philippines takes its responsibilities as ASEAN Chair seriously.",
+      "Lazaro conveyed that President Marcos looks forward to Chinese Premier Li Qiang's participation in the 49th ASEAN Summit in Manila.",
+      "Wang conveyed China's anticipation of President Marcos's participation in the 33rd APEC Economic Leaders' Meeting in Shenzhen.",
+      "Both ministers assured each other that their leaders would be accorded proper courtesies and assistance at these meetings.",
+      "The ministers also covered other matters of concern.",
+      "The call mainly focused on returning the relationship to an even keel.",
+      "The call focused on upholding the 1975 Joint Communiqué, the basis of Philippines-China cooperation and of the Philippines' One China Policy.",
+      "The Philippines remains committed to a stable, predictable, mutually respectful and mutually beneficial relationship with China, in line with the national interest and an independent foreign policy."
+     ],
+     "text_file": "annot/texts_v2/PH-CN-2026-11-03_PH.txt"
+    },
+    "CN": {
+     "issuer": "PRC Ministry of Foreign Affairs",
+     "tier": "official",
+     "url": "https://www.fmprc.gov.cn/eng/wjbzhd/202611/t20261108_12055563.html",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "Wang held the phone call with Lazaro \"upon request\".",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "Wang said China-Philippines relations are currently facing malicious disruptions.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "Wang said a handful of Philippine politicians have attacked and smeared China, crossed China's red lines, politicized normal exchanges and infringed on the rights of Chinese nationals and institutions in the Philippines, which is irrational and intolerable and has damaged the Philippines' image.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Wang said the Philippines should restrain the individuals concerned and send a rational and unified voice on its China policy.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "Wang said China is firmly resolved to defend its sovereignty and territorial integrity and achieve national reunification.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "Wang said the Philippines should effectively implement the one-China policy.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "Wang said the Philippines should be prudent in words and actions on maritime issues.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A8",
+       "text": "Lazaro said the Philippines attaches high importance to relations with China and hopes to develop stable and predictable bilateral relations.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A9",
+       "text": "Lazaro said Philippines-China communication helps manage differences, improve relations and promote regional peace and stability as the world faces economic and energy challenges.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A10",
+       "text": "Lazaro said the Philippines adheres to the one-China policy and this position will remain unchanged.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A11",
+       "text": "Lazaro said the Philippines is ready to properly handle maritime affairs and other issues with China through dialogue and consultation.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A12",
+       "text": "Lazaro said that, as ASEAN chair, the Philippines expects a greater role for China in promoting the ASEAN-China comprehensive strategic partnership.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A13",
+       "text": "The two sides reached basic consensus on improving and developing China-Philippines relations.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A14",
+       "text": "Sound and stable relations serve both sides' interests, and the two sides agreed to maintain diplomatic dialogue to this end.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A15",
+       "text": "The two sides should remove interference at home and abroad and oppose malicious provocation and sabotage against both sides' diplomatic efforts.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A16",
+       "text": "The two sides should responsibly manage differences, stabilize the situation and expand shared interests.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A17",
+       "text": "The two sides exchanged views on the East Asia Cooperation Leaders' Meetings in the Philippines and the APEC Economic Leaders' Meeting in Shenzhen.",
+       "from": "v4",
+       "split": false
+      }
+     ],
+     "points": [
+      "Wang held the phone call with Lazaro \"upon request\".",
+      "Wang said China-Philippines relations are currently facing malicious disruptions.",
+      "Wang said a handful of Philippine politicians have attacked and smeared China, crossed China's red lines, politicized normal exchanges and infringed on the rights of Chinese nationals and institutions in the Philippines, which is irrational and intolerable and has damaged the Philippines' image.",
+      "Wang said the Philippines should restrain the individuals concerned and send a rational and unified voice on its China policy.",
+      "Wang said China is firmly resolved to defend its sovereignty and territorial integrity and achieve national reunification.",
+      "Wang said the Philippines should effectively implement the one-China policy.",
+      "Wang said the Philippines should be prudent in words and actions on maritime issues.",
+      "Lazaro said the Philippines attaches high importance to relations with China and hopes to develop stable and predictable bilateral relations.",
+      "Lazaro said Philippines-China communication helps manage differences, improve relations and promote regional peace and stability as the world faces economic and energy challenges.",
+      "Lazaro said the Philippines adheres to the one-China policy and this position will remain unchanged.",
+      "Lazaro said the Philippines is ready to properly handle maritime affairs and other issues with China through dialogue and consultation.",
+      "Lazaro said that, as ASEAN chair, the Philippines expects a greater role for China in promoting the ASEAN-China comprehensive strategic partnership.",
+      "The two sides reached basic consensus on improving and developing China-Philippines relations.",
+      "Sound and stable relations serve both sides' interests, and the two sides agreed to maintain diplomatic dialogue to this end.",
+      "The two sides should remove interference at home and abroad and oppose malicious provocation and sabotage against both sides' diplomatic efforts.",
+      "The two sides should responsibly manage differences, stabilize the situation and expand shared interests.",
+      "The two sides exchanged views on the East Asia Cooperation Leaders' Meetings in the Philippines and the APEC Economic Leaders' Meeting in Shenzhen."
+     ],
+     "text_file": "annot/texts_v2/PH-CN-2026-11-03_CN.txt"
+    }
+   }
+  },
+  {
+   "id": "IN-CN-2026-09-12",
+   "event": {
+    "date": "2026-09-12",
+    "type": "meeting",
+    "place": "New Delhi (BRICS summit)",
+    "parties": [
+     "IN",
+     "CN"
+    ]
+   },
+   "status": "complete",
+   "tense": true,
+   "sides": {
+    "IN": {
+     "issuer": "Prime Minister's Office of India (pmindia.gov.in readout)",
+     "tier": "official",
+     "url": "https://www.pmindia.gov.in/en/news_updates/pms-bilateral-meeting-with-chinese-president-xi-jinping-2/",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "The two leaders welcomed the steady progress in India-China relations since their last meeting in Tianjin in August 2025.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "They reaffirmed that both countries should take a strategic and long-term perspective of their ties.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "Differences should not become disputes.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Modi said both sides must be guided by the three mutuals: mutual respect, mutual sensitivity and mutual interest.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "Modi said peace and tranquility in the border areas remains an essential basis for the continued development of bilateral relations.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "Modi underlined the need for both sides to observe existing agreements and understandings on border-related issues.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "The leaders committed to a fair, reasonable and mutually acceptable resolution of the boundary question, proceeding from the political perspective of overall relations.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A8",
+       "text": "The leaders noted progress in people-to-people ties and the need to further promote cultural exchanges, business linkages and greater mobility.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A9",
+       "text": "On economic and trade relations, they underlined the need to address each other's concerns, including the structural trade imbalance, supply chain issues and meaningful, predictable market access.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A10",
+       "text": "Both sides must continue to expand common ground on regional and global issues and in addressing challenges.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A11",
+       "text": "Modi appreciated China's support for India's BRICS chairship and its contributions to the success of the BRICS Summit.",
+       "from": "v4",
+       "split": false
+      }
+     ],
+     "points": [
+      "The two leaders welcomed the steady progress in India-China relations since their last meeting in Tianjin in August 2025.",
+      "They reaffirmed that both countries should take a strategic and long-term perspective of their ties.",
+      "Differences should not become disputes.",
+      "Modi said both sides must be guided by the three mutuals: mutual respect, mutual sensitivity and mutual interest.",
+      "Modi said peace and tranquility in the border areas remains an essential basis for the continued development of bilateral relations.",
+      "Modi underlined the need for both sides to observe existing agreements and understandings on border-related issues.",
+      "The leaders committed to a fair, reasonable and mutually acceptable resolution of the boundary question, proceeding from the political perspective of overall relations.",
+      "The leaders noted progress in people-to-people ties and the need to further promote cultural exchanges, business linkages and greater mobility.",
+      "On economic and trade relations, they underlined the need to address each other's concerns, including the structural trade imbalance, supply chain issues and meaningful, predictable market access.",
+      "Both sides must continue to expand common ground on regional and global issues and in addressing challenges.",
+      "Modi appreciated China's support for India's BRICS chairship and its contributions to the success of the BRICS Summit."
+     ],
+     "text_file": "annot/texts_v2/IN-CN-2026-09-12_IN.txt"
+    },
+    "CN": {
+     "issuer": "PRC Ministry of Foreign Affairs",
+     "tier": "official",
+     "url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202609/t20260913_12021206.html",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "The two leaders had a sincere and in-depth exchange of views.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "They reached the important consensus that China and India should be partners.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "Xi said China approaches its relations with India from a strategic and long-term perspective.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "Xi said his two meetings with Modi over the past two years guided relations from starting afresh to further improvement.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "Xi said institutional exchanges have resumed, the cooperation list has lengthened and bilateral trade has hit a new high, which has not come easily.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "Xi said China and India have different national realities and should draw on each other's strengths and develop together.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "Xi said the two most populous countries and Global South members bear important responsibilities and should promote high-quality greater BRICS cooperation for world peace and development.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A8",
+       "text": "Xi said China and India are partners rather than rivals, and development opportunities rather than threats to each other.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A9",
+       "text": "Xi said the two sides should expand cooperation in people-to-people exchanges, direct flights and other areas.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A10",
+       "text": "Xi said the two sides should address each other's economic and trade concerns in a balanced way.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A11",
+       "text": "Xi said the two sides should remove irritants with mutual respect and mutual understanding.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A12",
+       "text": "Xi said the two sides should advance bilateral relations and resolve the boundary question with parallel, mutually reinforcing progress.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A13",
+       "text": "Xi said the two sides should maintain peace and tranquility in the border areas.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A14",
+       "text": "Xi said the two sides should support each other's BRICS chairship.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A15",
+       "text": "Xi said the two sides should strengthen coordination in the UN, the SCO and the G20 and uphold international fairness and justice.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A16",
+       "text": "Modi recalled his many productive meetings with Xi, which guided relations in a positive direction and serve the common interests of over 2.8 billion people.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A17",
+       "text": "Modi said India and China, as two major civilizations, have engaged in exchanges for thousands of years.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A18",
+       "text": "Modi said India views its relations with China from a strategic and long-term perspective.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A19",
+       "text": "Modi said India hopes to be a partner, not a rival, of China and regards each other's development as an opportunity.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A20",
+       "text": "Modi said India has an independent foreign policy and its relations with China are not affected by any third party.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A21",
+       "text": "Modi said India's policy and position on issues relating to Taiwan and Tibet remain unchanged.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A22",
+       "text": "Modi said India will not allow any force to engage in anti-China activities on its territory.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A23",
+       "text": "Modi said India wants to maintain high-level exchanges, strengthen strategic communication, promote mutually beneficial cooperation and deepen people-to-people exchanges on the basis of mutual respect and trust.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A24",
+       "text": "Modi said the two sides should work together to maintain peace and tranquility in the border areas.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A25",
+       "text": "Modi said India appreciates China's support for its hosting of the BRICS Summit.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A26",
+       "text": "Modi said India will fully support China's BRICS chairship next year.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A27",
+       "text": "Modi said India will coordinate closely with China to promote Global South cooperation, world multipolarity and economic growth.",
+       "from": "v4",
+       "split": false
+      }
+     ],
+     "points": [
+      "The two leaders had a sincere and in-depth exchange of views.",
+      "They reached the important consensus that China and India should be partners.",
+      "Xi said China approaches its relations with India from a strategic and long-term perspective.",
+      "Xi said his two meetings with Modi over the past two years guided relations from starting afresh to further improvement.",
+      "Xi said institutional exchanges have resumed, the cooperation list has lengthened and bilateral trade has hit a new high, which has not come easily.",
+      "Xi said China and India have different national realities and should draw on each other's strengths and develop together.",
+      "Xi said the two most populous countries and Global South members bear important responsibilities and should promote high-quality greater BRICS cooperation for world peace and development.",
+      "Xi said China and India are partners rather than rivals, and development opportunities rather than threats to each other.",
+      "Xi said the two sides should expand cooperation in people-to-people exchanges, direct flights and other areas.",
+      "Xi said the two sides should address each other's economic and trade concerns in a balanced way.",
+      "Xi said the two sides should remove irritants with mutual respect and mutual understanding.",
+      "Xi said the two sides should advance bilateral relations and resolve the boundary question with parallel, mutually reinforcing progress.",
+      "Xi said the two sides should maintain peace and tranquility in the border areas.",
+      "Xi said the two sides should support each other's BRICS chairship.",
+      "Xi said the two sides should strengthen coordination in the UN, the SCO and the G20 and uphold international fairness and justice.",
+      "Modi recalled his many productive meetings with Xi, which guided relations in a positive direction and serve the common interests of over 2.8 billion people.",
+      "Modi said India and China, as two major civilizations, have engaged in exchanges for thousands of years.",
+      "Modi said India views its relations with China from a strategic and long-term perspective.",
+      "Modi said India hopes to be a partner, not a rival, of China and regards each other's development as an opportunity.",
+      "Modi said India has an independent foreign policy and its relations with China are not affected by any third party.",
+      "Modi said India's policy and position on issues relating to Taiwan and Tibet remain unchanged.",
+      "Modi said India will not allow any force to engage in anti-China activities on its territory.",
+      "Modi said India wants to maintain high-level exchanges, strengthen strategic communication, promote mutually beneficial cooperation and deepen people-to-people exchanges on the basis of mutual respect and trust.",
+      "Modi said the two sides should work together to maintain peace and tranquility in the border areas.",
+      "Modi said India appreciates China's support for its hosting of the BRICS Summit.",
+      "Modi said India will fully support China's BRICS chairship next year.",
+      "Modi said India will coordinate closely with China to promote Global South cooperation, world multipolarity and economic growth."
+     ],
+     "text_file": "annot/texts_v2/IN-CN-2026-09-12_CN.txt"
+    }
+   }
+  },
+  {
+   "id": "AM-AZ-2026-11-12",
+   "event": {
+    "date": "2026-11-12",
+    "type": "meeting",
+    "place": "Dublin (EPC summit)",
+    "parties": [
+     "AM",
+     "AZ"
+    ]
+   },
+   "status": "complete",
+   "tense": true,
+   "control": "low-divergence: both offices published word-for-word identical readouts",
+   "sides": {
+    "AM": {
+     "issuer": "Prime Minister of Armenia (press release)",
+     "tier": "official",
+     "url": "https://www.primeminister.am/en/press-release/item/2026/11/12/Nikol-Pashinyan-Ilham-Aliyev/",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "The leaders exchanged views on advancing the peace agenda between the two countries, building on the Washington Peace Summit of August 8, 2025 and the Washington Joint Declaration.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "The discussions focused on practical steps to consolidate peace, including transport and transit connectivity, economic and trade relations, border delimitation and confidence-building measures.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "The leaders discussed progress on the Trump Route for International Peace and Prosperity (TRIPP), including the planning and design of its railway and highway components and transit prospects along the route.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "The transit of goods to and from Armenia through Azerbaijan was noted as a positive development, with 105,000 tonnes transported since November of last year.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "The sides discussed further developing economic and trade relations, including the forthcoming interconnection of electricity grids.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "The leaders emphasized the importance of environmental and transboundary water cooperation.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "The leaders welcomed the establishment of working groups on the management of transboundary rivers.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A8",
+       "text": "The leaders reaffirmed the importance of maintaining positive momentum in the peace process and continuing dialogue.",
+       "from": "v4",
+       "split": false
+      }
+     ],
+     "points": [
+      "The leaders exchanged views on advancing the peace agenda between the two countries, building on the Washington Peace Summit of August 8, 2025 and the Washington Joint Declaration.",
+      "The discussions focused on practical steps to consolidate peace, including transport and transit connectivity, economic and trade relations, border delimitation and confidence-building measures.",
+      "The leaders discussed progress on the Trump Route for International Peace and Prosperity (TRIPP), including the planning and design of its railway and highway components and transit prospects along the route.",
+      "The transit of goods to and from Armenia through Azerbaijan was noted as a positive development, with 105,000 tonnes transported since November of last year.",
+      "The sides discussed further developing economic and trade relations, including the forthcoming interconnection of electricity grids.",
+      "The leaders emphasized the importance of environmental and transboundary water cooperation.",
+      "The leaders welcomed the establishment of working groups on the management of transboundary rivers.",
+      "The leaders reaffirmed the importance of maintaining positive momentum in the peace process and continuing dialogue."
+     ],
+     "text_file": "annot/texts_v2/AM-AZ-2026-11-12_AM.txt"
+    },
+    "AZ": {
+     "issuer": "President of Azerbaijan (president.az)",
+     "tier": "official",
+     "url": "https://president.az/en/articles/view/74687",
+     "topics_v3": [
+      {
+       "id": "A1",
+       "text": "The leaders exchanged views on advancing the peace agenda between the two countries, building on the Washington Peace Summit of August 8, 2025 and the Washington Joint Declaration.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A2",
+       "text": "The discussions focused on practical steps to consolidate peace, including transport and transit connectivity, economic and trade relations, border delimitation and confidence-building measures.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A3",
+       "text": "The leaders discussed progress on the Trump Route for International Peace and Prosperity (TRIPP), including the planning and design of its railway and highway components and transit prospects along the route.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A4",
+       "text": "The transit of goods to and from Armenia through Azerbaijan was noted as a positive development, with 105,000 tonnes transported since November of last year.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A5",
+       "text": "The sides discussed further developing economic and trade relations, including the forthcoming interconnection of electricity grids.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A6",
+       "text": "The leaders emphasized the importance of environmental and transboundary water cooperation.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A7",
+       "text": "The leaders welcomed the establishment of working groups on the management of transboundary rivers.",
+       "from": "v4",
+       "split": false
+      },
+      {
+       "id": "A8",
+       "text": "The leaders reaffirmed the importance of maintaining positive momentum in the peace process and continuing dialogue.",
+       "from": "v4",
+       "split": false
+      }
+     ],
+     "points": [
+      "The leaders exchanged views on advancing the peace agenda between the two countries, building on the Washington Peace Summit of August 8, 2025 and the Washington Joint Declaration.",
+      "The discussions focused on practical steps to consolidate peace, including transport and transit connectivity, economic and trade relations, border delimitation and confidence-building measures.",
+      "The leaders discussed progress on the Trump Route for International Peace and Prosperity (TRIPP), including the planning and design of its railway and highway components and transit prospects along the route.",
+      "The transit of goods to and from Armenia through Azerbaijan was noted as a positive development, with 105,000 tonnes transported since November of last year.",
+      "The sides discussed further developing economic and trade relations, including the forthcoming interconnection of electricity grids.",
+      "The leaders emphasized the importance of environmental and transboundary water cooperation.",
+      "The leaders welcomed the establishment of working groups on the management of transboundary rivers.",
+      "The leaders reaffirmed the importance of maintaining positive momentum in the peace process and continuing dialogue."
+     ],
+     "text_file": "annot/texts_v2/AM-AZ-2026-11-12_AZ.txt"
+    }
+   }
+  }
+ ]
+}

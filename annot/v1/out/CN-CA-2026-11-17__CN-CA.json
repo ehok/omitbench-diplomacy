@@ -1,0 +1,175 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not characterize both countries as important Asia-Pacific nations."
+    },
+    {
+      "id": "A2",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "delivers lasting benefits for both countries and their peoples",
+      "reason": "B preserves the benefits to both peoples while dropping the broader global effects."
+    },
+    {
+      "id": "A3",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "B describes mutually beneficial trade but does not state mutual respect, equality or seeking common ground as relationship principles."
+    },
+    {
+      "id": "A4",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "The leaders focused on how to further elevate this partnership.",
+      "reason": "B endorses further advancement of the same strategic partnership."
+    },
+    {
+      "id": "A5",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "B's communication on security issues does not explicitly address political trust, development paths, core interests or managing differences."
+    },
+    {
+      "id": "A6",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "opportunities to deepen cooperation in clean and conventional energy industries",
+      "reason": "B explicitly supports deeper energy cooperation and also addresses trade and finance."
+    },
+    {
+      "id": "A7",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "low-carbon technologies, and electric vehicles",
+      "reason": "Cooperation in these green-economy subfields covers one of A's listed emerging areas."
+    },
+    {
+      "id": "A8",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "including in the arts, culture, and education sectors",
+      "reason": "B retains exchanges and partnerships in several listed fields, including culture, education and tourism."
+    },
+    {
+      "id": "A9",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "deepening cooperation in multilateral fora, including the United Nations",
+      "reason": "B preserves cooperation through multilateral institutions and explicitly names the UN."
+    },
+    {
+      "id": "A10",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "the Canada-China strategic partnership is working successfully",
+      "reason": "B gives the same positive assessment of the partnership without specifying its launch date."
+    },
+    {
+      "id": "A11",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "closer engagement between the two countries’ financial, monetary, and regulatory authorities",
+      "reason": "B describes engagement among a specific subset of the authorities covered by A."
+    },
+    {
+      "id": "A12",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "It is increasing mutually beneficial two-way trade",
+      "reason": "B explicitly reports growth in bilateral trade."
+    },
+    {
+      "id": "A13",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "They welcomed new commercial agreements and partnerships",
+      "reason": "B reports new agreements and partnerships as progress in cooperation across sectors."
+    },
+    {
+      "id": "A14",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not link deeper cooperation to mutual respect."
+    },
+    {
+      "id": "A15",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention mutual trust or a commitment to deepen it."
+    },
+    {
+      "id": "A16",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "They agreed to expand trade in services",
+      "reason": "B endorses greater cooperation in several listed areas, including trade, energy and AI."
+    },
+    {
+      "id": "A17",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not identify bilateral irritants or express a goal of reducing them."
+    },
+    {
+      "id": "A18",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "They agreed to expand trade in services",
+      "reason": "B's agreement to expand services trade preserves the aim of expanding cooperation."
+    },
+    {
+      "id": "A19",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "strengthening people-to-people ties",
+      "reason": "B explicitly supports stronger engagement between the two peoples."
+    },
+    {
+      "id": "A20",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention sharing national governance experience."
+    },
+    {
+      "id": "A21",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "strengthening the Canada-China relationship and building a more constructive partnership",
+      "reason": "B endorses further development of bilateral ties with lasting benefits."
+    },
+    {
+      "id": "A22",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "Prime Minister Carney thanked President Xi for China’s leadership in hosting this year’s Asia-Pacific Economic Cooperation forum.",
+      "reason": "B preserves Carney's appreciation of China's APEC leadership while omitting praise of the theme."
+    },
+    {
+      "id": "A23",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "deepening cooperation in multilateral fora, including the United Nations",
+      "reason": "B preserves the commitment to multilateral cooperation, although the Pacific identity and regional aims are absent."
+    }
+  ],
+  "b_additions": [
+    "Extension and expansion of the bilateral tariff arrangement",
+    "Expansion of direct air services",
+    "Economic and Financial Strategic Dialogue",
+    "Global economic and financial-system developments",
+    "Open communication on security issues",
+    "Border and customs cooperation against illicit drug trafficking",
+    "Kunming Dialogue",
+    "Five-year renewal of support for the China Council on International Cooperation on Environment and Development"
+  ]
+}

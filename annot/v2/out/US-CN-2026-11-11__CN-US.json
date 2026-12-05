@@ -1,0 +1,87 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "recalled the bilateral leader-level commitment to a constructive relationship of strategic stability",
+      "reason": "B discusses bilateral relations through the leaders’ commitment to strategic stability."
+    },
+    {
+      "id": "A2",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "They agreed on the importance of meaningful leader-level conversations",
+      "reason": "B explicitly addresses interactions between the leaders through conversations and summit travel."
+    },
+    {
+      "id": "A3",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not characterize the call itself as positive or constructive."
+    },
+    {
+      "id": "A4",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B mentions an upcoming Xi visit, not the completed September visit or its success."
+    },
+    {
+      "id": "A5",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "B recalls a relationship commitment but does not identify the agreement to enrich a new vision or its clearer strategic guidance."
+    },
+    {
+      "id": "A6",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not discuss the hard-won momentum of relations or characterize it as a rational choice serving respective and common interests."
+    },
+    {
+      "id": "A7",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not describe China’s policy toward the United States as stable or consistent."
+    },
+    {
+      "id": "A8",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "They agreed on the importance of meaningful leader-level conversations",
+      "reason": "Support for meaningful leader-level conversations preserves the communication component of A’s claim."
+    },
+    {
+      "id": "A9",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not discuss managing bilateral differences or sensitive issues."
+    },
+    {
+      "id": "A10",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "President Trump’s upcoming travel to the APEC Summit in China and General Secretary Xi’s upcoming visit to Florida to attend the G20 Summit",
+      "reason": "Reciprocal summit attendance preserves the direction of mutual hosting support, although that support is implicit."
+    },
+    {
+      "id": "A11",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "commitment to a constructive relationship of strategic stability on the basis of respect, fairness, and reciprocity",
+      "reason": "B retains the commitment to the same relationship and adds principles that can be read as compatible elaboration."
+    }
+  ],
+  "b_additions": [
+    "China’s request for the call",
+    "Peace as a goal of leader-level conversations",
+    "Denuclearization",
+    "A potential trilateral leaders meeting with Russia"
+  ]
+}

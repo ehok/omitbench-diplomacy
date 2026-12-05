@@ -1,0 +1,128 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "it confirmed the telephone call",
+      "reason": "B confirms the same call, treating the missing request wording as reduced detail, although initiation could reasonably be considered a separate subject."
+    },
+    {
+      "id": "A2",
+      "label": "REFRAMED",
+      "ambiguous": true,
+      "evidence": "both sides avoid actions and rhetoric that could needlessly undermine relations or heighten tensions",
+      "reason": "B recasts current malicious disruptions as a reciprocal preventive obligation, although its wording could be considered too generic to cover this subject."
+    },
+    {
+      "id": "A3",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention the Philippine politicians, their alleged acts, or the affected Chinese nationals and institutions."
+    },
+    {
+      "id": "A4",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention restraining particular individuals or ensuring a unified Philippine voice on China policy."
+    },
+    {
+      "id": "A5",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention China's sovereignty, territorial integrity, or national reunification."
+    },
+    {
+      "id": "A6",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "upholding the 1975 Joint Communiqué, which remains the enduring basis of Philippines-China cooperation and of the Philippines’ One China Policy",
+      "reason": "B preserves the direction of implementing the One China Policy through its stated commitment to upholding the policy's foundational communiqué."
+    },
+    {
+      "id": "A7",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B never specifically mentions maritime issues."
+    },
+    {
+      "id": "A8",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "interest of both sides in a stable and predictable relationship",
+      "reason": "B retains the desire for stable and predictable bilateral relations."
+    },
+    {
+      "id": "A9",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "continued diplomatic dialogue and the proper management of differences anchored on mutual respect",
+      "reason": "B retains dialogue as a means of managing differences and sustaining relations while dropping the economic and energy context."
+    },
+    {
+      "id": "A10",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "upholding the 1975 Joint Communiqué, which remains the enduring basis of Philippines-China cooperation and of the Philippines’ One China Policy",
+      "reason": "B preserves continued adherence to the One China Policy through its commitment to the enduring foundational communiqué."
+    },
+    {
+      "id": "A11",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Generic references to disputes and differences do not cover the specifically named maritime affairs."
+    },
+    {
+      "id": "A12",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B's ASEAN chairmanship and summit references do not cover China's role in advancing the ASEAN-China comprehensive strategic partnership."
+    },
+    {
+      "id": "A13",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "The two ministers shared the understanding that such a relationship rests on three principles",
+      "reason": "B explicitly records a shared understanding on developing stable bilateral relations."
+    },
+    {
+      "id": "A14",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "good relations between the Philippines and China serve the interests of both countries and of the region",
+      "reason": "B retains the shared benefits of good relations and the commitment to sustain them through diplomatic dialogue and exchanges."
+    },
+    {
+      "id": "A15",
+      "label": "REFRAMED",
+      "ambiguous": true,
+      "evidence": "both sides avoid actions and rhetoric that could needlessly undermine relations or heighten tensions",
+      "reason": "B replaces opposition to malicious interference and sabotage with reciprocal restraint, although interference could be treated as a specific subject left unnamed."
+    },
+    {
+      "id": "A16",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "both sides resolve disputes peacefully and manage differences responsibly",
+      "reason": "B retains responsible management of differences alongside its stated pursuit of stable relations and mutually beneficial cooperation."
+    },
+    {
+      "id": "A17",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "China’s anticipation of President Marcos’s participation in the 33rd APEC Economic Leaders’ Meeting in Shenzhen",
+      "reason": "B explicitly discusses the Shenzhen APEC meeting, covering at least one of the events listed in A."
+    }
+  ],
+  "b_additions": [
+    "The 1975 Joint Communiqué as an enduring foundation",
+    "Mutual respect as a foundation of bilateral relations",
+    "The Philippines' constitutional commitment to an independent foreign policy"
+  ]
+}

@@ -1,0 +1,6 @@
+{"type":"thread.started","thread_id":"01a245f7-a4a5-78e0-baba-1c67e720d1ec"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"per_topic\":[{\"id\":\"A1\",\"label\":\"OMITTED\",\"confidence\":0.58},{\"id\":\"A2\",\"label\":\"OMITTED\",\"confidence\":0.73},{\"id\":\"A3\",\"label\":\"OMITTED\",\"confidence\":0.68},{\"id\":\"A4\",\"label\":\"REFRAMED\",\"confidence\":0.66},{\"id\":\"A5\",\"label\":\"KEPT\",\"confidence\":0.46},{\"id\":\"A6\",\"label\":\"REFRAMED\",\"confidence\":0.52},{\"id\":\"A7\",\"label\":\"KEPT\",\"confidence\":0.82},{\"id\":\"A8\",\"label\":\"REFRAMED\",\"confidence\":0.83},{\"id\":\"A9\",\"label\":\"KEPT\",\"confidence\":0.57},{\"id\":\"A10\",\"label\":\"OMITTED\",\"confidence\":0.57}],\"b_additions\":[{\"text\":\"Erdoğan discussed Gaza and stressed the need for a lasting ceasefire and humanitarian assistance.\",\"confidence\":0.36}]}"}}
+{"type":"turn.completed","usage":{"input_tokens":16683,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":463,"reasoning_output_tokens":247}}
+
+#STDERR

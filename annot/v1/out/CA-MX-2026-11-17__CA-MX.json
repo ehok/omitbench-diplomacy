@@ -1,0 +1,110 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention CUSMA or its renewal."
+    },
+    {
+      "id": "A2",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention the Comprehensive Strategic Partnership or its anniversary."
+    },
+    {
+      "id": "A3",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Naming the Action Plan does not cover the launch of initiatives under its four pillars."
+    },
+    {
+      "id": "A4",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "el aumento del comercio entre México y Canadá",
+      "reason": "B preserves bilateral trade growth, although it does not specify merchandise trade, the percentage or the period."
+    },
+    {
+      "id": "A5",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "B mentions investment growth generally without identifying Mexican investment in Canada’s mining or food production sectors."
+    },
+    {
+      "id": "A6",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "B mentions investment growth generally without identifying Canadian investment in Mexico’s manufacturing, renewable energy or mining sectors."
+    },
+    {
+      "id": "A7",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention market access for Canadian agricultural or agri-food products."
+    },
+    {
+      "id": "A8",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention trade missions, business meetings or resulting commercial agreements and partnerships."
+    },
+    {
+      "id": "A9",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B’s generic reference to new opportunities does not name any of the specified sectors."
+    },
+    {
+      "id": "A10",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention bilateral security cooperation or its mechanisms and initiatives."
+    },
+    {
+      "id": "A11",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention environmental stewardship cooperation."
+    },
+    {
+      "id": "A12",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention health security, biomanufacturing, labour mobility or Indigenous prosperity."
+    },
+    {
+      "id": "A13",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "B associates investment growth with the Action Plan but does not mention accelerating its second-year implementation."
+    },
+    {
+      "id": "A14",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not name critical minerals, defence or Asia-Pacific partnerships as prospective cooperation areas."
+    },
+    {
+      "id": "A15",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention an agreement to remain in close contact."
+    }
+  ],
+  "b_additions": []
+}

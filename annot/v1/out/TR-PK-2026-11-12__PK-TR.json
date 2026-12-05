@@ -1,0 +1,94 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Generic bilateral ties and alliance-based solidarity do not cover the relationship’s historic and brotherly character."
+    },
+    {
+      "id": "A2",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "continue taking steps to give fresh impetus to bilateral ties",
+      "reason": "B preserves the positive direction of bilateral relations through its commitment to advance them."
+    },
+    {
+      "id": "A3",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "expand cooperation in various fields, particularly transportation and the defense industry",
+      "reason": "B retains expanding cooperation and explicitly names the defense industry, covering one of A’s listed fields."
+    },
+    {
+      "id": "A4",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Accelerating efforts to expand cooperation does not specifically cover implementing ongoing initiatives."
+    },
+    {
+      "id": "A5",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not specifically mention economic engagement or exploring new economic opportunities."
+    },
+    {
+      "id": "A6",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "The meeting addressed bilateral relations between Türkiye and Pakistan, as well as regional and global developments",
+      "reason": "B explicitly reports discussion of regional and global developments."
+    },
+    {
+      "id": "A7",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not identify Makkah Accord members’ regional de-escalation efforts, and the texts do not establish that the differently named Mecca Defense Alliance is the same agreement."
+    },
+    {
+      "id": "A8",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B mentions neither Pakistan’s mediation leading to the Islamabad MoU nor Erdoğan’s praise for it."
+    },
+    {
+      "id": "A9",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B’s general offer of regional assistance does not identify Turkish support and coordination during Pakistan’s diplomatic efforts."
+    },
+    {
+      "id": "A10",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention the Islamabad MoU or adherence to its commitments."
+    },
+    {
+      "id": "A11",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "B’s offer to help Pakistan with regional challenges could imply national-interest support, but it does not explicitly cover mutual support on core national interests."
+    },
+    {
+      "id": "A12",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "B supports stronger bilateral ties without identifying a strategic partnership, although that phrase could reasonably be read as a general description of those ties."
+    }
+  ],
+  "b_additions": [
+    "Mecca Defense Alliance strengthening bilateral solidarity",
+    "Joint Türkiye–Pakistan efforts to end the conflict in Iran",
+    "Türkiye’s readiness to help address Pakistan’s regional challenges through peaceful means",
+    "Condolences over deaths in an attack targeting a police convoy in Pakistan"
+  ]
+}

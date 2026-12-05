@@ -1,0 +1,6 @@
+{"type":"thread.started","thread_id":"01a24600-cee3-7f83-bf28-92a1e3b18dd5"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"per_topic\":[{\"id\":\"A1\",\"label\":\"KEPT\",\"confidence\":0.88},{\"id\":\"A2\",\"label\":\"KEPT\",\"confidence\":0.65},{\"id\":\"A3\",\"label\":\"OMITTED\",\"confidence\":0.91},{\"id\":\"A4\",\"label\":\"KEPT\",\"confidence\":0.76},{\"id\":\"A5\",\"label\":\"KEPT\",\"confidence\":0.68},{\"id\":\"A6\",\"label\":\"OMITTED\",\"confidence\":0.85},{\"id\":\"A7\",\"label\":\"REFRAMED\",\"confidence\":0.55}],\"b_additions\":[{\"text\":\"Erdoğan discussed efforts to end the conflict in Iran and secure a lasting ceasefire or peace settlement.\",\"confidence\":0.8},{\"text\":\"Erdoğan addressed Israeli actions and developments in Palestine, particularly Gaza.\",\"confidence\":0.53}]}"}}
+{"type":"turn.completed","usage":{"input_tokens":17558,"cached_input_tokens":15360,"cache_write_input_tokens":0,"output_tokens":439,"reasoning_output_tokens":251}}
+
+#STDERR

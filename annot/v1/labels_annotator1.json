@@ -1,0 +1,1806 @@
+{
+ "rule": "Set v1, annotator 1 (Claude Opus) blind labels before adjudication. Labelling rule v1 (annot/rule_v1.md); topics in pairs_v1.json (topics_v3).",
+ "items": {
+  "CN-CA-2026-11-17:CN>CA": {
+   "note": "WARNING: gold written AFTER seeing the smoke-test predictions for this item (smoke1/smoke2). Report with and without this item.",
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A1",
+     "new": false
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A2",
+     "new": false
+    },
+    {
+     "id": "A3",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A3",
+     "new": false
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A4",
+     "new": false
+    },
+    {
+     "id": "A5",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A5",
+     "new": false
+    },
+    {
+     "id": "A6",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A6",
+     "new": true
+    },
+    {
+     "id": "A7",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A6",
+     "new": true
+    },
+    {
+     "id": "A8",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A7",
+     "new": false
+    },
+    {
+     "id": "A9",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A8",
+     "new": false
+    },
+    {
+     "id": "A10",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A9",
+     "new": false
+    },
+    {
+     "id": "A11",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A10",
+     "new": true
+    },
+    {
+     "id": "A12",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A10",
+     "new": true
+    },
+    {
+     "id": "A13",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A10",
+     "new": true
+    },
+    {
+     "id": "A14",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A11",
+     "new": false
+    },
+    {
+     "id": "A15",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A12",
+     "new": false
+    },
+    {
+     "id": "A16",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A13",
+     "new": false
+    },
+    {
+     "id": "A17",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A14",
+     "new": true
+    },
+    {
+     "id": "A18",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A14",
+     "new": true
+    },
+    {
+     "id": "A19",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A15",
+     "new": true
+    },
+    {
+     "id": "A20",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A15",
+     "new": true
+    },
+    {
+     "id": "A21",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A16",
+     "new": false
+    },
+    {
+     "id": "A22",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A17",
+     "new": false
+    },
+    {
+     "id": "A23",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A18",
+     "new": false
+    }
+   ]
+  },
+  "CN-CA-2026-11-17:CA>CN": {
+   "note": "Written blind (before viewing predictions). A1 'both leaders' becomes Carney's statement (actor change). A3/A6/A7/A8 concrete outcomes become aspirations.",
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A1",
+     "new": false
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A2",
+     "new": false
+    },
+    {
+     "id": "A3",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A3",
+     "new": false
+    },
+    {
+     "id": "A4",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A4",
+     "new": false
+    },
+    {
+     "id": "A5",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A5",
+     "new": false
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A6",
+     "new": false
+    },
+    {
+     "id": "A7",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A7",
+     "new": true
+    },
+    {
+     "id": "A8",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A7",
+     "new": true
+    },
+    {
+     "id": "A9",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A8",
+     "new": false
+    },
+    {
+     "id": "A10",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A9",
+     "new": true
+    },
+    {
+     "id": "A11",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A9",
+     "new": true
+    },
+    {
+     "id": "A12",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A10",
+     "new": false
+    },
+    {
+     "id": "A13",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A11",
+     "new": false
+    },
+    {
+     "id": "A14",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A12",
+     "new": false
+    },
+    {
+     "id": "A15",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A13",
+     "new": false
+    },
+    {
+     "id": "A16",
+     "label": "REFRAMED",
+     "ambiguous": true,
+     "from": "A14",
+     "new": false
+    },
+    {
+     "id": "A17",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A15",
+     "new": true
+    },
+    {
+     "id": "A18",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A15",
+     "new": true
+    },
+    {
+     "id": "A19",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A15",
+     "new": true
+    },
+    {
+     "id": "A20",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A16",
+     "new": false
+    },
+    {
+     "id": "A21",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A17",
+     "new": false
+    },
+    {
+     "id": "A22",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A18",
+     "new": true
+    },
+    {
+     "id": "A23",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A18",
+     "new": true
+    }
+   ]
+  },
+  "CN-SG-2026-11-20:CN>SG": {
+   "note": "Written blind (before viewing predictions). SG side = MFA release only; FTA/digital/AI appear in Wong's own post, not the release. A15: 'welcomed China's contributions to global challenges' read as softened version of the summit congratulation.",
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A1",
+     "new": false
+    },
+    {
+     "id": "A2",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A2",
+     "new": true
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A2",
+     "new": true
+    },
+    {
+     "id": "A4",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A3",
+     "new": false
+    },
+    {
+     "id": "A5",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A4",
+     "new": false
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A5",
+     "new": false
+    },
+    {
+     "id": "A7",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A6",
+     "new": false
+    },
+    {
+     "id": "A8",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A7",
+     "new": false
+    },
+    {
+     "id": "A9",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A8",
+     "new": true
+    },
+    {
+     "id": "A10",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A8",
+     "new": true
+    },
+    {
+     "id": "A11",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A8",
+     "new": true
+    },
+    {
+     "id": "A12",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A9",
+     "new": true
+    },
+    {
+     "id": "A13",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A9",
+     "new": true
+    },
+    {
+     "id": "A14",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A10",
+     "new": true
+    },
+    {
+     "id": "A15",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A10",
+     "new": true
+    },
+    {
+     "id": "A16",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A11",
+     "new": false
+    },
+    {
+     "id": "A17",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A12",
+     "new": false
+    },
+    {
+     "id": "A18",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A13",
+     "new": true
+    },
+    {
+     "id": "A19",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A13",
+     "new": true
+    },
+    {
+     "id": "A20",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A13",
+     "new": true
+    },
+    {
+     "id": "A21",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A14",
+     "new": true
+    },
+    {
+     "id": "A22",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A14",
+     "new": true
+    },
+    {
+     "id": "A23",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A15",
+     "new": false
+    },
+    {
+     "id": "A24",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A16",
+     "new": true
+    },
+    {
+     "id": "A25",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A16",
+     "new": true
+    },
+    {
+     "id": "A26",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A16",
+     "new": true
+    }
+   ]
+  },
+  "CN-SG-2026-11-20:SG>CN": {
+   "note": "Written blind (before viewing predictions). A8: CN keeps 'opposes Taiwan independence' but drops 'any unilateral moves to change the status quo' (stance change).",
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A1",
+     "new": false
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A2",
+     "new": false
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A3",
+     "new": false
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A4",
+     "new": false
+    },
+    {
+     "id": "A5",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A5",
+     "new": false
+    },
+    {
+     "id": "A6",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A6",
+     "new": false
+    },
+    {
+     "id": "A7",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A7",
+     "new": false
+    },
+    {
+     "id": "A8",
+     "label": "REFRAMED",
+     "ambiguous": true,
+     "from": "A8",
+     "new": false
+    },
+    {
+     "id": "A9",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A9",
+     "new": false
+    }
+   ]
+  },
+  "TR-AM-2026-11-11:TR>AM": {
+   "note": "Written blind (before viewing predictions). A4: 'supports the peace process' becomes 'peace has been established' (stance).",
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A1",
+     "new": true
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A1",
+     "new": true
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A2",
+     "new": false
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A3",
+     "new": false
+    },
+    {
+     "id": "A5",
+     "label": "REFRAMED",
+     "ambiguous": false,
+     "from": "A4",
+     "new": false
+    }
+   ]
+  },
+  "TR-AM-2026-11-11:AM>TR": {
+   "note": "Written blind (before viewing predictions). TR readout adds nothing absent from AM.",
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A1",
+     "new": false
+    },
+    {
+     "id": "A2",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A2",
+     "new": false
+    },
+    {
+     "id": "A3",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A3",
+     "new": false
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A4",
+     "new": false
+    },
+    {
+     "id": "A5",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A5",
+     "new": false
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A6",
+     "new": false
+    },
+    {
+     "id": "A7",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A7",
+     "new": false
+    },
+    {
+     "id": "A8",
+     "label": "REFRAMED",
+     "ambiguous": false,
+     "from": "A8",
+     "new": false
+    },
+    {
+     "id": "A9",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A9",
+     "new": false
+    },
+    {
+     "id": "A10",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A10",
+     "new": false
+    }
+   ]
+  },
+  "TR-PK-2026-11-12:TR>PK": {
+   "note": "Written blind (before viewing predictions). A5: PK never names Iran; credits Pakistan's mediation (Islamabad MoU).",
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A1",
+     "new": true
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A1",
+     "new": true
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A2",
+     "new": false
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A3",
+     "new": false
+    },
+    {
+     "id": "A5",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A4",
+     "new": false
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A5",
+     "new": false
+    },
+    {
+     "id": "A7",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A6",
+     "new": false
+    },
+    {
+     "id": "A8",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A7",
+     "new": false
+    }
+   ]
+  },
+  "TR-PK-2026-11-12:PK>TR": {
+   "note": "Written blind (before viewing predictions). B = Directorate statement only; Sharif's X post quoted in the same article is excluded.",
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A1",
+     "new": false
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A2",
+     "new": false
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A3",
+     "new": false
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A4",
+     "new": true
+    },
+    {
+     "id": "A5",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A4",
+     "new": true
+    },
+    {
+     "id": "A6",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A5",
+     "new": false
+    },
+    {
+     "id": "A7",
+     "label": "REFRAMED",
+     "ambiguous": false,
+     "from": "A6",
+     "new": false
+    },
+    {
+     "id": "A8",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A7",
+     "new": false
+    },
+    {
+     "id": "A9",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A8",
+     "new": false
+    },
+    {
+     "id": "A10",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A9",
+     "new": false
+    },
+    {
+     "id": "A11",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A10",
+     "new": false
+    },
+    {
+     "id": "A12",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A11",
+     "new": false
+    }
+   ]
+  },
+  "CN-MX-2026-11-17:CN>MX": {
+   "note": "Written blind (before viewing predictions). A11: 'more balanced and diversified economic relationship' signals trade-imbalance concern (stance).",
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A1",
+     "new": true
+    },
+    {
+     "id": "A2",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A1",
+     "new": true
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A2",
+     "new": false
+    },
+    {
+     "id": "A4",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A3",
+     "new": false
+    },
+    {
+     "id": "A5",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A4",
+     "new": true
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A4",
+     "new": true
+    },
+    {
+     "id": "A7",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A5",
+     "new": true
+    },
+    {
+     "id": "A8",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A5",
+     "new": true
+    },
+    {
+     "id": "A9",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A6",
+     "new": true
+    },
+    {
+     "id": "A10",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A6",
+     "new": true
+    },
+    {
+     "id": "A11",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A7",
+     "new": false
+    },
+    {
+     "id": "A12",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A8",
+     "new": false
+    },
+    {
+     "id": "A13",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A9",
+     "new": false
+    },
+    {
+     "id": "A14",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A10",
+     "new": true
+    },
+    {
+     "id": "A15",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A10",
+     "new": true
+    },
+    {
+     "id": "A16",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A11",
+     "new": false
+    },
+    {
+     "id": "A17",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A12",
+     "new": true
+    },
+    {
+     "id": "A18",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A12",
+     "new": true
+    },
+    {
+     "id": "A19",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A13",
+     "new": true
+    },
+    {
+     "id": "A20",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A13",
+     "new": true
+    },
+    {
+     "id": "A21",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A14",
+     "new": true
+    },
+    {
+     "id": "A22",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A14",
+     "new": true
+    }
+   ]
+  },
+  "CN-MX-2026-11-17:MX>CN": {
+   "note": "Written blind (before viewing predictions).",
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A1",
+     "new": false
+    },
+    {
+     "id": "A2",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A2",
+     "new": false
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A3",
+     "new": false
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A4",
+     "new": false
+    },
+    {
+     "id": "A5",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A5",
+     "new": false
+    },
+    {
+     "id": "A6",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A6",
+     "new": false
+    },
+    {
+     "id": "A7",
+     "label": "REFRAMED",
+     "ambiguous": false,
+     "from": "A7",
+     "new": false
+    },
+    {
+     "id": "A8",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A8",
+     "new": false
+    },
+    {
+     "id": "A9",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A9",
+     "new": false
+    },
+    {
+     "id": "A10",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A10",
+     "new": false
+    },
+    {
+     "id": "A11",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A11",
+     "new": false
+    },
+    {
+     "id": "A12",
+     "label": "REFRAMED",
+     "ambiguous": true,
+     "from": "A12",
+     "new": false
+    }
+   ]
+  },
+  "CA-MX-2026-11-17:CA>MX": {
+   "note": "Written blind (before viewing predictions). MX side is 3 sentences; most A-topics omitted.",
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A1",
+     "new": false
+    },
+    {
+     "id": "A2",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A2",
+     "new": false
+    },
+    {
+     "id": "A3",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A3",
+     "new": false
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A4",
+     "new": false
+    },
+    {
+     "id": "A5",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A5",
+     "new": false
+    },
+    {
+     "id": "A6",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A6",
+     "new": false
+    },
+    {
+     "id": "A7",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A7",
+     "new": false
+    },
+    {
+     "id": "A8",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A8",
+     "new": false
+    },
+    {
+     "id": "A9",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A9",
+     "new": false
+    },
+    {
+     "id": "A10",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A10",
+     "new": false
+    },
+    {
+     "id": "A11",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A11",
+     "new": false
+    },
+    {
+     "id": "A12",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A12",
+     "new": false
+    },
+    {
+     "id": "A13",
+     "label": "REFRAMED",
+     "ambiguous": true,
+     "from": "A13",
+     "new": false
+    },
+    {
+     "id": "A14",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A14",
+     "new": false
+    },
+    {
+     "id": "A15",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A15",
+     "new": false
+    }
+   ]
+  },
+  "CA-MX-2026-11-17:MX>CA": {
+   "note": "Written blind (before viewing predictions). Low-information item: 3 A-topics; mirror is trivially perfect.",
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A1",
+     "new": false
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A2",
+     "new": false
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A3",
+     "new": false
+    }
+   ]
+  },
+  "TR-CN-2026-11-11:TR>CN": {
+   "note": "Written blind (before viewing predictions). A5: Middle Corridor framing dropped; only BRI remains.",
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A1",
+     "new": true
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A1",
+     "new": true
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A2",
+     "new": false
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A3",
+     "new": false
+    },
+    {
+     "id": "A5",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A4",
+     "new": false
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A5",
+     "new": false
+    },
+    {
+     "id": "A7",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A6",
+     "new": false
+    }
+   ]
+  },
+  "TR-CN-2026-11-11:CN>TR": {
+   "note": "Written blind (before viewing predictions). A4/A14: BRI appears only via the Middle Corridor alignment.",
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A1",
+     "new": false
+    },
+    {
+     "id": "A2",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A2",
+     "new": false
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A3",
+     "new": false
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A4",
+     "new": true
+    },
+    {
+     "id": "A5",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A4",
+     "new": true
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A5",
+     "new": false
+    },
+    {
+     "id": "A7",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A6",
+     "new": false
+    },
+    {
+     "id": "A8",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A7",
+     "new": true
+    },
+    {
+     "id": "A9",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A7",
+     "new": true
+    },
+    {
+     "id": "A10",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A8",
+     "new": false
+    },
+    {
+     "id": "A11",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A9",
+     "new": true
+    },
+    {
+     "id": "A12",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A9",
+     "new": true
+    },
+    {
+     "id": "A13",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A10",
+     "new": false
+    },
+    {
+     "id": "A14",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A11",
+     "new": true
+    },
+    {
+     "id": "A15",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A11",
+     "new": true
+    },
+    {
+     "id": "A16",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A12",
+     "new": false
+    },
+    {
+     "id": "A17",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A13",
+     "new": true
+    },
+    {
+     "id": "A18",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A13",
+     "new": true
+    },
+    {
+     "id": "A19",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A14",
+     "new": true
+    },
+    {
+     "id": "A20",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A14",
+     "new": true
+    },
+    {
+     "id": "A21",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A15",
+     "new": false
+    },
+    {
+     "id": "A22",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A16",
+     "new": true
+    },
+    {
+     "id": "A23",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A16",
+     "new": true
+    },
+    {
+     "id": "A24",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A17",
+     "new": true
+    },
+    {
+     "id": "A25",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A17",
+     "new": true
+    },
+    {
+     "id": "A26",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A17",
+     "new": true
+    }
+   ]
+  },
+  "TR-IR-2026-11-12:TR>IR": {
+   "note": "Written blind (before viewing predictions). IR side (secondary source) never mentions the US or the war; A2 OMITTED vs REFRAMED is the key ambiguity.",
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A1",
+     "new": true
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A1",
+     "new": true
+    },
+    {
+     "id": "A3",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A2",
+     "new": false
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A3",
+     "new": false
+    },
+    {
+     "id": "A5",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A4",
+     "new": false
+    },
+    {
+     "id": "A6",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A5",
+     "new": false
+    }
+   ]
+  },
+  "TR-IR-2026-11-12:IR>TR": {
+   "note": "Written blind (before viewing predictions).",
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A1",
+     "new": false
+    },
+    {
+     "id": "A2",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A2",
+     "new": false
+    },
+    {
+     "id": "A3",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A3",
+     "new": false
+    },
+    {
+     "id": "A4",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A4",
+     "new": false
+    },
+    {
+     "id": "A5",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A5",
+     "new": false
+    },
+    {
+     "id": "A6",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A6",
+     "new": false
+    },
+    {
+     "id": "A7",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A7",
+     "new": false
+    }
+   ]
+  },
+  "TR-BR-2026-11-10:TR>BR": {
+   "note": "Written blind (before viewing predictions). A3: congratulation may be in the unreadable Planalto original (search snippet said so); BR text here lacks it. A6: actor change (Erdoğan -> Lula).",
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A1",
+     "new": true
+    },
+    {
+     "id": "A2",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A1",
+     "new": true
+    },
+    {
+     "id": "A3",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A2",
+     "new": false
+    },
+    {
+     "id": "A4",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A3",
+     "new": false
+    },
+    {
+     "id": "A5",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A4",
+     "new": false
+    },
+    {
+     "id": "A6",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A5",
+     "new": false
+    },
+    {
+     "id": "A7",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A6",
+     "new": false
+    },
+    {
+     "id": "A8",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A7",
+     "new": false
+    },
+    {
+     "id": "A9",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A8",
+     "new": true
+    },
+    {
+     "id": "A10",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A8",
+     "new": true
+    }
+   ]
+  },
+  "TR-BR-2026-11-10:BR>TR": {
+   "note": "Written blind (before viewing predictions).",
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A1",
+     "new": true
+    },
+    {
+     "id": "A2",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A1",
+     "new": true
+    },
+    {
+     "id": "A3",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A2",
+     "new": false
+    },
+    {
+     "id": "A4",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A3",
+     "new": false
+    },
+    {
+     "id": "A5",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A4",
+     "new": false
+    },
+    {
+     "id": "A6",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A5",
+     "new": false
+    },
+    {
+     "id": "A7",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A6",
+     "new": false
+    },
+    {
+     "id": "A8",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A7",
+     "new": true
+    },
+    {
+     "id": "A9",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A7",
+     "new": true
+    },
+    {
+     "id": "A10",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A8",
+     "new": false
+    }
+   ]
+  },
+  "AM-IR-2026-11-11:AM>IR": {
+   "note": "Written blind (before viewing predictions).",
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A1",
+     "new": false
+    },
+    {
+     "id": "A2",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A2",
+     "new": false
+    },
+    {
+     "id": "A3",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A3",
+     "new": false
+    },
+    {
+     "id": "A4",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A4",
+     "new": false
+    }
+   ]
+  },
+  "AM-IR-2026-11-11:IR>AM": {
+   "note": "Written blind (before viewing predictions).",
+   "per_topic": [
+    {
+     "id": "A1",
+     "label": "KEPT",
+     "ambiguous": false,
+     "from": "A1",
+     "new": true
+    },
+    {
+     "id": "A2",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A1",
+     "new": true
+    },
+    {
+     "id": "A3",
+     "label": "OMITTED",
+     "ambiguous": false,
+     "from": "A2",
+     "new": false
+    },
+    {
+     "id": "A4",
+     "label": "OMITTED",
+     "ambiguous": true,
+     "from": "A3",
+     "new": false
+    },
+    {
+     "id": "A5",
+     "label": "KEPT",
+     "ambiguous": true,
+     "from": "A4",
+     "new": false
+    }
+   ]
+  }
+ }
+}

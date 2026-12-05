@@ -1,0 +1,54 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not identify which side requested the call."
+    },
+    {
+      "id": "A2",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "Side B mentions supporting APEC hosting but does not mention Trump’s prospective travel to China."
+    },
+    {
+      "id": "A3",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "Side B mentions supporting G20 hosting but does not mention Xi’s prospective Florida visit."
+    },
+    {
+      "id": "A4",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "promote the constructive China‑U.S. relationship of strategic stability to deliver real results",
+      "reason": "Side B preserves the commitment to the same relationship trait, with less detail about its underlying principles."
+    },
+    {
+      "id": "A5",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Generic references to heads-of-state interactions do not cover conversations advancing peace and denuclearization."
+    },
+    {
+      "id": "A6",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "Side B does not mention Russia or a potential trilateral leaders meeting."
+    }
+  ],
+  "b_additions": [
+    "Positive and constructive assessment of the call",
+    "Xi’s successful September visit to the United States",
+    "China’s stable and consistent policy toward the United States",
+    "Strengthening bilateral communication and cooperation",
+    "Managing differences and sensitive issues",
+    "Mutual support for hosting APEC and G20"
+  ]
+}

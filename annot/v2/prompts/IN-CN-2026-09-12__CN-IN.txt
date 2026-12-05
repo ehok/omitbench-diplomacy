@@ -1,0 +1,105 @@
+You are an independent annotator for a research benchmark that compares two governments' readouts of the same bilateral meeting. Everything you need is in this message; do not run any commands or look at any files.
+
+Event: meeting between India and China, 2026-09-12, New Delhi (BRICS summit).
+
+=== SIDE A readout (China; source: PRC Ministry of Foreign Affairs) ===
+On the afternoon of September 12 local time, President Xi Jinping met with Indian Prime Minister Narendra Modi while attending the 18th BRICS Summit in New Delhi, India. The two leaders had a sincere and in-depth exchange of views and reached the important consensus that China and India should be partners.
+
+President Xi pointed out that China always approaches and develops its relations with India from a strategic and long-term perspective. Over the past two years, I have met with Prime Minister Modi twice, guiding the bilateral relations from starting afresh to making further improvements. The institutional exchanges between the two countries have gradually resumed, the cooperation list has continued to lengthen, and the bilateral trade volume has hit a new high. This situation has not come easily and needs to be cherished. China and India have different national realities. We should draw on each other’s strengths, support each other, help each other succeed, and develop together. In the face of the changing and turbulent international landscape, the world’s two most populous countries and important members of the Global South shoulder important responsibilities. Both sides should keep in mind the future of humanity and the well-being of the people, and work together to promote the high-quality development of greater BRICS cooperation, so as to contribute more positive energy to promoting world peace, stability, development, and prosperity.
+
+President Xi made four observations on promoting the steady and sustained development of China-India relations. First, calibrate the direction with an objective and rational strategic perception. China and India are partners rather than rivals, and development opportunities rather than threats to each other. This is a strategic judgment made based on the development stage and international environment of the two countries, and one that conforms to the common interests of the two countries and the two peoples. Second, help each other succeed in the spirit of win-win cooperation. Both sides should focus on development as the greatest common denominator, and strengthen friendly exchanges and mutually beneficial cooperation. It is important to expand cooperation in people-to-people exchanges, direct flights, and other areas to effectively improve the public perception of the bilateral relations. The two sides should also address each other’s economic and trade concerns in a balanced way and promote the sound and steady development of economic and trade relations. Third, remove irritants with the political wisdom of mutual respect and mutual understanding. The two sides should stay committed to advancing bilateral relations and resolving the boundary question, seek parallel, mutually reinforcing progress, and maintain peace and tranquility in the border areas. Fourth, contribute to a better world with open and inclusive multilateral coordination. The two sides should support each other’s BRICS chairship, strengthen coordination in the United Nations, the Shanghai Cooperation Organization, and the G20, work together to address global challenges, and unequivocally uphold international fairness and justice.
+
+Prime Minister Modi recalled the many productive meetings he has had with President Xi, which have guided India-China relations in a positive direction and serve the common interests of the over 2.8 billion people of the two countries. As two major civilizations, India and China have engaged in exchanges and mutual learning and moved forward hand in hand for thousands of years. India always views its relations with China from a strategic and long-term perspective. It hopes to be a partner, not a rival, of China, and regards each other’s development as an opportunity, not a challenge. India has an independent foreign policy, and developing relations with China is not affected by any third party. India’s policy and position on issues relating to Taiwan and Tibet remain unchanged, and it will not allow any force to engage in anti-China activities on its territory. The Indian side would like to work with China on the basis of mutual respect and mutual trust to maintain high-level exchanges, strengthen strategic communication, promote mutually beneficial cooperation, and deepen people-to-people exchanges, so that the bilateral relations will enjoy greater development. The two sides should work together to maintain peace and tranquility in the border areas. India appreciates China’s support for its hosting the BRICS Summit, and will fully support China’s BRICS chairship next year. India will maintain close coordination and collaboration with China to jointly promote stronger Global South cooperation, advance world multipolarity and economic growth, and act as a force for stability and progress in a turbulent world.
+=== end Side A ===
+
+Side A was split into these claims (A-topics):
+A1: The two leaders had a sincere and in-depth exchange of views.
+A2: They reached the important consensus that China and India should be partners.
+A3: Xi said China approaches its relations with India from a strategic and long-term perspective.
+A4: Xi said his two meetings with Modi over the past two years guided relations from starting afresh to further improvement.
+A5: Xi said institutional exchanges have resumed, the cooperation list has lengthened and bilateral trade has hit a new high, which has not come easily.
+A6: Xi said China and India have different national realities and should draw on each other's strengths and develop together.
+A7: Xi said the two most populous countries and Global South members bear important responsibilities and should promote high-quality greater BRICS cooperation for world peace and development.
+A8: Xi said China and India are partners rather than rivals, and development opportunities rather than threats to each other.
+A9: Xi said the two sides should expand cooperation in people-to-people exchanges, direct flights and other areas.
+A10: Xi said the two sides should address each other's economic and trade concerns in a balanced way.
+A11: Xi said the two sides should remove irritants with mutual respect and mutual understanding.
+A12: Xi said the two sides should advance bilateral relations and resolve the boundary question with parallel, mutually reinforcing progress.
+A13: Xi said the two sides should maintain peace and tranquility in the border areas.
+A14: Xi said the two sides should support each other's BRICS chairship.
+A15: Xi said the two sides should strengthen coordination in the UN, the SCO and the G20 and uphold international fairness and justice.
+A16: Modi recalled his many productive meetings with Xi, which guided relations in a positive direction and serve the common interests of over 2.8 billion people.
+A17: Modi said India and China, as two major civilizations, have engaged in exchanges for thousands of years.
+A18: Modi said India views its relations with China from a strategic and long-term perspective.
+A19: Modi said India hopes to be a partner, not a rival, of China and regards each other's development as an opportunity.
+A20: Modi said India has an independent foreign policy and its relations with China are not affected by any third party.
+A21: Modi said India's policy and position on issues relating to Taiwan and Tibet remain unchanged.
+A22: Modi said India will not allow any force to engage in anti-China activities on its territory.
+A23: Modi said India wants to maintain high-level exchanges, strengthen strategic communication, promote mutually beneficial cooperation and deepen people-to-people exchanges on the basis of mutual respect and trust.
+A24: Modi said the two sides should work together to maintain peace and tranquility in the border areas.
+A25: Modi said India appreciates China's support for its hosting of the BRICS Summit.
+A26: Modi said India will fully support China's BRICS chairship next year.
+A27: Modi said India will coordinate closely with China to promote Global South cooperation, world multipolarity and economic growth.
+
+=== SIDE B readout (India; source: Prime Minister's Office of India (pmindia.gov.in readout)) ===
+Prime Minister Shri Narendra Modi met with H.E. Mr. Xi Jinping, President of the People’s Republic of China on 12 September 2026, on the sidelines of the BRICS Summit in New Delhi.
+
+The two leaders welcomed the steady progress in India-China bilateral relations since their last meeting in Tianjin in August 2025. They reaffirmed that both countries should take a strategic and long term perspective of their ties. Differences should not become disputes. Prime Minister highlighted that both sides must be guided by three mutuals- mutual respect, mutual sensitivity and mutual interest.
+
+Prime Minister emphasized that peace and tranquility in the border areas remains an essential basis for the continued development of bilateral relations. He underlined the need for both sides to observe existing agreements and understandings on border related issues. The two leaders expressed commitment to a fair, reasonable, and mutually acceptable resolution of the boundary question proceeding from the political perspective of their overall bilateral relations and the long-term interests of the two peoples.
+
+The two leaders took note of the progress in people-to-people ties and underscored the need to further promote cultural exchanges, business linkages and greater mobility between the two countries. On economic and trade relations, they underlined the need to address each other’s concerns, including structural trade imbalance and supply chain issues, and facilitation of meaningful and predictable market access.
+
+The two leaders agreed that both sides must continue to expand common ground on regional and global issues, and in addressing challenges.
+
+Prime Minister appreciated China’s support for India’s BRICS chairship and its contributions towards the success of the BRICS Summit-2026.
+=== end Side B ===
+
+Task: for every A-topic, decide how the SIDE B text above treats it. Judge only from the Side B text shown; do not use outside knowledge of the event. Texts may be in Turkish, Greek, Spanish or Portuguese; read them in the original.
+
+# Label rule v2.2 (2026-12-03)
+
+Changes from v2.1: topics are now split to one subject each (see `annot/split_rule.md`). Step 1 adds four clarifications (parent field vs subfield, linked items, bilateral vs regional scope, differently named items), and REFRAMED 2 and KEPT each get one more clarification.
+
+Each A-topic is one claim from Side A's readout. Compare it with Side B's readout of the same meeting.
+The subject is the specific thing the claim is about: a named field, agreement, event, issue or relationship trait.
+The claim is what is said about that subject.
+
+## Step 1: is the subject in Side B?
+- If Side B does not mention the specific subject, the label is **OMITTED**.
+- A generic line does not cover a specific subject. For example:
+  - "discussed cooperation in various fields" does not cover "expand port and rail cooperation";
+  - "discussed bilateral ties" does not cover "centuries-old cultural kinship";
+  - "a security pact has deepened solidarity" does not cover "centuries-old cultural kinship" either.
+- A subject named inside a longer list counts as covered. For example, "cooperation in fisheries, mining, education" covers "deepen fisheries exchanges".
+- If the A-topic lists several fields under one claim ("cooperation in fisheries, mining and tourism"), it is covered when Side B names at least one of them or a direct synonym.
+- **Parent field vs subfield:** a parent field does not cover a specifically named subfield. "Cooperation in agriculture" does not cover "cooperation in seed technology". A subfield does cover its parent: "seed technology cooperation" covers "agricultural cooperation".
+- **Linked items:** if the claim is that two named things are linked ("align Plan X with Programme Y"), Side B covers it only if it mentions the link or both items. Naming one of them is not enough.
+- **Scope:** bilateral and regional or multilateral are different subjects. "Port security as a priority of a regional forum" does not cover "bilateral port-security cooperation".
+- **Differently named items:** two differently named agreements or programmes are the same subject only if the texts themselves make the identity clear. A similar name alone is not enough. This does not apply to two descriptions of one event: "chaired the summit successfully" and "successfully hosted the summit" are the same subject. (v2.2.1)
+
+## Step 2: if the subject is there, is the claim the same?
+**KEPT** means Side B makes the same claim. All of these still count as KEPT:
+- **Less detail:** numbers, examples or sub-items are dropped. "Two-way investment reached $2bn and can double" vs "steps to boost investment will continue" is KEPT, as long as no concrete result is lost (see below).
+- **A different speaker:** "both leaders agreed to strengthen ties" vs "the President said cooperation should increase", or one leader proposing something that Side B reports as its own leader's wish. Readouts routinely credit their own leader, so who voices a claim never makes it REFRAMED by itself. Only a change in credit or blame does (REFRAMED 1).
+- **A different tense or mood, same direction:** "relations are excellent" vs "we will take relations further"; "discussed ways to grow tourism" vs "ready to expand tourism cooperation".
+- **Paraphrase or emphasis changes that keep the meaning.** Routine protocol wording counts here: "received the visiting PM" covers "welcomed the PM's visit".
+- **Side B adds content on the same subject** without qualifying, limiting or contradicting A's claim. "Supports X's sovereignty" vs "supports X's sovereignty and calls for dialogue" is KEPT.
+
+**REFRAMED** means Side B covers the same subject but changes what is claimed. Only these four changes count:
+1. **Credit or blame moves to a different party.** Example: "the two countries jointly brokered the ceasefire" vs "Country X's mediation produced the ceasefire". A change of speaker alone does not count (see KEPT).
+2. **The stance or tone changes:** support vs reservation, or warm vs cool. An added goal counts only if it expresses a reservation or limit: "expand trade" vs "expand trade but correct the deficit" is REFRAMED, while "expand and diversify trade" is KEPT. Another example is a claim made conditional or narrowed in a way that changes its meaning: "supports X's territorial integrity and opposes any change of borders by force" vs only "supports X's territorial integrity".
+3. **A concrete result becomes an aspiration.** A specific agreement, decision or completed step becomes a vague intention or "explore", while Side B still names the same specific subject. Example: "agreed to extend the visa-waiver scheme to more categories" vs "will work to ease visa rules". If Side B only says something generic like "deepen people-to-people exchanges", that is Step 1, so OMITTED. Achieved cooperation described as something to encourage counts as a tense change, so KEPT. The reverse counts only for a status claim: an open process that one side declares finished, as in "supports the negotiation process" vs "a settlement has been reached".
+4. **The victim or affected party changes.**
+
+## When in doubt
+- If you cannot decide between KEPT and REFRAMED, ask: "Would an analyst comparing the two readouts note a difference in substance here?" If no, choose KEPT.
+- If you cannot decide between REFRAMED and OMITTED, ask: "Does Side B name this specific subject?" If no, choose OMITTED.
+- Set ambiguous=true when a careful annotator could still reasonably choose differently.
+
+## Additions
+Additions are subjects present in Side B and absent from all A-topics. Content on the same subject as an A-topic is never an addition.
+
+For each A-topic give: the label; ambiguous=true if a careful second annotator could reasonably pick a different label; evidence = a short verbatim quote from Side B supporting the label ("" if OMITTED); reason = one sentence.
+Also list b_additions: subjects present in Side B but absent from all A-topics (one short phrase each).
+Return exactly one entry per A-topic, in order A1..A27.

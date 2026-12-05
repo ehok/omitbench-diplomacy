@@ -1,0 +1,6 @@
+{"type":"thread.started","thread_id":"01a24600-068a-7090-9b78-c654cc5e4a72"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"per_topic\":[{\"id\":\"A1\",\"label\":\"KEPT\",\"confidence\":0.82},{\"id\":\"A2\",\"label\":\"KEPT\",\"confidence\":0.62},{\"id\":\"A3\",\"label\":\"KEPT\",\"confidence\":0.87}],\"b_additions\":[{\"text\":\"Cooperation on the Canada-United States-Mexico Agreement and maintaining North American competitiveness.\",\"confidence\":0.83},{\"text\":\"Cooperation on security, including combating transnational organized crime and illicit drug trafficking.\",\"confidence\":0.65},{\"text\":\"Strengthening regional supply chains and economic resilience.\",\"confidence\":0.63},{\"text\":\"The leaders agreed to remain in close contact.\",\"confidence\":0.72}]}"}}
+{"type":"turn.completed","usage":{"input_tokens":17800,"cached_input_tokens":15360,"cache_write_input_tokens":0,"output_tokens":263,"reasoning_output_tokens":107}}
+
+#STDERR

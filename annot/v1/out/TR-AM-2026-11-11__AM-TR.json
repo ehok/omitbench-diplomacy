@@ -1,0 +1,75 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "Ermenistan Başbakanı Nikol Paşinyan’ı kabul etti.",
+      "reason": "Receiving the visiting prime minister counts as equivalent protocol wording for welcoming his visit."
+    },
+    {
+      "id": "A2",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention Pashinyan congratulating Erdoğan on organizing the event."
+    },
+    {
+      "id": "A3",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention condolences or the explosion in İzmir."
+    },
+    {
+      "id": "A4",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "Türkiye ile Ermenistan arasında devam eden normalizasyon sürecinin yapıcı hamlelerle sürdüğünü",
+      "reason": "B retains normalization and constructive progress, while dropping the emphasis on completion."
+    },
+    {
+      "id": "A5",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "bazı sembolik ancak önemli adımlar atıldığını",
+      "reason": "B affirms completed, important steps, with unspecified agreements omitted as detail."
+    },
+    {
+      "id": "A6",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not specifically mention trade or economic ties."
+    },
+    {
+      "id": "A7",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "bölgesel konular ele alındı.",
+      "reason": "B explicitly says regional issues were discussed."
+    },
+    {
+      "id": "A8",
+      "label": "REFRAMED",
+      "ambiguous": false,
+      "evidence": "Ermenistan ile Azerbaycan arasındaki barış sürecini Türkiye olarak yakından takip ettiğimizi ve desteklediğimizi",
+      "reason": "B describes support for a peace process instead of affirming that peace has been established."
+    },
+    {
+      "id": "A9",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention reopening transport links."
+    },
+    {
+      "id": "A10",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention TRIPP or its implementation."
+    }
+  ],
+  "b_additions": []
+}

@@ -1,0 +1,182 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "the bilateral trade has risen significantly, and cooperation across many fields has made great headway",
+      "reason": "B preserves the positive assessment of the partnership and its growing trade and cooperation."
+    },
+    {
+      "id": "A2",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "steadily advance their new strategic partnership",
+      "reason": "B expresses the same intention to develop the partnership further."
+    },
+    {
+      "id": "A3",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention the current trade arrangement, its extension, or expanded tariff reductions."
+    },
+    {
+      "id": "A4",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B names none of these products, and general agricultural cooperation does not cover the specified goods."
+    },
+    {
+      "id": "A5",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B makes no claim about the proportion of bilateral trade receiving reduced tariffs."
+    },
+    {
+      "id": "A6",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "encourage more exchanges and cooperation in education, culture",
+      "reason": "B retains cooperation in two listed fields, although its general exchange language leaves the commercial-partnership aspect uncertain."
+    },
+    {
+      "id": "A7",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "pursue stronger cooperation in trade, investment, new energy, agricultural products, artificial intelligence, tourism and other areas",
+      "reason": "B retains tourism cooperation, with encouragement replacing achieved cooperation as permitted by the tense-change rule."
+    },
+    {
+      "id": "A8",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention direct flights or expanded air services."
+    },
+    {
+      "id": "A9",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B's reference to exchanges among authorities does not identify the Economic and Financial Strategic Dialogue or its outcomes."
+    },
+    {
+      "id": "A10",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B's general trade-cooperation language does not specifically cover trade in services."
+    },
+    {
+      "id": "A11",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "B mentions education and finance generally but does not specifically address access to education or financial services."
+    },
+    {
+      "id": "A12",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention discussions of the global economy or financial systems."
+    },
+    {
+      "id": "A13",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "deepen cooperation in traditional areas such as trade, energy, agriculture and finance",
+      "reason": "B explicitly supports deeper energy cooperation, while dropping the detailed examples."
+    },
+    {
+      "id": "A14",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B's general dialogue language does not specifically mention communication on security issues."
+    },
+    {
+      "id": "A15",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B mentions neither border and customs cooperation nor illicit drug trafficking."
+    },
+    {
+      "id": "A16",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B's bilateral AI-cooperation reference does not cover the specific subject and scope of global AI governance and responsible development."
+    },
+    {
+      "id": "A17",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "step up coordination to jointly practice true multilateralism, uphold the authority of the United Nations",
+      "reason": "B supports stronger multilateral coordination and explicitly includes the UN."
+    },
+    {
+      "id": "A18",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention the Kunming Dialogue."
+    },
+    {
+      "id": "A19",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "expand cooperation in emerging areas such as the green economy",
+      "reason": "Green-economy cooperation can cover sustainable growth through a more specific environmental and economic field."
+    },
+    {
+      "id": "A20",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B mentions neither the environmental council nor Canada's renewed five-year support."
+    },
+    {
+      "id": "A21",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "He congratulated China on a very successful year of APEC leadership",
+      "reason": "Congratulating China's APEC leadership preserves the substance of thanking it for hosting."
+    },
+    {
+      "id": "A22",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "so as to deliver more benefits to people in both countries",
+      "reason": "B reports the visiting prime minister's reception and preserves the constructive, mutually beneficial partnership framing."
+    },
+    {
+      "id": "A23",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "The two sides should have constructive dialogue and communication",
+      "reason": "B supports continued bilateral communication, although it does not expressly specify personal contact between the leaders."
+    }
+  ],
+  "b_additions": [
+    "Political mutual trust",
+    "Mutual respect, equality and seeking common ground despite differences",
+    "Understanding development paths and policy intentions",
+    "Respect for core interests and major concerns",
+    "Managing bilateral disagreements and irritants",
+    "E-commerce cooperation",
+    "Digital economy cooperation",
+    "Bilateral artificial intelligence cooperation",
+    "Science and technology exchanges",
+    "Youth exchanges",
+    "Subnational exchanges",
+    "Sharing governance experience",
+    "Upholding the multilateral trading system and free trade",
+    "Asia-Pacific regional coordination",
+    "Participation by Cai Qi, Wang Yi and Huang Kunming"
+  ]
+}

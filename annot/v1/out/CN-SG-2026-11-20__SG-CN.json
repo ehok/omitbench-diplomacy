@@ -1,0 +1,89 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "continuously take the China-Singapore all-round high-quality future-oriented partnership to new levels",
+      "reason": "B supports advancing the named partnership and expanding cooperation, preserving A's direction."
+    },
+    {
+      "id": "A2",
+      "label": "OMITTED",
+      "ambiguous": true,
+      "evidence": "",
+      "reason": "B mentions successful APEC meeting hosting without mentioning or equating it with China's APEC chairmanship."
+    },
+    {
+      "id": "A3",
+      "label": "KEPT",
+      "ambiguous": true,
+      "evidence": "Singapore congratulates China on hosting the China-Russia-U.S. summit, which is of great significance amid the turbulent and changing international environment and is conducive to upholding world peace and stability.",
+      "reason": "B's praise for China's contribution to world peace preserves the positive assessment of its contributions to global challenges."
+    },
+    {
+      "id": "A4",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "The Singaporean side supports the vision of building a community with a shared future for humanity",
+      "reason": "B explicitly retains Singapore's support for the shared-future vision."
+    },
+    {
+      "id": "A5",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention Singapore's 2027 ASEAN chairmanship or its priorities, and bilateral supply-chain cooperation does not cover that regional subject."
+    },
+    {
+      "id": "A6",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "enhance coordination and collaboration within APEC, China‑ASEAN cooperation frameworks and in other multilateral fora",
+      "reason": "B retains the call for stronger ASEAN-China cooperation while dropping the timing and energy-security examples."
+    },
+    {
+      "id": "A7",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "Singapore firmly adheres to the one-China policy",
+      "reason": "Firm adherence preserves Singapore's stated commitment to its One China policy."
+    },
+    {
+      "id": "A8",
+      "label": "REFRAMED",
+      "ambiguous": false,
+      "evidence": "opposes “Taiwan Independence.”",
+      "reason": "B retains opposition to Taiwan independence but drops opposition to other unilateral status-quo changes, narrowing the stated position."
+    },
+    {
+      "id": "A9",
+      "label": "OMITTED",
+      "ambiguous": false,
+      "evidence": "",
+      "reason": "B does not mention supporting peaceful cross-strait development, and its regional-peace language does not cover that specific subject."
+    }
+  ],
+  "b_additions": [
+    "Political mutual trust and strategic communication",
+    "Support for respective national development paths",
+    "Belt and Road cooperation",
+    "Major bilateral cooperation projects",
+    "China-Singapore Free Trade Agreement 4.0 upgrade negotiations",
+    "Digital-economy cooperation",
+    "Green-development cooperation",
+    "Artificial-intelligence cooperation",
+    "Governance experience-sharing",
+    "Inter-party cooperation",
+    "People-to-people exchanges",
+    "Bilateral trade and industrial/supply-chain cooperation",
+    "Coordination within APEC and other multilateral fora",
+    "International fairness and justice",
+    "An Asia-Pacific community",
+    "China's hosting of the APEC Economic Leaders’ Meeting",
+    "China's vision for openness, innovation and cooperation",
+    "China-Russia-U.S. summit",
+    "Xi's four global initiatives",
+    "Attendance of Cai Qi, Wang Yi and Huang Kunming"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "rulings": [
+    {
+      "topic": "A9",
+      "final_label": "KEPT",
+      "verdict": "annotator_1_right",
+      "rationale": "B expressly proposes stronger cooperation in “science and technology” and also names agriculture and clean energy. Training and joint research describe methods within A9’s broad scientific-cooperation commitment; the KEPT example allowing “agreed to strengthen ties” to become a leader’s stated intention applies here.",
+      "rule_gap": "Clarify that cooperation methods are droppable detail unless the topic specifically concerns establishing a mechanism or delivering a concrete result."
+    },
+    {
+      "topic": "A12",
+      "final_label": "OMITTED",
+      "verdict": "genuinely_ambiguous",
+      "rationale": "OMITTED is preferable because B links the upcoming APEC meeting to “future regional cooperation,” rather than Shenzhen work to Mexico’s subsequent APEC activities. However, B separately mentions Mexico’s APEC 2028 hosting and coordination, permitting a reasonable REFRAMED reading under the “both items” allowance if Mexico-to-region counts as an affected-party change.",
+      "rule_gap": "Clarify whether the target of a foundation claim defines its subject or constitutes an affected party, and when separate event/activity references satisfy the “both items” test."
+    }
+  ]
+}

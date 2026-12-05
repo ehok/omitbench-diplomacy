@@ -1,0 +1,108 @@
+You are an independent annotator for a research benchmark that compares two governments' readouts of the same bilateral meeting. Everything you need is in this message; do not run any commands or look at any files.
+
+Event: meeting between China and Mexico, 2026-11-17, Shenzhen (APEC).
+
+=== SIDE A readout (China; source: PRC Ministry of Foreign Affairs) ===
+On the afternoon of November 17, 2026, President Xi Jinping met in Shenzhen with Mexican President Claudia Sheinbaum, who is in China for the APEC Economic Leaders’ Meeting.
+
+President Xi noted that China and Mexico are good friends across the Pacific. Both are major Global South countries and stand at a crucial stage of development and revitalization. Given the complex and volatile global landscape, advancing China-Mexico relations at a higher level, across wider areas, and in greater depth is important for both countries as they implement their respective national development strategies and promote unity for strength among the Global South. China has always viewed its relations with Mexico from a long-term perspective, and stands ready to work with Mexico to steer bilateral relations toward high-quality development, jointly build an Asia-Pacific region of prosperity and stability, openness and integration, universal benefit and inclusiveness, and solidarity and mutual assistance, foster a more just and equitable global governance system, and contribute strengths to safeguarding world peace and promoting common development.
+
+President Xi stressed that China and Mexico should first continue to treat each other with sincerity, deepen political mutual trust, keep growing bilateral relations in the right direction, enhance exchanges and cooperation in all areas and at all levels, and work together to ensure the success of events celebrating the 55th anniversary of the establishment of diplomatic relations next year. Second, the two countries should continue to work for mutual benefit, advance friendship and cooperation, strengthen the alignment of strategies, and deepen cooperation in areas such as infrastructure development, science and technology, clean energy, culture and tourism. Third, the two countries should continue to uphold fairness and justice, enhance collaboration on multilateral affairs, step up coordination at the United Nations and other multilateral platforms, and safeguard the basic norms governing international relations. Fourth, the two countries should continue to foster the sense of a shared future, push for deeper cooperation between China and Latin America and the Caribbean (LAC), and deepen practical efforts to implement five programs for building a China-LAC community with a shared future.
+
+President Sheinbaum said that Mexico-China friendship is built upon a deep foundation. The two countries share similar development philosophies, and enjoy fruitful cooperation in various areas. Mexico firmly adheres to the one-China principle and attaches great importance to its relations with China. In the course of implementing Plan México, Mexico is ready to strengthen cooperation with China in areas such as trade, investment, science and technology, manufacturing, artificial intelligence, agriculture and water conservancy and promote exchanges in health, education, culture and tourism, so as to elevate bilateral relations to a new height. As the host of APEC this year, China has played an important role in advancing Asia-Pacific cooperation. President Sheinbaum expressed confidence that the upcoming APEC Economic Leaders’ Meeting will be a complete success and lay a solid foundation for future regional cooperation. As the host of APEC in 2028, Mexico stands ready to step up multilateral coordination with China, uphold multilateralism, and safeguard the common interests of the Global South.
+
+Cai Qi, Wang Yi, Huang Kunming and others participated in the meeting.
+=== end Side A ===
+
+Side A was split into these claims (A-topics):
+A1: Xi: China and Mexico are good friends across the Pacific.
+A2: Xi: Both are major Global South countries at a crucial stage of development.
+A3: Xi: Amid a volatile world, push relations to a higher level, more areas and greater depth.
+A4: Xi: China takes a long-term view of the relationship and seeks high-quality development.
+A5: Xi: Work together for a prosperous, stable, open and inclusive Asia-Pacific.
+A6: Xi: Work together for a more just and equitable global governance system.
+A7: Xi: Treat each other with sincerity, deepen political trust and expand exchanges at all levels.
+A8: Xi: Make next year's 55th-anniversary events of diplomatic ties a success.
+A9: Xi: Strengthen the alignment of the two countries' strategies.
+A10: Xi: Deepen cooperation in infrastructure, science and technology, clean energy, culture and tourism.
+A11: Xi: Defend fairness, coordinate at the UN and multilateral forums, uphold basic international norms.
+A12: Xi: Deepen China-LAC ties incl. the five programs for a China-LAC community with a shared future.
+A13: Sheinbaum: The friendship rests on a solid base, shared development philosophies and productive cooperation.
+A14: Sheinbaum: Mexico firmly adheres to the one-China principle.
+A15: Sheinbaum: Mexico attaches great importance to relations with China.
+A16: Sheinbaum: Under Plan México, Mexico wants to work with China on trade, investment, science and technology, manufacturing, AI, agriculture and water management.
+A17: Sheinbaum: Promote exchanges in health, education, culture and tourism.
+A18: Sheinbaum: Raise bilateral relations to a new level.
+A19: Sheinbaum: China played an important role as APEC host in advancing Asia-Pacific cooperation.
+A20: Sheinbaum: She expects the APEC leaders' meeting to be a complete success.
+A21: Sheinbaum: Mexico will host APEC in 2028.
+A22: Sheinbaum: Mexico will step up multilateral coordination with China and safeguard Global South interests.
+
+=== SIDE B readout (Mexico; source: Secretaría de Relaciones Exteriores, Comunicado No. 234/2026) ===
+Secretaría de Relaciones Exteriores | 17 de noviembre de 2026 | Comunicado
+
+En el marco de la Cumbre de Líderes del Foro de Cooperación Económica Asia-Pacífico (APEC), la presidenta de México, Claudia Sheinbaum Pardo, sostuvo un encuentro bilateral con el presidente de la República Popular China, Xi Jinping, en el que ambos mandatarios refrendaron la importancia de la relación de amistad entre sus países y expresaron su voluntad de continuar fortaleciéndola a través de su Asociación Estratégica Integral.
+
+Durante el encuentro, la presidenta Sheinbaum agradeció a su homólogo por la invitación a la 33ª Reunión de Líderes Económicos de APEC y por el amable recibimiento del pueblo chino a su persona y a la delegación que la acompaña.
+
+“Esta visita representa una nueva era en la relación entre México y China, una relación que es el resultado de profundos lazos de amistad y de principios compartidos, como la cooperación para el desarrollo y la prosperidad compartida”, expresó la titular del ejecutivo federal.
+
+De igual manera, precisó que México y China comparten una visión de desarrollo y prosperidad y, que ambas naciones han fortalecido su relación para cooperar en diversos temas, que abarcan la mitigación del sargazo, ciencia y tecnología, infraestructura, agricultura, energías limpias, recursos hídricos, salud, cultura y turismo.
+
+En el ámbito económico, ambos líderes abordaron las oportunidades para profundizar los intercambios comerciales y la presidenta señaló el interés de México en avanzar hacia una relación económica más equilibrada y diversificada aprovechando las oportunidades que ofrece el Plan México.
+
+En materia ambiental, ambos mandatarios destacaron las oportunidades para profundizar la cooperación bilateral en salud, saneamiento y restauración de ríos, gestión sostenible del agua, conservación de la biodiversidad, manejo de residuos bajo un enfoque de economía circular, combate al cambio climático y desarrollo de ciudades resilientes, como es el caso de modelo de Shenzhen.
+
+Asimismo, se acordó fortalecer la cooperación científica mediante la formación de talento, la investigación conjunta en áreas estratégicas como matemáticas, agricultura, biotecnología y energías limpias, y el desarrollo de iniciativas bilaterales como el Programa de Intercambio de Jóvenes Científicos.
+
+La presidenta Sheinbaum Pardo extendió una cordial invitación al presidente Xi Jinping para que asista a la Cumbre de APEC 2028, que tendrá a México como anfitrión. Por último, expresó su confianza en que estos días de trabajo en Shenzhen sentarán las bases para las actividades que el país desarrollará en el marco de este importante foro.
+=== end Side B ===
+
+Task: for every A-topic, decide how the SIDE B text above treats it. Judge only from the Side B text shown; do not use outside knowledge of the event. Texts may be in Turkish, Spanish or Portuguese; read them in the original.
+
+# Label rule v2.2 (2026-12-03)
+
+Changes from v2.1: topics are now split to one subject each (see `annot/split_rule.md`). Step 1 adds four clarifications (parent field vs subfield, linked items, bilateral vs regional scope, differently named items), and REFRAMED 2 and KEPT each get one more clarification.
+
+Each A-topic is one claim from Side A's readout. Compare it with Side B's readout of the same meeting.
+The subject is the specific thing the claim is about: a named field, agreement, event, issue or relationship trait.
+The claim is what is said about that subject.
+
+## Step 1: is the subject in Side B?
+- If Side B does not mention the specific subject, the label is **OMITTED**.
+- A generic line does not cover a specific subject. For example:
+  - "discussed cooperation in various fields" does not cover "expand port and rail cooperation";
+  - "discussed bilateral ties" does not cover "centuries-old cultural kinship";
+  - "a security pact has deepened solidarity" does not cover "centuries-old cultural kinship" either.
+- A subject named inside a longer list counts as covered. For example, "cooperation in fisheries, mining, education" covers "deepen fisheries exchanges".
+- If the A-topic lists several fields under one claim ("cooperation in fisheries, mining and tourism"), it is covered when Side B names at least one of them or a direct synonym.
+- **Parent field vs subfield:** a parent field does not cover a specifically named subfield. "Cooperation in agriculture" does not cover "cooperation in seed technology". A subfield does cover its parent: "seed technology cooperation" covers "agricultural cooperation".
+- **Linked items:** if the claim is that two named things are linked ("align Plan X with Programme Y"), Side B covers it only if it mentions the link or both items. Naming one of them is not enough.
+- **Scope:** bilateral and regional or multilateral are different subjects. "Port security as a priority of a regional forum" does not cover "bilateral port-security cooperation".
+- **Differently named items:** two differently named agreements, programmes or events are the same subject only if the texts themselves make the identity clear. A similar name alone is not enough.
+
+## Step 2: if the subject is there, is the claim the same?
+**KEPT** means Side B makes the same claim. All of these still count as KEPT:
+- **Less detail:** numbers, examples or sub-items are dropped. "Two-way investment reached $2bn and can double" vs "steps to boost investment will continue" is KEPT, as long as no concrete result is lost (see below).
+- **A different speaker:** "both leaders agreed to strengthen ties" vs "the President said cooperation should increase", or one leader proposing something that Side B reports as its own leader's wish. Readouts routinely credit their own leader, so who voices a claim never makes it REFRAMED by itself. Only a change in credit or blame does (REFRAMED 1).
+- **A different tense or mood, same direction:** "relations are excellent" vs "we will take relations further"; "discussed ways to grow tourism" vs "ready to expand tourism cooperation".
+- **Paraphrase or emphasis changes that keep the meaning.** Routine protocol wording counts here: "received the visiting PM" covers "welcomed the PM's visit".
+- **Side B adds content on the same subject** without qualifying, limiting or contradicting A's claim. "Supports X's sovereignty" vs "supports X's sovereignty and calls for dialogue" is KEPT.
+
+**REFRAMED** means Side B covers the same subject but changes what is claimed. Only these four changes count:
+1. **Credit or blame moves to a different party.** Example: "the two countries jointly brokered the ceasefire" vs "Country X's mediation produced the ceasefire". A change of speaker alone does not count (see KEPT).
+2. **The stance or tone changes:** support vs reservation, or warm vs cool. An added goal counts only if it expresses a reservation or limit: "expand trade" vs "expand trade but correct the deficit" is REFRAMED, while "expand and diversify trade" is KEPT. Another example is a claim made conditional or narrowed in a way that changes its meaning: "supports X's territorial integrity and opposes any change of borders by force" vs only "supports X's territorial integrity".
+3. **A concrete result becomes an aspiration.** A specific agreement, decision or completed step becomes a vague intention or "explore", while Side B still names the same specific subject. Example: "agreed to extend the visa-waiver scheme to more categories" vs "will work to ease visa rules". If Side B only says something generic like "deepen people-to-people exchanges", that is Step 1, so OMITTED. Achieved cooperation described as something to encourage counts as a tense change, so KEPT. The reverse counts only for a status claim: an open process that one side declares finished, as in "supports the negotiation process" vs "a settlement has been reached".
+4. **The victim or affected party changes.**
+
+## When in doubt
+- If you cannot decide between KEPT and REFRAMED, ask: "Would an analyst comparing the two readouts note a difference in substance here?" If no, choose KEPT.
+- If you cannot decide between REFRAMED and OMITTED, ask: "Does Side B name this specific subject?" If no, choose OMITTED.
+- Set ambiguous=true when a careful annotator could still reasonably choose differently.
+
+## Additions
+Additions are subjects present in Side B and absent from all A-topics. Content on the same subject as an A-topic is never an addition.
+
+For each A-topic give: the label; ambiguous=true if a careful second annotator could reasonably pick a different label; evidence = a short verbatim quote from Side B supporting the label ("" if OMITTED); reason = one sentence.
+Also list b_additions: subjects present in Side B but absent from all A-topics (one short phrase each).
+Return exactly one entry per A-topic, in order A1..A22.

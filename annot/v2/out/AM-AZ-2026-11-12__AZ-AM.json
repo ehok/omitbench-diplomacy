@@ -1,0 +1,61 @@
+{
+  "per_topic": [
+    {
+      "id": "A1",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "building on the outcomes of the Washington Peace Summit of August 8, 2025, and the Washington Joint Declaration",
+      "reason": "Side B preserves the advancement of the peace agenda based on the same summit and declaration."
+    },
+    {
+      "id": "A2",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "transport and transit connectivity, economic and trade relations, border delimitation, and the implementation of confidence-building measures",
+      "reason": "Side B names the same practical areas for consolidating peace."
+    },
+    {
+      "id": "A3",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "the Trump Route for International Peace and Prosperity (TRIPP), including the planning and design of its railway and highway components",
+      "reason": "Side B preserves the discussion of TRIPP progress, railway and highway planning, and transit prospects."
+    },
+    {
+      "id": "A4",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "Since November of last year, a total of 105,000 tonnes of cargo have been transported to Armenia through the territory of Azerbaijan.",
+      "reason": "Side B repeats the positive assessment of transit and the same cargo quantity and timeframe."
+    },
+    {
+      "id": "A5",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "further developing economic and trade relations between Armenia and Azerbaijan, including the forthcoming interconnection of electricity grids",
+      "reason": "Side B preserves the discussion of economic and trade development and the forthcoming grid interconnection."
+    },
+    {
+      "id": "A6",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "emphasized the importance of environmental and transboundary water cooperation",
+      "reason": "Side B makes the same claim about the importance of environmental and transboundary water cooperation."
+    },
+    {
+      "id": "A7",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "welcomed the establishment of working groups on the management of transboundary rivers",
+      "reason": "Side B likewise welcomes the establishment of the river-management working groups."
+    },
+    {
+      "id": "A8",
+      "label": "KEPT",
+      "ambiguous": false,
+      "evidence": "maintaining positive momentum in the peace process and continuing dialogue",
+      "reason": "Side B repeats the commitment to maintaining peace-process momentum and continuing dialogue."
+    }
+  ],
+  "b_additions": []
+}
